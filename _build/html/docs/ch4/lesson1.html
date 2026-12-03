@@ -34,7 +34,7 @@
     <link rel="stylesheet" type="text/css" href="../../_static/styles/sphinx-book-theme.css?v=3c74b3bc" />
     <link rel="stylesheet" type="text/css" href="../../_static/togglebutton.css?v=9c3e77be" />
     <link rel="stylesheet" type="text/css" href="../../_static/copybutton.css?v=76b2166b" />
-    <link rel="stylesheet" type="text/css" href="../../_static/mystnb.11b39860a7a0cbfd473a3ad8a317855267ff0bd372690045ca344a6b62be495e.css" />
+    <link rel="stylesheet" type="text/css" href="../../_static/mystnb.11b39860a7a0cbfd473a3ad8a317855267ff0bd372690045ca344a6b62be495e.css?v=8cd3d715" />
     <link rel="stylesheet" type="text/css" href="../../_static/sphinx-thebe.css?v=4fa983c6" />
     <link rel="stylesheet" type="text/css" href="../../_static/sphinx-design.min.css?v=6a604523" />
   
@@ -500,10 +500,17 @@
 <li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#normalized-difference-vegetation-index-ndvi">Normalized Difference Vegetation Index (NDVI)</a></li>
 <li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#normalized-difference-water-index-ndwi">Normalized Difference Water Index (NDWI)</a></li>
 <li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#precipitation">Precipitation</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#precipitation-from-nasa-s-gpm-imerg">Precipitation from NASA’s GPM IMERG</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#soil-moisture">Soil Moisture</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#humidity">Humidity</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#vegetation-from-modis">Vegetation from MODIS</a></li>
 <li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#final-map">Final Map</a></li>
 </ul>
 </li>
-<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#data-over-time">Data Over Time</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#data-over-time">Data Over Time</a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#comparing-two-rainfall-products">Comparing Two Rainfall Products</a></li>
+</ul>
+</li>
 </ul>
             </nav>
         </div>
@@ -519,6 +526,15 @@
 <section class="tex2jax_ignore mathjax_ignore" id="temperature-rainfall-vegetation">
 <h1>Temperature, Rainfall &amp; Vegetation<a class="headerlink" href="#temperature-rainfall-vegetation" title="Link to this heading">#</a></h1>
 <p>This notebook shows how to map environmental data using Google Earth Engine and make charts of trends over time.</p>
+<p>Most of the data in this lesson comes from NASA satellites:</p>
+<ul class="simple">
+<li><p><strong>Land surface temperature</strong> from MODIS</p></li>
+<li><p><strong>Rainfall</strong> from GPM IMERG</p></li>
+<li><p><strong>Soil moisture</strong> from SMAP</p></li>
+<li><p><strong>Humidity</strong> from Daymet</p></li>
+<li><p><strong>Vegetation</strong> from MODIS</p></li>
+</ul>
+<p>We’ll also use data from other groups, and compare them with NASA’s data: satellite images from the European Space Agency’s Sentinel-2, and rainfall from CHIRPS.</p>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
 <div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="kn">import</span><span class="w"> </span><span class="nn">ee</span>
@@ -811,7 +827,112 @@
     <span class="s1">'palette'</span><span class="p">:</span> <span class="p">[</span><span class="s1">'white'</span><span class="p">,</span> <span class="s1">'blue'</span><span class="p">],</span>
 <span class="p">}</span>
 
-<span class="nb">map</span><span class="o">.</span><span class="n">addLayer</span><span class="p">(</span><span class="n">rain</span><span class="p">,</span> <span class="n">rain_vis</span><span class="p">,</span> <span class="s1">'Precipitation'</span><span class="p">)</span>
+<span class="nb">map</span><span class="o">.</span><span class="n">addLayer</span><span class="p">(</span><span class="n">rain</span><span class="p">,</span> <span class="n">rain_vis</span><span class="p">,</span> <span class="s1">'Precipitation (CHIRPS)'</span><span class="p">)</span>
+
+<span class="n">display</span><span class="p">(</span><span class="nb">map</span><span class="p">)</span>
+</pre></div>
+</div>
+</div>
+</div>
+</section>
+<section id="precipitation-from-nasa-s-gpm-imerg">
+<h3>Precipitation from NASA’s GPM IMERG<a class="headerlink" href="#precipitation-from-nasa-s-gpm-imerg" title="Link to this heading">#</a></h3>
+<p><a class="reference external" href="https://developers.google.com/earth-engine/datasets/catalog/NASA_GPM_L3_IMERG_V07">GPM IMERG Final Precipitation L3 Half Hourly 0.1 degree x 0.1 degree V07</a>, from the Global Precipitation Measurement (GPM) mission, led by NASA and the Japan Aerospace Exploration Agency (JAXA).</p>
+<p>IMERG combines rain measurements from a group of satellites into one map of rainfall every 30 minutes. Each image gives a rain <em>rate</em> in millimeters per hour. Since each image covers half an hour, we add up all the images and multiply by 0.5 to get the total rain in millimeters.</p>
+<p>We use the same colors as CHIRPS above, so you can compare the two rainfall maps.</p>
+<div class="cell docutils container">
+<div class="cell_input docutils container">
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">imerg</span> <span class="o">=</span> <span class="p">(</span>
+    <span class="n">ee</span><span class="o">.</span><span class="n">ImageCollection</span><span class="p">(</span><span class="s1">'NASA/GPM_L3/IMERG_V07'</span><span class="p">)</span>
+      <span class="o">.</span><span class="n">filterDate</span><span class="p">(</span><span class="n">start_date</span><span class="p">,</span> <span class="n">end_date</span><span class="p">)</span>
+      <span class="o">.</span><span class="n">select</span><span class="p">(</span><span class="s1">'precipitation'</span><span class="p">)</span>
+      <span class="o">.</span><span class="n">sum</span><span class="p">()</span>
+      <span class="o">.</span><span class="n">multiply</span><span class="p">(</span><span class="mf">0.5</span><span class="p">)</span>       <span class="c1"># Each image is mm per hour for half an hour, so multiply by 0.5</span>
+      <span class="o">.</span><span class="n">clip</span><span class="p">(</span><span class="n">region</span><span class="p">)</span>
+<span class="p">)</span>
+
+<span class="nb">map</span><span class="o">.</span><span class="n">addLayer</span><span class="p">(</span><span class="n">imerg</span><span class="p">,</span> <span class="n">rain_vis</span><span class="p">,</span> <span class="s1">'Precipitation (GPM IMERG)'</span><span class="p">)</span>
+
+<span class="n">display</span><span class="p">(</span><span class="nb">map</span><span class="p">)</span>
+</pre></div>
+</div>
+</div>
+</div>
+</section>
+<section id="soil-moisture">
+<h3>Soil Moisture<a class="headerlink" href="#soil-moisture" title="Link to this heading">#</a></h3>
+<p><a class="reference external" href="https://developers.google.com/earth-engine/datasets/catalog/NASA_SMAP_SPL4SMGP_008">SMAP L4 Global 3-hourly 9-km Surface and Root Zone Soil Moisture</a>, from NASA’s Soil Moisture Active Passive (SMAP) satellite.</p>
+<p>We’ll use <code class="docutils literal notranslate"><span class="pre">sm_surface</span></code>, the amount of water in the top 5 cm of soil. It is measured as the volume of water in each volume of soil (m³/m³). For example, 0.25 means that water fills 25% of the soil. Wet soil keeps puddles from draining away, which gives mosquito larvae more time to grow.</p>
+<div class="cell docutils container">
+<div class="cell_input docutils container">
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">soil</span> <span class="o">=</span> <span class="p">(</span>
+    <span class="n">ee</span><span class="o">.</span><span class="n">ImageCollection</span><span class="p">(</span><span class="s1">'NASA/SMAP/SPL4SMGP/008'</span><span class="p">)</span>
+      <span class="o">.</span><span class="n">filterDate</span><span class="p">(</span><span class="n">start_date</span><span class="p">,</span> <span class="n">end_date</span><span class="p">)</span>
+      <span class="o">.</span><span class="n">select</span><span class="p">(</span><span class="s1">'sm_surface'</span><span class="p">)</span>
+      <span class="o">.</span><span class="n">mean</span><span class="p">()</span>
+      <span class="o">.</span><span class="n">clip</span><span class="p">(</span><span class="n">region</span><span class="p">)</span>
+<span class="p">)</span>
+
+<span class="n">soil_vis</span> <span class="o">=</span> <span class="p">{</span>
+    <span class="s1">'min'</span><span class="p">:</span> <span class="mf">0.05</span><span class="p">,</span>
+    <span class="s1">'max'</span><span class="p">:</span> <span class="mf">0.45</span><span class="p">,</span>
+    <span class="s1">'palette'</span><span class="p">:</span> <span class="p">[</span><span class="s1">'a6611a'</span><span class="p">,</span> <span class="s1">'dfc27d'</span><span class="p">,</span> <span class="s1">'f5f5f5'</span><span class="p">,</span> <span class="s1">'80cdc1'</span><span class="p">,</span> <span class="s1">'018571'</span><span class="p">],</span>
+<span class="p">}</span>
+
+<span class="nb">map</span><span class="o">.</span><span class="n">addLayer</span><span class="p">(</span><span class="n">soil</span><span class="p">,</span> <span class="n">soil_vis</span><span class="p">,</span> <span class="s1">'Soil Moisture'</span><span class="p">)</span>
+
+<span class="n">display</span><span class="p">(</span><span class="nb">map</span><span class="p">)</span>
+</pre></div>
+</div>
+</div>
+</div>
+</section>
+<section id="humidity">
+<h3>Humidity<a class="headerlink" href="#humidity" title="Link to this heading">#</a></h3>
+<p><a class="reference external" href="https://developers.google.com/earth-engine/datasets/catalog/NASA_ORNL_DAYMET_V4">Daymet V4: Daily Surface Weather and Climatological Summaries</a>, from NASA’s Oak Ridge National Laboratory Distributed Active Archive Center (ORNL DAAC). Daymet combines weather station measurements into daily 1 km maps of North America.</p>
+<p>We’ll use <code class="docutils literal notranslate"><span class="pre">vp</span></code>, the water vapor pressure in pascals (Pa). Higher values mean there is more water in the air, so the air is more humid. Adult mosquitoes dry out in dry air, so they usually live longer when it’s humid.</p>
+<p>Note: Daymet is updated once a year, so it does not have data for the most recent months.</p>
+<div class="cell docutils container">
+<div class="cell_input docutils container">
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">humidity</span> <span class="o">=</span> <span class="p">(</span>
+    <span class="n">ee</span><span class="o">.</span><span class="n">ImageCollection</span><span class="p">(</span><span class="s1">'NASA/ORNL/DAYMET_V4'</span><span class="p">)</span>
+      <span class="o">.</span><span class="n">filterDate</span><span class="p">(</span><span class="n">start_date</span><span class="p">,</span> <span class="n">end_date</span><span class="p">)</span>
+      <span class="o">.</span><span class="n">select</span><span class="p">(</span><span class="s1">'vp'</span><span class="p">)</span>
+      <span class="o">.</span><span class="n">mean</span><span class="p">()</span>
+      <span class="o">.</span><span class="n">clip</span><span class="p">(</span><span class="n">region</span><span class="p">)</span>
+<span class="p">)</span>
+
+<span class="n">humidity_vis</span> <span class="o">=</span> <span class="p">{</span>
+    <span class="s1">'min'</span><span class="p">:</span> <span class="mi">500</span><span class="p">,</span>
+    <span class="s1">'max'</span><span class="p">:</span> <span class="mi">1600</span><span class="p">,</span>
+    <span class="s1">'palette'</span><span class="p">:</span> <span class="p">[</span><span class="s1">'fff7fb'</span><span class="p">,</span> <span class="s1">'a6bddb'</span><span class="p">,</span> <span class="s1">'3690c0'</span><span class="p">,</span> <span class="s1">'034e7b'</span><span class="p">],</span>
+<span class="p">}</span>
+
+<span class="nb">map</span><span class="o">.</span><span class="n">addLayer</span><span class="p">(</span><span class="n">humidity</span><span class="p">,</span> <span class="n">humidity_vis</span><span class="p">,</span> <span class="s1">'Humidity (Vapor Pressure)'</span><span class="p">)</span>
+
+<span class="n">display</span><span class="p">(</span><span class="nb">map</span><span class="p">)</span>
+</pre></div>
+</div>
+</div>
+</div>
+</section>
+<section id="vegetation-from-modis">
+<h3>Vegetation from MODIS<a class="headerlink" href="#vegetation-from-modis" title="Link to this heading">#</a></h3>
+<p><a class="reference external" href="https://developers.google.com/earth-engine/datasets/catalog/MODIS_061_MOD13Q1">MOD13Q1.061 Terra Vegetation Indices 16-Day Global 250m</a>, from the MODIS instrument on NASA’s Terra satellite.</p>
+<p>Earlier, we calculated NDVI ourselves from Sentinel-2 images. MODIS also provides NDVI that is already calculated. MODIS picks the clearest view from every 16 days, so there are fewer gaps from clouds. The trade-off is less detail: each MODIS pixel is 250 m wide, while Sentinel-2 pixels are 10 m wide.</p>
+<p>The values are stored with a scale factor, so we multiply them by 0.0001 to get NDVI from -1 to 1.</p>
+<div class="cell docutils container">
+<div class="cell_input docutils container">
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">modis_ndvi</span> <span class="o">=</span> <span class="p">(</span>
+    <span class="n">ee</span><span class="o">.</span><span class="n">ImageCollection</span><span class="p">(</span><span class="s1">'MODIS/061/MOD13Q1'</span><span class="p">)</span>
+      <span class="o">.</span><span class="n">filterDate</span><span class="p">(</span><span class="n">start_date</span><span class="p">,</span> <span class="n">end_date</span><span class="p">)</span>
+      <span class="o">.</span><span class="n">select</span><span class="p">(</span><span class="s1">'NDVI'</span><span class="p">)</span>
+      <span class="o">.</span><span class="n">mean</span><span class="p">()</span>
+      <span class="o">.</span><span class="n">multiply</span><span class="p">(</span><span class="mf">0.0001</span><span class="p">)</span>    <span class="c1"># Scale factor</span>
+      <span class="o">.</span><span class="n">clip</span><span class="p">(</span><span class="n">region</span><span class="p">)</span>
+<span class="p">)</span>
+
+<span class="nb">map</span><span class="o">.</span><span class="n">addLayer</span><span class="p">(</span><span class="n">modis_ndvi</span><span class="p">,</span> <span class="n">ndvi_vis</span><span class="p">,</span> <span class="s1">'NDVI (MODIS)'</span><span class="p">)</span>
 
 <span class="n">display</span><span class="p">(</span><span class="nb">map</span><span class="p">)</span>
 </pre></div>
@@ -829,7 +950,11 @@
     <span class="p">(</span><span class="s1">'Sentinel-2 satellite image'</span><span class="p">,</span> <span class="n">rgb</span><span class="p">,</span> <span class="n">rgb_vis</span><span class="p">),</span>
     <span class="p">(</span><span class="s1">'Vegetation (NDVI)'</span><span class="p">,</span> <span class="n">ndvi</span><span class="p">,</span> <span class="n">ndvi_vis</span><span class="p">),</span>
     <span class="p">(</span><span class="s1">'Water (NDWI)'</span><span class="p">,</span> <span class="n">ndwi</span><span class="p">,</span> <span class="n">ndwi_vis</span><span class="p">),</span>
-    <span class="p">(</span><span class="s1">'Precipitation'</span><span class="p">,</span> <span class="n">rain</span><span class="p">,</span> <span class="n">rain_vis</span><span class="p">),</span>
+    <span class="p">(</span><span class="s1">'Precipitation (CHIRPS)'</span><span class="p">,</span> <span class="n">rain</span><span class="p">,</span> <span class="n">rain_vis</span><span class="p">),</span>
+    <span class="p">(</span><span class="s1">'Precipitation (GPM IMERG)'</span><span class="p">,</span> <span class="n">imerg</span><span class="p">,</span> <span class="n">rain_vis</span><span class="p">),</span>
+    <span class="p">(</span><span class="s1">'Soil moisture (SMAP)'</span><span class="p">,</span> <span class="n">soil</span><span class="p">,</span> <span class="n">soil_vis</span><span class="p">),</span>
+    <span class="p">(</span><span class="s1">'Humidity (Daymet)'</span><span class="p">,</span> <span class="n">humidity</span><span class="p">,</span> <span class="n">humidity_vis</span><span class="p">),</span>
+    <span class="p">(</span><span class="s1">'Vegetation (MODIS NDVI)'</span><span class="p">,</span> <span class="n">modis_ndvi</span><span class="p">,</span> <span class="n">ndvi_vis</span><span class="p">),</span>
 <span class="p">]</span>
 
 <span class="k">for</span> <span class="n">title</span><span class="p">,</span> <span class="n">image</span><span class="p">,</span> <span class="n">colors</span> <span class="ow">in</span> <span class="n">layers</span><span class="p">:</span>
@@ -857,17 +982,33 @@
 </pre></div>
 </div>
 <img alt="../../_images/c66adc9419a06644e76f63daeb7557b481cc5a8b4af84455c2791da2b50e180f.png" src="../../_images/c66adc9419a06644e76f63daeb7557b481cc5a8b4af84455c2791da2b50e180f.png" />
-<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>Precipitation
+<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>Precipitation (CHIRPS)
 </pre></div>
 </div>
 <img alt="../../_images/c8fa468a32147b946202bdc94e2a5940644c055651b61c9e90a9ccc14d1bf8b3.png" src="../../_images/c8fa468a32147b946202bdc94e2a5940644c055651b61c9e90a9ccc14d1bf8b3.png" />
+<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>Precipitation (GPM IMERG)
+</pre></div>
+</div>
+<img alt="../../_images/c7137816da23c6d87518684ebd9c812d1380c0023c3811535edf2c2bed53bbd8.png" src="../../_images/c7137816da23c6d87518684ebd9c812d1380c0023c3811535edf2c2bed53bbd8.png" />
+<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>Soil moisture (SMAP)
+</pre></div>
+</div>
+<img alt="../../_images/cd98fed58b973d5304b04a7e754e0c8c4c613d502ea722ca8d92982d0fda7fc8.png" src="../../_images/cd98fed58b973d5304b04a7e754e0c8c4c613d502ea722ca8d92982d0fda7fc8.png" />
+<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>Humidity (Daymet)
+</pre></div>
+</div>
+<img alt="../../_images/a587c840338a62a86928a8194bd63208f6be108566dbb47fb885868eb04db6a6.png" src="../../_images/a587c840338a62a86928a8194bd63208f6be108566dbb47fb885868eb04db6a6.png" />
+<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>Vegetation (MODIS NDVI)
+</pre></div>
+</div>
+<img alt="../../_images/bf077d7d6afc5026ee358ba43622fde217543f8da92ef328ffd81af2a396aa14.png" src="../../_images/bf077d7d6afc5026ee358ba43622fde217543f8da92ef328ffd81af2a396aa14.png" />
 </div>
 </div>
 </section>
 <section id="final-map">
 <h3>Final Map<a class="headerlink" href="#final-map" title="Link to this heading">#</a></h3>
 <p>By using <code class="docutils literal notranslate"><span class="pre">map.add_layer_control()</span></code>, we can add the option to select which data on the map we want to see. In the interactive map below, you can click on the menu in the upper right to select which layers.</p>
-<p>Note that the layer on the bottom is viewed first, so if all the layers are checked, then “Precipitation” will be displayed as the top layer on the map.</p>
+<p>Note that the layer on the bottom is viewed first, so if all the layers are checked, then the last layer we added (“NDVI (MODIS)”) will be displayed as the top layer on the map.</p>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
 <div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="nb">map</span><span class="o">.</span><span class="n">add_layer_control</span><span class="p">()</span>
@@ -1591,11 +1732,185 @@
             </div><img alt="../../_images/485ea633abf5ea63d4e2bd8f9d0589d63b9940cf3558944c08627474c6ca6d0b.png" src="../../_images/485ea633abf5ea63d4e2bd8f9d0589d63b9940cf3558944c08627474c6ca6d0b.png" />
 </div>
 </div>
+<section id="comparing-two-rainfall-products">
+<h3>Comparing Two Rainfall Products<a class="headerlink" href="#comparing-two-rainfall-products" title="Link to this heading">#</a></h3>
+<p>We mapped rainfall from two sources: CHIRPS and NASA’s GPM IMERG. Both use satellites, but in different ways. CHIRPS also uses rain gauges on the ground. IMERG combines microwave and infrared measurements from many satellites, every 30 minutes.</p>
+<p>Let’s compare the total rainfall in each month of 2024 at one location.</p>
+<div class="cell docutils container">
+<div class="cell_input docutils container">
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">point</span> <span class="o">=</span> <span class="n">ee</span><span class="o">.</span><span class="n">Geometry</span><span class="o">.</span><span class="n">Point</span><span class="p">([</span><span class="o">-</span><span class="mf">80.469649</span><span class="p">,</span> <span class="mf">26.030573</span><span class="p">])</span>
+<span class="n">months</span> <span class="o">=</span> <span class="n">pd</span><span class="o">.</span><span class="n">date_range</span><span class="p">(</span><span class="s1">'2024-01-01'</span><span class="p">,</span> <span class="s1">'2025-01-01'</span><span class="p">,</span> <span class="n">freq</span><span class="o">=</span><span class="s1">'MS'</span><span class="p">)</span>   <span class="c1"># The first day of each month</span>
+
+<span class="n">monthly_rain</span> <span class="o">=</span> <span class="p">[]</span>
+<span class="k">for</span> <span class="n">start</span><span class="p">,</span> <span class="n">end</span> <span class="ow">in</span> <span class="nb">zip</span><span class="p">(</span><span class="n">months</span><span class="p">[:</span><span class="o">-</span><span class="mi">1</span><span class="p">],</span> <span class="n">months</span><span class="p">[</span><span class="mi">1</span><span class="p">:]):</span>
+    <span class="n">chirps_total</span> <span class="o">=</span> <span class="p">(</span><span class="n">ee</span><span class="o">.</span><span class="n">ImageCollection</span><span class="p">(</span><span class="s1">'UCSB-CHG/CHIRPS/DAILY'</span><span class="p">)</span>
+                    <span class="o">.</span><span class="n">filterDate</span><span class="p">(</span><span class="n">start</span><span class="o">.</span><span class="n">strftime</span><span class="p">(</span><span class="s1">'%Y-%m-</span><span class="si">%d</span><span class="s1">'</span><span class="p">),</span> <span class="n">end</span><span class="o">.</span><span class="n">strftime</span><span class="p">(</span><span class="s1">'%Y-%m-</span><span class="si">%d</span><span class="s1">'</span><span class="p">))</span>
+                    <span class="o">.</span><span class="n">select</span><span class="p">(</span><span class="s1">'precipitation'</span><span class="p">)</span>
+                    <span class="o">.</span><span class="n">sum</span><span class="p">())</span>
+    <span class="n">imerg_total</span> <span class="o">=</span> <span class="p">(</span><span class="n">ee</span><span class="o">.</span><span class="n">ImageCollection</span><span class="p">(</span><span class="s1">'NASA/GPM_L3/IMERG_V07'</span><span class="p">)</span>
+                   <span class="o">.</span><span class="n">filterDate</span><span class="p">(</span><span class="n">start</span><span class="o">.</span><span class="n">strftime</span><span class="p">(</span><span class="s1">'%Y-%m-</span><span class="si">%d</span><span class="s1">'</span><span class="p">),</span> <span class="n">end</span><span class="o">.</span><span class="n">strftime</span><span class="p">(</span><span class="s1">'%Y-%m-</span><span class="si">%d</span><span class="s1">'</span><span class="p">))</span>
+                   <span class="o">.</span><span class="n">select</span><span class="p">(</span><span class="s1">'precipitation'</span><span class="p">)</span>
+                   <span class="o">.</span><span class="n">sum</span><span class="p">()</span>
+                   <span class="o">.</span><span class="n">multiply</span><span class="p">(</span><span class="mf">0.5</span><span class="p">))</span>
+    <span class="n">monthly_rain</span><span class="o">.</span><span class="n">append</span><span class="p">({</span>
+        <span class="s1">'Month'</span><span class="p">:</span> <span class="n">start</span><span class="o">.</span><span class="n">strftime</span><span class="p">(</span><span class="s1">'%b'</span><span class="p">),</span>
+        <span class="s1">'CHIRPS'</span><span class="p">:</span> <span class="n">chirps_total</span><span class="o">.</span><span class="n">reduceRegion</span><span class="p">(</span><span class="n">ee</span><span class="o">.</span><span class="n">Reducer</span><span class="o">.</span><span class="n">first</span><span class="p">(),</span> <span class="n">point</span><span class="p">,</span> <span class="mi">5566</span><span class="p">)</span><span class="o">.</span><span class="n">get</span><span class="p">(</span><span class="s1">'precipitation'</span><span class="p">),</span>
+        <span class="s1">'GPM IMERG'</span><span class="p">:</span> <span class="n">imerg_total</span><span class="o">.</span><span class="n">reduceRegion</span><span class="p">(</span><span class="n">ee</span><span class="o">.</span><span class="n">Reducer</span><span class="o">.</span><span class="n">first</span><span class="p">(),</span> <span class="n">point</span><span class="p">,</span> <span class="mi">11132</span><span class="p">)</span><span class="o">.</span><span class="n">get</span><span class="p">(</span><span class="s1">'precipitation'</span><span class="p">),</span>
+    <span class="p">})</span>
+
+<span class="c1"># Ask Earth Engine for all 12 months at once, then make a table</span>
+<span class="n">monthly_rain</span> <span class="o">=</span> <span class="n">pd</span><span class="o">.</span><span class="n">DataFrame</span><span class="p">(</span><span class="n">ee</span><span class="o">.</span><span class="n">List</span><span class="p">(</span><span class="n">monthly_rain</span><span class="p">)</span><span class="o">.</span><span class="n">getInfo</span><span class="p">())[[</span><span class="s1">'Month'</span><span class="p">,</span> <span class="s1">'CHIRPS'</span><span class="p">,</span> <span class="s1">'GPM IMERG'</span><span class="p">]]</span>
+<span class="n">monthly_rain</span><span class="p">[[</span><span class="s1">'CHIRPS'</span><span class="p">,</span> <span class="s1">'GPM IMERG'</span><span class="p">]]</span> <span class="o">=</span> <span class="n">monthly_rain</span><span class="p">[[</span><span class="s1">'CHIRPS'</span><span class="p">,</span> <span class="s1">'GPM IMERG'</span><span class="p">]]</span><span class="o">.</span><span class="n">round</span><span class="p">(</span><span class="mi">1</span><span class="p">)</span>
+<span class="n">monthly_rain</span>
+</pre></div>
+</div>
+</div>
+<div class="cell_output docutils container">
+<div class="output text_html"><div>
+<style scoped>
+    .dataframe tbody tr th:only-of-type {
+        vertical-align: middle;
+    }
+
+    .dataframe tbody tr th {
+        vertical-align: top;
+    }
+
+    .dataframe thead th {
+        text-align: right;
+    }
+</style>
+<table border="1" class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th></th>
+      <th>Month</th>
+      <th>CHIRPS</th>
+      <th>GPM IMERG</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <th>0</th>
+      <td>Jan</td>
+      <td>34.9</td>
+      <td>42.9</td>
+    </tr>
+    <tr>
+      <th>1</th>
+      <td>Feb</td>
+      <td>55.4</td>
+      <td>65.4</td>
+    </tr>
+    <tr>
+      <th>2</th>
+      <td>Mar</td>
+      <td>115.0</td>
+      <td>115.1</td>
+    </tr>
+    <tr>
+      <th>3</th>
+      <td>Apr</td>
+      <td>21.3</td>
+      <td>35.1</td>
+    </tr>
+    <tr>
+      <th>4</th>
+      <td>May</td>
+      <td>61.4</td>
+      <td>72.3</td>
+    </tr>
+    <tr>
+      <th>5</th>
+      <td>Jun</td>
+      <td>281.0</td>
+      <td>450.7</td>
+    </tr>
+    <tr>
+      <th>6</th>
+      <td>Jul</td>
+      <td>89.8</td>
+      <td>129.4</td>
+    </tr>
+    <tr>
+      <th>7</th>
+      <td>Aug</td>
+      <td>250.3</td>
+      <td>300.4</td>
+    </tr>
+    <tr>
+      <th>8</th>
+      <td>Sep</td>
+      <td>270.1</td>
+      <td>240.0</td>
+    </tr>
+    <tr>
+      <th>9</th>
+      <td>Oct</td>
+      <td>124.6</td>
+      <td>202.3</td>
+    </tr>
+    <tr>
+      <th>10</th>
+      <td>Nov</td>
+      <td>31.6</td>
+      <td>1.5</td>
+    </tr>
+    <tr>
+      <th>11</th>
+      <td>Dec</td>
+      <td>52.9</td>
+      <td>44.7</td>
+    </tr>
+  </tbody>
+</table>
+</div></div></div>
+</div>
+<div class="cell docutils container">
+<div class="cell_input docutils container">
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">monthly_rain</span><span class="o">.</span><span class="n">plot</span><span class="p">(</span><span class="n">x</span><span class="o">=</span><span class="s1">'Month'</span><span class="p">,</span> <span class="n">kind</span><span class="o">=</span><span class="s1">'bar'</span><span class="p">,</span> <span class="n">figsize</span><span class="o">=</span><span class="p">(</span><span class="mi">10</span><span class="p">,</span> <span class="mi">5</span><span class="p">),</span> <span class="n">color</span><span class="o">=</span><span class="p">[</span><span class="s1">'#7fcdbb'</span><span class="p">,</span> <span class="s1">'#2c7fb8'</span><span class="p">])</span>
+<span class="n">plt</span><span class="o">.</span><span class="n">title</span><span class="p">(</span><span class="s1">'Monthly Rainfall in 2024: CHIRPS vs. GPM IMERG'</span><span class="p">)</span>
+<span class="n">plt</span><span class="o">.</span><span class="n">ylabel</span><span class="p">(</span><span class="s1">'Rainfall (mm)'</span><span class="p">)</span>
+<span class="n">plt</span><span class="o">.</span><span class="n">xlabel</span><span class="p">(</span><span class="s1">''</span><span class="p">)</span>
+<span class="n">plt</span><span class="o">.</span><span class="n">xticks</span><span class="p">(</span><span class="n">rotation</span><span class="o">=</span><span class="mi">0</span><span class="p">)</span>
+<span class="n">plt</span><span class="o">.</span><span class="n">tight_layout</span><span class="p">()</span>
+<span class="n">plt</span><span class="o">.</span><span class="n">show</span><span class="p">()</span>
+
+<span class="nb">print</span><span class="p">(</span><span class="s1">'Total rainfall in 2024 (mm):'</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="n">monthly_rain</span><span class="p">[[</span><span class="s1">'CHIRPS'</span><span class="p">,</span> <span class="s1">'GPM IMERG'</span><span class="p">]]</span><span class="o">.</span><span class="n">sum</span><span class="p">()</span><span class="o">.</span><span class="n">round</span><span class="p">(</span><span class="mi">0</span><span class="p">))</span>
+<span class="nb">print</span><span class="p">(</span><span class="s1">'Correlation between the two:'</span><span class="p">,</span> <span class="nb">round</span><span class="p">(</span><span class="n">monthly_rain</span><span class="p">[</span><span class="s1">'CHIRPS'</span><span class="p">]</span><span class="o">.</span><span class="n">corr</span><span class="p">(</span><span class="n">monthly_rain</span><span class="p">[</span><span class="s1">'GPM IMERG'</span><span class="p">]),</span> <span class="mi">2</span><span class="p">))</span>
+</pre></div>
+</div>
+</div>
+<div class="cell_output docutils container">
+<img alt="../../_images/0f7433c794f760ebd0dcd368de2f66e4ff69de680e2fa325d069e090376c2d48.png" src="../../_images/0f7433c794f760ebd0dcd368de2f66e4ff69de680e2fa325d069e090376c2d48.png" />
+<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>Total rainfall in 2024 (mm):
+CHIRPS       1388.0
+GPM IMERG    1700.0
+dtype: float64
+Correlation between the two: 0.94
+</pre></div>
+</div>
+</div>
+</div>
+<p>The two products agree on the pattern: in both, Florida’s rainy season (June through October) has much more rain than the rest of the year, and the monthly totals rise and fall together (a correlation close to 1). But they don’t agree on the amounts. At this location, IMERG measured more rain than CHIRPS for most of 2024, especially in June, and much less in November.</p>
+<p>Which one is right? We can’t tell from satellites alone. To check, scientists compare satellite rainfall with rain gauges on the ground, just like GLOBE observations are used to check other satellite data. For our mosquito lessons, the most important thing is to pick one rainfall product and use it for every observation, so that the comparisons are fair.</p>
 <p>References</p>
 <ul class="simple">
 <li><p>Code: <a class="reference external" href="https://github.com/renelikestacos/Google-Earth-Engine-Python-Examples/blob/master/004_EE_Retrieve_Proba-V_NDVI_Time-Series.ipynb">Display Proba-V NDVI (Normalized Difference Vegetation Index) Time-Series</a></p></li>
-<li><p>Data: <a class="reference external" href="https://developers.google.com/earth-engine/datasets/catalog/COPERNICUS_S2_SR_HARMONIZED">Harmonized Sentinel-2 MSI: MultiSpectral Instrument, Level-2A (SR)</a></p></li>
+<li><p>Data:</p>
+<ul>
+<li><p><a class="reference external" href="https://developers.google.com/earth-engine/datasets/catalog/MODIS_061_MOD11A1">MOD11A1.061 Terra Land Surface Temperature and Emissivity Daily Global 1km</a> (NASA)</p></li>
+<li><p><a class="reference external" href="https://developers.google.com/earth-engine/datasets/catalog/MODIS_061_MOD13Q1">MOD13Q1.061 Terra Vegetation Indices 16-Day Global 250m</a> (NASA)</p></li>
+<li><p><a class="reference external" href="https://developers.google.com/earth-engine/datasets/catalog/NASA_GPM_L3_IMERG_V07">GPM IMERG Final Precipitation L3 Half Hourly V07</a> (NASA and JAXA)</p></li>
+<li><p><a class="reference external" href="https://developers.google.com/earth-engine/datasets/catalog/NASA_SMAP_SPL4SMGP_008">SMAP L4 Global 3-hourly 9-km Surface and Root Zone Soil Moisture</a> (NASA)</p></li>
+<li><p><a class="reference external" href="https://developers.google.com/earth-engine/datasets/catalog/NASA_ORNL_DAYMET_V4">Daymet V4: Daily Surface Weather and Climatological Summaries</a> (NASA ORNL DAAC)</p></li>
+<li><p><a class="reference external" href="https://developers.google.com/earth-engine/datasets/catalog/COPERNICUS_S2_SR_HARMONIZED">Harmonized Sentinel-2 MSI: MultiSpectral Instrument, Level-2A (SR)</a> (European Space Agency)</p></li>
+<li><p><a class="reference external" href="https://developers.google.com/earth-engine/datasets/catalog/UCSB-CHG_CHIRPS_DAILY">CHIRPS Daily, Version 2.0 Final</a> (Climate Hazards Center, UC Santa Barbara)</p></li>
 </ul>
+</li>
+</ul>
+</section>
 </section>
 </section>
 
@@ -1671,10 +1986,17 @@
 <li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#normalized-difference-vegetation-index-ndvi">Normalized Difference Vegetation Index (NDVI)</a></li>
 <li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#normalized-difference-water-index-ndwi">Normalized Difference Water Index (NDWI)</a></li>
 <li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#precipitation">Precipitation</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#precipitation-from-nasa-s-gpm-imerg">Precipitation from NASA’s GPM IMERG</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#soil-moisture">Soil Moisture</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#humidity">Humidity</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#vegetation-from-modis">Vegetation from MODIS</a></li>
 <li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#final-map">Final Map</a></li>
 </ul>
 </li>
-<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#data-over-time">Data Over Time</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#data-over-time">Data Over Time</a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#comparing-two-rainfall-products">Comparing Two Rainfall Products</a></li>
+</ul>
+</li>
 </ul>
   </nav></div>
 

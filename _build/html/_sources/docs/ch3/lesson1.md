@@ -60,3 +60,28 @@ Image from [NASA Earth Observatory](https://earthobservatory.nasa.gov/)
 Image from [NASA Jet Propulsion Laboratory](https://esto.nasa.gov/nasa-software-leverages-hyperspectral-data-to-better-understand-climate-change/)
 
 **Temporal resolution** is the time that it takes for a satellite to complete an orbit and revisit an observation area depending on the orbit, the instrument’s individual characteristics, and the horizontal distance covering a satellite sensor. Polar orbiting platforms have temporal resolutions that vary from 1 to 16 days. A satellite with a temporal resolution of 16 days, for example, would be better for capturing bi-monthly changes rather than daily changes.
+
+## NASA Data for Studying Mosquito Habitats
+
+Mosquito larvae need standing water, warmth, and (often) nearby plants. No satellite can see a mosquito, but NASA missions measure each of these conditions. The table below lists NASA data that are useful for studying mosquito habitats. All of them are free and available in Google Earth Engine, which we use in the coding lessons.
+
+| Mission or product | What it measures | Pixel size | How often | Why it matters for mosquitoes | Earth Engine ID |
+|---|---|---|---|---|---|
+| [Landsat 8 and 9](https://landsat.gsfc.nasa.gov/) (NASA and USGS) | Visible and infrared light, and surface heat | 30 m | Every 8 days (both satellites together) | Vegetation, water, and land cover; the Landsat program has records back to 1972 | `LANDSAT/LC09/C02/T1_L2` |
+| [HLS: Harmonized Landsat and Sentinel-2](https://www.earthdata.nasa.gov/data/projects/hls) | Landsat and Sentinel-2 images, adjusted by NASA so they can be used together | 30 m | About every 2 to 3 days | More cloud-free views of vegetation (NDVI) and water (NDWI) | `NASA/HLS/HLSL30/v002`, `NASA/HLS/HLSS30/v002` |
+| [MODIS](https://www.earthdata.nasa.gov/data/instruments/modis) (Terra and Aqua satellites) | Land surface temperature | 1 km | Daily | Warm water helps larvae grow faster | `MODIS/061/MOD11A1` |
+| MODIS vegetation index | Vegetation greenness (NDVI) | 250 m | Every 16 days | Plants give shade and food; a long, steady record since 2000 | `MODIS/061/MOD13Q1` |
+| [GPM IMERG](https://gpm.nasa.gov/data/imerg) (NASA and JAXA) | Rainfall | About 10 km | Every 30 minutes | Rain fills containers and puddles where larvae live | `NASA/GPM_L3/IMERG_V07` |
+| [SMAP](https://smap.jpl.nasa.gov/) | Soil moisture | 9 km | Every 3 hours | Wet soil means puddles last longer | `NASA/SMAP/SPL4SMGP/008` |
+| [Daymet](https://daymet.ornl.gov/) (NASA ORNL DAAC) | Daily weather, including water vapor (humidity) | 1 km | Daily (North America) | Adult mosquitoes live longer in humid air | `NASA/ORNL/DAYMET_V4` |
+| [VIIRS](https://www.earthdata.nasa.gov/data/instruments/viirs) (NASA and NOAA) | Lights at night | About 500 m | Monthly | More lights where there are more people, influencing mosquito risk of spreading disease to people | `NOAA/VIIRS/DNB/MONTHLY_V1/VCMSLCFG` |
+| [NASADEM](https://www.earthdata.nasa.gov/data/catalog/lpcloud-nasadem-hgt-001) (from the SRTM mission) | Elevation (height of the land) | 30 m | Once (2000) | Water collects in low places | `NASA/NASADEM_HGT/001` |
+| [SEDAC](https://www.earthdata.nasa.gov/centers/sedac-daac) population data | Number of people per square kilometer | About 1 km | Every 5 years | More people means more containers, and more people who could be bitten | `CIESIN/GPWv411/GPW_Population_Density` |
+
+There are trade-offs between these datasets. For example, Landsat and HLS show small features like a single pond (30 m pixels) but can't see through clouds. GPM IMERG measures rain every 30 minutes, but each pixel covers about 10 km. When choosing data, think about the size of what you want to see and how quickly it changes.
+
+This book also uses some data from other sources:
+
+- **Sentinel-2** satellite images, from the European Space Agency's Copernicus program.
+- **CHIRPS** rainfall, from the Climate Hazards Center at the University of California, Santa Barbara.
+- **LCMS** land use and land cover maps, from the U.S. Forest Service.
