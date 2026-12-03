@@ -59,6 +59,31 @@ Finally, GLOBE Observer data is open and accessible. Anyone – from a NASA rese
 
 By contributing, you’re not only advancing science globally; you’re also creating a resource that communities and learners can use to understand and improve their local environment.
 
+## How GLOBE and NASA Satellites Work Together
+
+NASA satellites and GLOBE observers measure the same planet in two different ways. Satellites see large areas often, but only from far away. Observers see a small spot in great detail, but only where and when someone goes outside. Each one helps the other.
+
+**How ground observations help satellites**
+
+- **Validation (checking the answer).** Scientists use satellite measurements to make products like land surface temperature, soil moisture, or land cover maps. To know if a product is right, they compare it with measurements taken on the ground at the same place and time. GLOBE observations are one source of these ground measurements.
+- **Training data (teaching by example).** Computer programs that turn satellite images into land cover maps learn from examples. A GLOBE land cover photo labeled “forest” or “water” is the kind of example these programs need.
+- **Satellite matches.** When you report clouds in the GLOBE Observer app, NASA can send you a “satellite match”: what a satellite saw over your location at about the same time. This lets you compare your view from the ground with the view from space.
+- **A long history.** GLOBE has supported NASA missions for many years. For example, GLOBE created a soil moisture protocol so that students could collect measurements to compare with NASA’s SMAP (Soil Moisture Active Passive) satellite.
+
+**How satellites help mosquito science**
+
+Satellites can’t see mosquito larvae, but they can measure the conditions that larvae need. Throughout this book, we’ll combine GLOBE Mosquito Habitat Mapper observations with NASA Earth observation data such as:
+
+| What larvae need | What the satellite measures | NASA data source |
+|---|---|---|
+| Warm water | Land surface temperature | MODIS (Terra and Aqua satellites) |
+| Standing water from recent rain | Rainfall | GPM IMERG (Global Precipitation Measurement) |
+| Wet ground where puddles last | Soil moisture | SMAP |
+| Humid air, so adult mosquitoes live longer | Water vapor in the air | Daymet |
+| Plants for shade and food | Vegetation greenness (NDVI) | Landsat, HLS, and MODIS |
+
+When we put a GLOBE observation (larvae found or not found, at a certain place and date) next to the satellite measurements from the days before it, we can ask: *what conditions do places with larvae have in common?* This is the main idea behind the mosquito habitat models in this book.
+
 ## The Land Cover Tool: Mapping Our Environment
 One of the main tools in the GLOBE Observer app is the Land Cover tool. Land cover simply describes what covers the ground in a given area – for example, is it forest, grass, water, pavement, buildings, or bare soil?
 
@@ -144,10 +169,17 @@ In summary, GLOBE Observer is a gateway to doing real science with a simple tool
 
 Links to Get Started:
 
-- [GLOBE Observer App](https://observer.globe.gov/do-globe-observer/getting-started/creating-an-account): Download or learn more at the official site [science.nasa.gov](science.nasa.gov).
+- [GLOBE Observer App](https://observer.globe.gov/do-globe-observer/getting-started/creating-an-account): Download the app from the [GLOBE Observer website](https://observer.globe.gov/about/get-the-app).
 - [GLOBE Land Cover](https://observer.globe.gov/do-globe-observer/land-cover): Read about the land cover tool and see tutorials on the GLOBE Observer website.
 - [GLOBE Mosquito Habitat Mapper](https://observer.globe.gov/do-globe-observer/mosquito-habitats): Learn more about using this tool and find safety tips in the GLOBE Observer toolkit You can also find a Mosquito Habitat Mapper guide and even a fun mosquito bingo activity in the resources.
 - [GLOBE Program Data](https://www.globe.gov/globe-data/retrieve-data): View and download GLOBE data (including Land Cover and Mosquito observations) via GLOBE’s visualization system and data access tools. Try looking at your own observation on the map!
 - [Student Research Examples](https://www.globe.gov/web/united-states-of-america/home/student-research-symposia): Explore student projects that used GLOBE data for inspiration. (Perhaps your project will join this list in the future!)
+
+Links to NASA Earth Observation Data:
+
+- [NASA Earthdata](https://www.earthdata.nasa.gov/): NASA’s home for Earth science data. Search for datasets, read short guides about each topic (like rainfall or vegetation), and download data with a free Earthdata login.
+- [NASA Worldview](https://worldview.earthdata.nasa.gov/): Browse daily satellite images of the whole Earth in your web browser, with no coding needed. Try finding your town on a cloudy day and a clear day.
+- [NASA ARSET](https://www.earthdata.nasa.gov/data/projects/arset): NASA’s Applied Remote Sensing Training program. ARSET offers free online trainings, for beginners and beyond, on using satellite data for topics like health, water, and disasters.
+- [GLOBE Observer Satellite Matching](https://observer.globe.gov/do-globe-observer/clouds/science#satellitematching): Learn how GLOBE cloud observations are matched with NASA satellite images.
 
 By exploring these resources, you can deepen your involvement and make the most of what GLOBE Observer has to offer. Happy exploring – we can’t wait to see what you contribute to this global endeavor.

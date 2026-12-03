@@ -34,7 +34,7 @@
     <link rel="stylesheet" type="text/css" href="../../_static/styles/sphinx-book-theme.css?v=3c74b3bc" />
     <link rel="stylesheet" type="text/css" href="../../_static/togglebutton.css?v=9c3e77be" />
     <link rel="stylesheet" type="text/css" href="../../_static/copybutton.css?v=76b2166b" />
-    <link rel="stylesheet" type="text/css" href="../../_static/mystnb.11b39860a7a0cbfd473a3ad8a317855267ff0bd372690045ca344a6b62be495e.css" />
+    <link rel="stylesheet" type="text/css" href="../../_static/mystnb.11b39860a7a0cbfd473a3ad8a317855267ff0bd372690045ca344a6b62be495e.css?v=8cd3d715" />
     <link rel="stylesheet" type="text/css" href="../../_static/sphinx-thebe.css?v=4fa983c6" />
     <link rel="stylesheet" type="text/css" href="../../_static/sphinx-design.min.css?v=6a604523" />
   
@@ -153,6 +153,10 @@
     </div>
   
 
+  
+    <button class="pst-navbar-icon sidebar-toggle secondary-toggle" aria-label="On this page">
+      <span class="fa-solid fa-outdent"></span>
+    </button>
   
 </div>
 
@@ -465,7 +469,9 @@
 <button class="btn btn-sm pst-navbar-icon search-button search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
     <i class="fa-solid fa-magnifying-glass fa-lg"></i>
 </button>
-
+<button class="sidebar-toggle secondary-toggle btn btn-sm pst-navbar-icon" title="Toggle secondary sidebar" data-bs-placement="bottom" data-bs-toggle="tooltip">
+    <span class="fa-solid fa-list"></span>
+</button>
 </div></div>
       
     </div>
@@ -481,6 +487,14 @@
     <div id="print-main-content">
         <div id="jb-print-toc">
             
+            <div>
+                <h2> Contents </h2>
+            </div>
+            <nav aria-label="Page">
+                <ul class="pst-show_toc_level nav section-nav flex-column">
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#try-it-with-nasa-s-hls-data">Try It with NASA’s HLS Data</a></li>
+</ul>
+            </nav>
         </div>
     </div>
 </div>
@@ -494,7 +508,7 @@
 <section class="tex2jax_ignore mathjax_ignore" id="zooming-in-with-satellites">
 <h1>Zooming in with Satellites<a class="headerlink" href="#zooming-in-with-satellites" title="Link to this heading">#</a></h1>
 <p>This lesson shows how to use Earth Engine and geemap to find and visualize the clearest available satellite image over a site near a specified date. By adjusting filters and using sorting, you can display the most usable image (with minimal clouds obscuring the image).</p>
-<p>We will use images from Sentinel-2, a pair of satellites from the European Space Agency’s Copernicus program that photograph the same place about every five days.</p>
+<p>We will use images from Sentinel-2, a pair of satellites from the European Space Agency’s Copernicus program that photograph the same place about every five days. At the end, we’ll search again using NASA’s Harmonized Landsat and Sentinel-2 (HLS) data, which combines more satellites.</p>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
 <div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="kn">import</span><span class="w"> </span><span class="nn">ee</span>
@@ -643,6 +657,87 @@
 <img alt="../../_images/5ee56c85a52364da1988576f02f6322066bfebfec3acfa84e5d12298b025c577.png" src="../../_images/5ee56c85a52364da1988576f02f6322066bfebfec3acfa84e5d12298b025c577.png" />
 </div>
 </div>
+<section id="try-it-with-nasa-s-hls-data">
+<h2>Try It with NASA’s HLS Data<a class="headerlink" href="#try-it-with-nasa-s-hls-data" title="Link to this heading">#</a></h2>
+<p>NASA’s <a class="reference external" href="https://www.earthdata.nasa.gov/data/projects/hls">Harmonized Landsat and Sentinel-2 (HLS)</a> project combines images from two satellite programs:</p>
+<ul class="simple">
+<li><p><strong>Landsat 8 and 9</strong>, from NASA and the U.S. Geological Survey</p></li>
+<li><p><strong>Sentinel-2</strong>, from the European Space Agency</p></li>
+</ul>
+<p>NASA adjusts the images so that they match: the same 30 m pixels, the same map grid, and the same brightness scale. With all of these satellites together, HLS sees each place about every 2 to 3 days, so there is a better chance of finding a clear day.</p>
+<p>In Earth Engine, HLS comes as two collections: <code class="docutils literal notranslate"><span class="pre">HLSL30</span></code> (images from Landsat) and <code class="docutils literal notranslate"><span class="pre">HLSS30</span></code> (images from Sentinel-2). We’ll put them together and search the same time window as above.</p>
+<div class="cell docutils container">
+<div class="cell_input docutils container">
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="c1"># Keep the blue, green, and red bands (B2, B3, B4), which have the same names in both collections</span>
+<span class="n">hls_landsat</span> <span class="o">=</span> <span class="n">ee</span><span class="o">.</span><span class="n">ImageCollection</span><span class="p">(</span><span class="s2">"NASA/HLS/HLSL30/v002"</span><span class="p">)</span><span class="o">.</span><span class="n">select</span><span class="p">([</span><span class="s1">'B2'</span><span class="p">,</span> <span class="s1">'B3'</span><span class="p">,</span> <span class="s1">'B4'</span><span class="p">])</span>
+<span class="n">hls_sentinel</span> <span class="o">=</span> <span class="n">ee</span><span class="o">.</span><span class="n">ImageCollection</span><span class="p">(</span><span class="s2">"NASA/HLS/HLSS30/v002"</span><span class="p">)</span><span class="o">.</span><span class="n">select</span><span class="p">([</span><span class="s1">'B2'</span><span class="p">,</span> <span class="s1">'B3'</span><span class="p">,</span> <span class="s1">'B4'</span><span class="p">])</span>
+
+<span class="n">hls_collection</span> <span class="o">=</span> <span class="p">(</span>
+    <span class="n">hls_landsat</span><span class="o">.</span><span class="n">merge</span><span class="p">(</span><span class="n">hls_sentinel</span><span class="p">)</span>             <span class="c1"># Put both collections together</span>
+    <span class="o">.</span><span class="n">filterBounds</span><span class="p">(</span><span class="n">point</span><span class="p">)</span>                        <span class="c1"># Only images over your point</span>
+    <span class="o">.</span><span class="n">filterDate</span><span class="p">(</span><span class="n">start_date</span><span class="p">,</span> <span class="n">end_date</span><span class="p">)</span>           <span class="c1"># Within date window</span>
+    <span class="o">.</span><span class="n">sort</span><span class="p">(</span><span class="s1">'CLOUD_COVERAGE'</span><span class="p">)</span>                     <span class="c1"># Sorted so the least cloudy image comes first</span>
+<span class="p">)</span>
+
+<span class="c1"># Grabs the least cloudy image in your window</span>
+<span class="n">hls_image</span> <span class="o">=</span> <span class="n">hls_collection</span><span class="o">.</span><span class="n">first</span><span class="p">()</span>
+
+<span class="nb">print</span><span class="p">(</span><span class="s1">'Sentinel-2 images in the window:'</span><span class="p">,</span> <span class="n">collection</span><span class="o">.</span><span class="n">size</span><span class="p">()</span><span class="o">.</span><span class="n">getInfo</span><span class="p">())</span>
+<span class="nb">print</span><span class="p">(</span><span class="s1">'HLS images in the window:'</span><span class="p">,</span> <span class="n">hls_collection</span><span class="o">.</span><span class="n">size</span><span class="p">()</span><span class="o">.</span><span class="n">getInfo</span><span class="p">())</span>
+</pre></div>
+</div>
+</div>
+<div class="cell_output docutils container">
+<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>Sentinel-2 images in the window: 24
+</pre></div>
+</div>
+<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>HLS images in the window: 30
+</pre></div>
+</div>
+</div>
+</div>
+<p>HLS has more images to choose from, because it includes Landsat images as well as Sentinel-2 images. Next, let’s add the least cloudy HLS image to the map.</p>
+<div class="cell docutils container">
+<div class="cell_input docutils container">
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="c1"># Get the image's capture date and cloudiness percentage</span>
+<span class="n">hls_date</span> <span class="o">=</span> <span class="n">ee</span><span class="o">.</span><span class="n">Date</span><span class="p">(</span><span class="n">hls_image</span><span class="o">.</span><span class="n">get</span><span class="p">(</span><span class="s2">"system:time_start"</span><span class="p">))</span><span class="o">.</span><span class="n">format</span><span class="p">(</span><span class="s2">"YYYY-MM-dd"</span><span class="p">)</span><span class="o">.</span><span class="n">getInfo</span><span class="p">()</span>
+<span class="n">hls_cloud</span> <span class="o">=</span> <span class="n">hls_image</span><span class="o">.</span><span class="n">get</span><span class="p">(</span><span class="s1">'CLOUD_COVERAGE'</span><span class="p">)</span><span class="o">.</span><span class="n">getInfo</span><span class="p">()</span>
+<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s1">'Least cloudy HLS image: </span><span class="si">{</span><span class="n">hls_date</span><span class="si">}</span><span class="s1"> (</span><span class="si">{</span><span class="n">hls_cloud</span><span class="si">}</span><span class="s1">% cloud)'</span><span class="p">)</span>
+
+<span class="c1"># HLS values are already scaled from 0 to 1, so the max is 0.3 instead of 3000</span>
+<span class="n">hls_vis</span> <span class="o">=</span> <span class="p">{</span><span class="s1">'bands'</span><span class="p">:</span> <span class="p">[</span><span class="s1">'B4'</span><span class="p">,</span> <span class="s1">'B3'</span><span class="p">,</span> <span class="s1">'B2'</span><span class="p">],</span> <span class="s1">'min'</span><span class="p">:</span> <span class="mi">0</span><span class="p">,</span> <span class="s1">'max'</span><span class="p">:</span> <span class="mf">0.3</span><span class="p">}</span>
+<span class="nb">map</span><span class="o">.</span><span class="n">addLayer</span><span class="p">(</span><span class="n">hls_image</span><span class="p">,</span> <span class="n">hls_vis</span><span class="p">,</span> <span class="sa">f</span><span class="s1">'HLS: </span><span class="si">{</span><span class="n">hls_date</span><span class="si">}</span><span class="s1"> (</span><span class="si">{</span><span class="n">hls_cloud</span><span class="si">}</span><span class="s1">% cloud)'</span><span class="p">)</span>
+
+<span class="n">display</span><span class="p">(</span><span class="nb">map</span><span class="p">)</span>
+</pre></div>
+</div>
+</div>
+<div class="cell_output docutils container">
+<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>Least cloudy HLS image: 2024-02-22 (0% cloud)
+</pre></div>
+</div>
+</div>
+</div>
+<p>The interactive map above only appears when you run the code yourself. To keep a copy of the map on this page, we also save the HLS image as a picture.</p>
+<div class="cell docutils container">
+<div class="cell_input docutils container">
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="c1"># Make a picture of the layer, using the same colors as the map</span>
+<span class="n">picture_url</span> <span class="o">=</span> <span class="n">hls_image</span><span class="o">.</span><span class="n">visualize</span><span class="p">(</span><span class="o">**</span><span class="n">hls_vis</span><span class="p">)</span><span class="o">.</span><span class="n">getThumbURL</span><span class="p">({</span><span class="s1">'region'</span><span class="p">:</span> <span class="n">point</span><span class="o">.</span><span class="n">buffer</span><span class="p">(</span><span class="mi">25000</span><span class="p">),</span> <span class="s1">'dimensions'</span><span class="p">:</span> <span class="mi">700</span><span class="p">})</span>
+
+<span class="nb">print</span><span class="p">(</span><span class="s1">'Least cloudy HLS image'</span><span class="p">)</span>
+<span class="n">Image</span><span class="p">(</span><span class="n">url</span><span class="o">=</span><span class="n">picture_url</span><span class="p">,</span> <span class="n">embed</span><span class="o">=</span><span class="kc">True</span><span class="p">,</span> <span class="nb">format</span><span class="o">=</span><span class="s1">'png'</span><span class="p">)</span>
+</pre></div>
+</div>
+</div>
+<div class="cell_output docutils container">
+<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>Least cloudy HLS image
+</pre></div>
+</div>
+<img alt="../../_images/9417350baa071fbbb15155609ba6ca9e486c7385efc8c099e3da13265656aa43.png" src="../../_images/9417350baa071fbbb15155609ba6ca9e486c7385efc8c099e3da13265656aa43.png" />
+</div>
+</div>
+<p>Compare the two pictures. The HLS image has 30 m pixels, while Sentinel-2 has 10 m pixels, so Sentinel-2 shows more detail when you zoom in. But HLS gives you more chances to find a clear day, and it lets you use Landsat and Sentinel-2 together as if they were one satellite. In the next lesson, we’ll use HLS to measure vegetation and water.</p>
+</section>
 </section>
 
     <script type="text/x-thebe-config">
@@ -699,6 +794,23 @@
             </div>
             
             
+              
+                <dialog id="pst-secondary-sidebar-modal"></dialog>
+                <div id="pst-secondary-sidebar" class="bd-sidebar-secondary bd-toc"><div class="sidebar-secondary-items sidebar-secondary__inner">
+
+
+  <div class="sidebar-secondary-item"><div
+    id="pst-page-navigation-heading-2"
+    class="page-toc tocsection onthispage">
+    <i class="fa-solid fa-list"></i> Contents
+  </div>
+  <nav id="pst-page-toc-nav" class="page-toc" aria-labelledby="pst-page-navigation-heading-2">
+    <ul class="pst-show_toc_level nav section-nav flex-column">
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#try-it-with-nasa-s-hls-data">Try It with NASA’s HLS Data</a></li>
+</ul>
+  </nav></div>
+
+</div></div>
               
             
           </div>
