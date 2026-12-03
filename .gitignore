@@ -1,2 +1,5 @@
 # MyST build outputs
 _build
+
+# Local script for rebuilding the GLOBE data (not shared)
+scripts/build_globe_data.py
