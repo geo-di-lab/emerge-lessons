@@ -66,8 +66,8 @@ NASA satellites and GLOBE observers measure the same planet in two different way
 **How ground observations help satellites**
 
 - **Validation (checking the answer).** Scientists use satellite measurements to make products like land surface temperature, soil moisture, or land cover maps. To know if a product is right, they compare it with measurements taken on the ground at the same place and time. GLOBE observations are one source of these ground measurements.
-- **Training data (teaching by example).** Computer programs that turn satellite images into land cover maps learn from examples. A GLOBE land cover photo labeled “forest” or “water” is the kind of example these programs need.
-- **Satellite matches.** When you report clouds in the GLOBE Observer app, NASA can send you a “satellite match”: what a satellite saw over your location at about the same time. This lets you compare your view from the ground with the view from space.
+- **Training data (teaching by example).** Computer programs that turn satellite images into land cover maps learn from examples. A GLOBE land cover photo labeled "forest" or "water" is the kind of example these programs need.
+- **Satellite matches.** When you report clouds in the GLOBE Observer app, NASA can send you a "satellite match": what a satellite saw over your location at about the same time. This lets you compare your view from the ground with the view from space.
 - **A long history.** GLOBE has supported NASA missions for many years. For example, GLOBE created a soil moisture protocol so that students could collect measurements to compare with NASA’s SMAP (Soil Moisture Active Passive) satellite.
 
 **How satellites help mosquito science**
@@ -177,7 +177,7 @@ Links to Get Started:
 
 Links to NASA Earth Observation Data:
 
-- [NASA Earthdata](https://www.earthdata.nasa.gov/): NASA’s home for Earth science data. Search for datasets, read short guides about each topic (like rainfall or vegetation), and download data with a free Earthdata login.
+- [NASA Earthdata](https://www.earthdata.nasa.gov/): Search for NASA datasets, read short guides about each topic (like rainfall or vegetation), and download data with a free Earthdata login.
 - [NASA Worldview](https://worldview.earthdata.nasa.gov/): Browse daily satellite images of the whole Earth in your web browser, with no coding needed. Try finding your town on a cloudy day and a clear day.
 - [NASA ARSET](https://www.earthdata.nasa.gov/data/projects/arset): NASA’s Applied Remote Sensing Training program. ARSET offers free online trainings, for beginners and beyond, on using satellite data for topics like health, water, and disasters.
 - [GLOBE Observer Satellite Matching](https://observer.globe.gov/do-globe-observer/clouds/science#satellitematching): Learn how GLOBE cloud observations are matched with NASA satellite images.

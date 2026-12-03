@@ -34,21 +34,30 @@ parts:
   - file: docs/ch4/lesson4
   - file: docs/ch4/lesson5
 
-- caption: 5. Science Communication
+- caption: 5. Model Mosquito Habitats with NASA Data
   chapters:
   - file: docs/ch5/lesson1
   - file: docs/ch5/lesson2
-  # - file: docs/ch5/lesson3
+  - file: docs/ch5/lesson3
   - file: docs/ch5/lesson4
+  - file: docs/ch5/lesson5
+  - file: docs/ch5/lesson6
 
-- caption: 6. Templates for Your Data Analysis
+- caption: 6. Science Communication
   chapters:
   - file: docs/ch6/lesson1
   - file: docs/ch6/lesson2
   - file: docs/ch6/lesson3
+  - file: docs/ch6/lesson4
 
-- caption: 7. Merge GLOBE & iNaturalist Data
+- caption: 7. Templates for Your Data Analysis
   chapters:
   - file: docs/ch7/lesson1
   - file: docs/ch7/lesson2
   - file: docs/ch7/lesson3
+
+- caption: 8. Merge GLOBE & iNaturalist Data
+  chapters:
+  - file: docs/ch8/lesson1
+  - file: docs/ch8/lesson2
+  - file: docs/ch8/lesson3

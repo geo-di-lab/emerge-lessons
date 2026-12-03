@@ -8,7 +8,7 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" /><meta name="viewport" content="width=device-width, initial-scale=1" />
 
-    <title>Student Mini-Project &#8212; EMERGE Lessons</title>
+    <title>Building the Environmental Feature Table &#8212; EMERGE Lessons</title>
   
   
   
@@ -60,11 +60,16 @@
     <script async="async" src="../../_static/sphinx-thebe.js?v=c100c467"></script>
     <script>var togglebuttonSelector = '.toggle, .admonition.dropdown';</script>
     <script>const THEBE_JS_URL = "https://unpkg.com/thebe@0.8.2/lib/index.js"; const thebe_selector = ".thebe,.cell"; const thebe_selector_input = "pre"; const thebe_selector_output = ".output, .cell_output"</script>
+    <script type="application/vnd.jupyter.widget-state+json">{"state": {"572bf533f1444cbb86e39ebbaf82d3f9": {"model_module": "@jupyter-widgets/base", "model_module_version": "2.0.0", "model_name": "LayoutModel", "state": {"_model_module": "@jupyter-widgets/base", "_model_module_version": "2.0.0", "_model_name": "LayoutModel", "_view_count": null, "_view_module": "@jupyter-widgets/base", "_view_module_version": "2.0.0", "_view_name": "LayoutView", "align_content": null, "align_items": null, "align_self": null, "border_bottom": null, "border_left": null, "border_right": null, "border_top": null, "bottom": null, "display": null, "flex": null, "flex_flow": null, "grid_area": null, "grid_auto_columns": null, "grid_auto_flow": null, "grid_auto_rows": null, "grid_column": null, "grid_gap": null, "grid_row": null, "grid_template_areas": null, "grid_template_columns": null, "grid_template_rows": null, "height": null, "justify_content": null, "justify_items": null, "left": null, "margin": null, "max_height": null, "max_width": null, "min_height": null, "min_width": null, "object_fit": null, "object_position": null, "order": null, "overflow": null, "padding": null, "right": null, "top": null, "visibility": null, "width": "500px"}}}, "version_major": 2, "version_minor": 0}</script>
+    <script crossorigin="anonymous" integrity="sha256-Ae2Vz/4ePdIu6ZyI/5ZGsYnb+m0JlOmKPjt6XZ9JJkA=" src="https://cdnjs.cloudflare.com/ajax/libs/require.js/2.3.4/require.min.js"></script>
+    <script crossorigin="anonymous" data-jupyter-widgets-cdn="https://cdn.jsdelivr.net/npm/" src="https://cdn.jsdelivr.net/npm/@jupyter-widgets/html-manager@1.0.6/dist/embed-amd.js"></script>
     <script>DOCUMENTATION_OPTIONS.pagename = 'docs/ch5/lesson3';</script>
     <script>DOCUMENTATION_OPTIONS.search_as_you_type = false;</script>
     <link rel="icon" href="../../_static/GeoDI_Logo.png"/>
     <link rel="index" title="Index" href="../../genindex.html" />
     <link rel="search" title="Search" href="../../search.html" />
+    <link rel="next" title="Exploring Relationships" href="lesson4.html" />
+    <link rel="prev" title="Preparing GLOBE Data for Modeling" href="lesson2.html" />
   <meta name="viewport" content="width=device-width, initial-scale=1"/>
   <meta name="docsearch:language" content="en"/>
   <meta name="docsearch:version" content="" />
@@ -152,6 +157,10 @@
   
 
   
+    <button class="pst-navbar-icon sidebar-toggle secondary-toggle" aria-label="On this page">
+      <span class="fa-solid fa-outdent"></span>
+    </button>
+  
 </div>
 
     </header>
@@ -161,8 +170,6 @@
     <div class="bd-container__inner bd-page-width">
       
       
-      
-        
       
       <dialog id="pst-primary-sidebar-modal"></dialog>
       <div id="pst-primary-sidebar" class="bd-sidebar-primary bd-sidebar">
@@ -248,23 +255,33 @@
 <li class="toctree-l1"><a class="reference internal" href="../ch4/lesson4.html">Introduction to Risk Mapping</a></li>
 <li class="toctree-l1"><a class="reference internal" href="../ch4/lesson5.html">County-Level Analysis</a></li>
 </ul>
-<p aria-level="2" class="caption" role="heading"><span class="caption-text">5. Science Communication</span></p>
-<ul class="nav bd-sidenav">
-<li class="toctree-l1"><a class="reference internal" href="lesson1.html">Communicate the Science</a></li>
-<li class="toctree-l1"><a class="reference internal" href="lesson2.html">Host Your Own Data Camp</a></li>
-<li class="toctree-l1"><a class="reference internal" href="lesson4.html">Sharing Your Findings</a></li>
+<p aria-level="2" class="caption" role="heading"><span class="caption-text">5. Model Mosquito Habitats with NASA Data</span></p>
+<ul class="current nav bd-sidenav">
+<li class="toctree-l1"><a class="reference internal" href="lesson1.html">NASA Eyes on Mosquito Habitats</a></li>
+<li class="toctree-l1"><a class="reference internal" href="lesson2.html">Preparing GLOBE Data for Modeling</a></li>
+<li class="toctree-l1 current active"><a class="current reference internal" href="#">Building the Environmental Feature Table</a></li>
+<li class="toctree-l1"><a class="reference internal" href="lesson4.html">Exploring Relationships</a></li>
+<li class="toctree-l1"><a class="reference internal" href="lesson5.html">An Interpretable Habitat Model</a></li>
+<li class="toctree-l1"><a class="reference internal" href="lesson6.html">Mapping and Validating Predictions</a></li>
 </ul>
-<p aria-level="2" class="caption" role="heading"><span class="caption-text">6. Templates for Your Data Analysis</span></p>
+<p aria-level="2" class="caption" role="heading"><span class="caption-text">6. Science Communication</span></p>
 <ul class="nav bd-sidenav">
 <li class="toctree-l1"><a class="reference internal" href="../ch6/lesson1.html">Plotting Your Data</a></li>
 <li class="toctree-l1"><a class="reference internal" href="../ch6/lesson2.html">Mapping Your Data</a></li>
-<li class="toctree-l1"><a class="reference internal" href="../ch6/lesson3.html">Earth Engine Data</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../ch6/lesson3.html">Student Mini-Project: Model Your County’s Mosquito Habitats</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../ch6/lesson4.html">Sharing Your Findings</a></li>
 </ul>
-<p aria-level="2" class="caption" role="heading"><span class="caption-text">7. Merge GLOBE &amp; iNaturalist Data</span></p>
+<p aria-level="2" class="caption" role="heading"><span class="caption-text">7. Templates for Your Data Analysis</span></p>
 <ul class="nav bd-sidenav">
-<li class="toctree-l1"><a class="reference internal" href="../ch7/lesson1.html">Mosquito Control Through Predation</a></li>
-<li class="toctree-l1"><a class="reference internal" href="../ch7/lesson2.html">Map iNaturalist Citizen Science Data</a></li>
-<li class="toctree-l1"><a class="reference internal" href="../ch7/lesson3.html">Download iNaturalist Data</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../ch7/lesson1.html">Plotting Your Data</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../ch7/lesson2.html">Mapping Your Data</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../ch7/lesson3.html">Earth Engine Data</a></li>
+</ul>
+<p aria-level="2" class="caption" role="heading"><span class="caption-text">8. Merge GLOBE &amp; iNaturalist Data</span></p>
+<ul class="nav bd-sidenav">
+<li class="toctree-l1"><a class="reference internal" href="../ch8/lesson1.html">Mosquito Control Through Predation</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../ch8/lesson2.html">Map iNaturalist Citizen Science Data</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../ch8/lesson3.html">Download iNaturalist Data</a></li>
 </ul>
 
     </div>
@@ -311,6 +328,37 @@
         <div class="header-article-item">
 
 <div class="article-header-buttons">
+
+
+
+
+
+<div class="dropdown dropdown-launch-buttons">
+  <button class="btn dropdown-toggle" type="button" data-bs-toggle="dropdown" aria-expanded="false" aria-label="Launch interactive content">
+    <i class="fas fa-rocket"></i>
+  </button>
+  <ul class="dropdown-menu">
+      
+      
+      
+      <li><a href="https://colab.research.google.com/github/geo-di-lab/emerge-lessons/blob/main/docs/ch5/lesson3.ipynb" target="_blank"
+   class="btn btn-sm dropdown-item"
+   title="Launch on Colab"
+   data-bs-placement="left" data-bs-toggle="tooltip"
+>
+  
+
+<span class="btn__icon-container">
+  
+    <img alt="Colab logo" src="../../_static/images/logo_colab.png">
+  </span>
+<span class="btn__text-container">Colab</span>
+</a>
+</li>
+      
+  </ul>
+</div>
+
 
 
 
@@ -371,7 +419,7 @@
       
       
       
-      <li><a href="../../_sources/docs/ch5/lesson3.md" target="_blank"
+      <li><a href="../../_sources/docs/ch5/lesson3.ipynb" target="_blank"
    class="btn btn-sm btn-download-source-button dropdown-item"
    title="Download source file"
    data-bs-placement="left" data-bs-toggle="tooltip"
@@ -381,7 +429,7 @@
 <span class="btn__icon-container">
   <i class="fas fa-file"></i>
   </span>
-<span class="btn__text-container">.md</span>
+<span class="btn__text-container">.ipynb</span>
 </a>
 </li>
       
@@ -434,7 +482,9 @@
 <button class="btn btn-sm pst-navbar-icon search-button search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
     <i class="fa-solid fa-magnifying-glass fa-lg"></i>
 </button>
-
+<button class="sidebar-toggle secondary-toggle btn btn-sm pst-navbar-icon" title="Toggle secondary sidebar" data-bs-placement="bottom" data-bs-toggle="tooltip">
+    <span class="fa-solid fa-list"></span>
+</button>
 </div></div>
       
     </div>
@@ -445,11 +495,28 @@
               
 
 <div id="jb-print-docs-body" class="onlyprint">
-    <h1>Student Mini-Project</h1>
+    <h1>Building the Environmental Feature Table</h1>
     <!-- Table of contents -->
     <div id="print-main-content">
         <div id="jb-print-toc">
             
+            <div>
+                <h2> Contents </h2>
+            </div>
+            <nav aria-label="Page">
+                <ul class="pst-show_toc_level nav section-nav flex-column">
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#load-the-site-visits">Load the Site Visits</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#the-features">The Features</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#remove-poor-quality-pixels">Remove Poor-Quality Pixels</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#load-the-datasets">Load the Datasets</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#get-the-data-for-one-site-visit">Get the Data for One Site Visit</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#get-the-data-for-every-site-visit">Get the Data for Every Site Visit</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#check-for-missing-data">Check for Missing Data</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#a-first-look-at-the-features">A First Look at the Features</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#save-the-feature-table">Save the Feature Table</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#what-we-learned">What We Learned</a></li>
+</ul>
+            </nav>
         </div>
     </div>
 </div>
@@ -459,9 +526,690 @@
 <div id="searchbox"></div>
                 <article class="bd-article">
                   
-  <section class="tex2jax_ignore mathjax_ignore" id="student-mini-project">
-<h1>Student Mini-Project<a class="headerlink" href="#student-mini-project" title="Link to this heading">#</a></h1>
-<p>Coming soon! Under construction.</p>
+  <p><a class="reference external" href="https://colab.research.google.com/github/geo-di-lab/emerge-lessons/blob/main/docs/ch5/lesson3.ipynb"><img alt="Open in Colab" src="https://colab.research.google.com/assets/colab-badge.svg" /></a></p>
+<section class="tex2jax_ignore mathjax_ignore" id="building-the-environmental-feature-table">
+<h1>Building the Environmental Feature Table<a class="headerlink" href="#building-the-environmental-feature-table" title="Link to this heading">#</a></h1>
+<p>In this lesson, we match NASA Earth observation data to every GLOBE site visit from <a class="reference internal" href="lesson2.html"><span class="std std-doc">Lesson 2</span></a>. The result is a table with one row per site visit, and one column for each environmental condition. In machine learning, these columns are called <strong>features</strong>: the information a model uses to make its guess.</p>
+<p>This lesson uses the same approach as <a class="reference internal" href="../ch4/lesson2.html"><span class="std std-doc">Chapter 4, Lesson 2</span></a>, with more NASA datasets.</p>
+<div class="cell docutils container">
+<div class="cell_input docutils container">
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="kn">import</span><span class="w"> </span><span class="nn">pandas</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">pd</span>
+<span class="n">pd</span><span class="o">.</span><span class="n">set_option</span><span class="p">(</span><span class="s2">"display.max_columns"</span><span class="p">,</span> <span class="kc">None</span><span class="p">)</span>
+<span class="kn">import</span><span class="w"> </span><span class="nn">geopandas</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">gpd</span>
+<span class="kn">import</span><span class="w"> </span><span class="nn">matplotlib.pyplot</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">plt</span>
+<span class="kn">import</span><span class="w"> </span><span class="nn">ee</span>
+<span class="kn">import</span><span class="w"> </span><span class="nn">geemap</span>
+<span class="n">ee</span><span class="o">.</span><span class="n">Authenticate</span><span class="p">()</span>
+
+<span class="c1"># Write your project ID here, in quotes</span>
+<span class="n">ee</span><span class="o">.</span><span class="n">Initialize</span><span class="p">(</span><span class="n">project</span> <span class="o">=</span> <span class="s2">"emerge-lessons"</span><span class="p">)</span>
+</pre></div>
+</div>
+</div>
+</div>
+<section id="load-the-site-visits">
+<h2>Load the Site Visits<a class="headerlink" href="#load-the-site-visits" title="Link to this heading">#</a></h2>
+<p>We load the site visits that we prepared in Lesson 2. We also give each site visit an ID number (<code class="docutils literal notranslate"><span class="pre">VisitId</span></code>), so we can keep the rows in order.</p>
+<div class="cell docutils container">
+<div class="cell_input docutils container">
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">visits</span> <span class="o">=</span> <span class="n">gpd</span><span class="o">.</span><span class="n">read_file</span><span class="p">(</span><span class="s1">'https://github.com/geo-di-lab/emerge-lessons/raw/refs/heads/main/docs/data/globe_mosquito_southeast.zip'</span><span class="p">)</span>
+<span class="n">visits</span><span class="p">[</span><span class="s1">'VisitId'</span><span class="p">]</span> <span class="o">=</span> <span class="nb">range</span><span class="p">(</span><span class="nb">len</span><span class="p">(</span><span class="n">visits</span><span class="p">))</span>
+
+<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"Site visits: </span><span class="si">{</span><span class="nb">len</span><span class="p">(</span><span class="n">visits</span><span class="p">)</span><span class="si">:</span><span class="s2">,</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
+<span class="n">visits</span><span class="o">.</span><span class="n">head</span><span class="p">()</span>
+</pre></div>
+</div>
+</div>
+<div class="cell_output docutils container">
+<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>Site visits: 1,243
+</pre></div>
+</div>
+<div class="output text_html"><div>
+<style scoped>
+    .dataframe tbody tr th:only-of-type {
+        vertical-align: middle;
+    }
+
+    .dataframe tbody tr th {
+        vertical-align: top;
+    }
+
+    .dataframe thead th {
+        text-align: right;
+    }
+</style>
+<table border="1" class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th></th>
+      <th>Latitude</th>
+      <th>Longitude</th>
+      <th>MeasuredDate</th>
+      <th>Year</th>
+      <th>Month</th>
+      <th>WaterSourceType</th>
+      <th>Container</th>
+      <th>Records</th>
+      <th>LarvaePresent</th>
+      <th>Florida</th>
+      <th>Set</th>
+      <th>geometry</th>
+      <th>VisitId</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <th>0</th>
+      <td>25.8966</td>
+      <td>-97.4906</td>
+      <td>2022-06-07</td>
+      <td>2022</td>
+      <td>6</td>
+      <td>flowing: still water found next to river or st...</td>
+      <td>0</td>
+      <td>1</td>
+      <td>0</td>
+      <td>0</td>
+      <td>train (2017-2024)</td>
+      <td>POINT (-97.4906 25.8966)</td>
+      <td>0</td>
+    </tr>
+    <tr>
+      <th>1</th>
+      <td>25.9408</td>
+      <td>-97.4880</td>
+      <td>2022-06-07</td>
+      <td>2022</td>
+      <td>6</td>
+      <td>flowing: still water found next to river or st...</td>
+      <td>0</td>
+      <td>1</td>
+      <td>0</td>
+      <td>0</td>
+      <td>train (2017-2024)</td>
+      <td>POINT (-97.488 25.9408)</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <th>2</th>
+      <td>25.9435</td>
+      <td>-97.4860</td>
+      <td>2022-07-04</td>
+      <td>2022</td>
+      <td>7</td>
+      <td>container: artificial</td>
+      <td>1</td>
+      <td>1</td>
+      <td>1</td>
+      <td>0</td>
+      <td>train (2017-2024)</td>
+      <td>POINT (-97.486 25.9435)</td>
+      <td>2</td>
+    </tr>
+    <tr>
+      <th>3</th>
+      <td>25.9444</td>
+      <td>-97.4870</td>
+      <td>2022-06-27</td>
+      <td>2022</td>
+      <td>6</td>
+      <td>container: artificial</td>
+      <td>1</td>
+      <td>1</td>
+      <td>0</td>
+      <td>0</td>
+      <td>train (2017-2024)</td>
+      <td>POINT (-97.487 25.9444)</td>
+      <td>3</td>
+    </tr>
+    <tr>
+      <th>4</th>
+      <td>25.9686</td>
+      <td>-80.1299</td>
+      <td>2022-06-29</td>
+      <td>2022</td>
+      <td>6</td>
+      <td>container: artificial</td>
+      <td>1</td>
+      <td>1</td>
+      <td>1</td>
+      <td>1</td>
+      <td>train (2017-2024)</td>
+      <td>POINT (-80.1299 25.9686)</td>
+      <td>4</td>
+    </tr>
+  </tbody>
+</table>
+</div></div></div>
+</div>
+</section>
+<section id="the-features">
+<h2>The Features<a class="headerlink" href="#the-features" title="Link to this heading">#</a></h2>
+<p>For each site visit, we will get the following features. Each time window ends on the day <em>before</em> the visit, so we only use conditions from before the volunteer’s visit.</p>
+<div class="pst-scrollable-table-container"><table class="table">
+<thead>
+<tr class="row-odd"><th class="head"><p>Feature</p></th>
+<th class="head"><p>What it means</p></th>
+<th class="head"><p>Dataset</p></th>
+<th class="head"><p>Made by</p></th>
+<th class="head"><p>Pixel size</p></th>
+<th class="head"><p>Time window</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">LST_Day_C</span></code>, <code class="docutils literal notranslate"><span class="pre">LST_Night_C</span></code></p></td>
+<td><p>Day and night land surface temperature (°C)</p></td>
+<td><p><a class="reference external" href="https://developers.google.com/earth-engine/datasets/catalog/MODIS_061_MOD11A1">MODIS Terra MOD11A1</a></p></td>
+<td><p>NASA</p></td>
+<td><p>1 km</p></td>
+<td><p>Average over 16 days before</p></td>
+</tr>
+<tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">Rain_7d</span></code>, <code class="docutils literal notranslate"><span class="pre">Rain_30d</span></code></p></td>
+<td><p>Total rainfall (mm)</p></td>
+<td><p><a class="reference external" href="https://developers.google.com/earth-engine/datasets/catalog/NASA_GPM_L3_IMERG_V07">GPM IMERG</a></p></td>
+<td><p>NASA and JAXA</p></td>
+<td><p>about 10 km</p></td>
+<td><p>7 days and 30 days before</p></td>
+</tr>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">Soil_moisture</span></code></p></td>
+<td><p>Water in the top 5 cm of soil (m³/m³)</p></td>
+<td><p><a class="reference external" href="https://developers.google.com/earth-engine/datasets/catalog/NASA_SMAP_SPL4SMGP_008">SMAP L4</a></p></td>
+<td><p>NASA</p></td>
+<td><p>9 km</p></td>
+<td><p>Average over 7 days before</p></td>
+</tr>
+<tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">Dew_point_C</span></code></p></td>
+<td><p>Dew point (°C); higher means more humid air</p></td>
+<td><p><a class="reference external" href="https://developers.google.com/earth-engine/datasets/catalog/NASA_GSFC_MERRA_slv_2">MERRA-2</a></p></td>
+<td><p>NASA</p></td>
+<td><p>about 50 km</p></td>
+<td><p>Average over 7 days before</p></td>
+</tr>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">NDVI</span></code>, <code class="docutils literal notranslate"><span class="pre">NDWI</span></code></p></td>
+<td><p>Vegetation and water indices within 100 m</p></td>
+<td><p><a class="reference external" href="https://www.earthdata.nasa.gov/data/projects/hls">HLS</a></p></td>
+<td><p>NASA</p></td>
+<td><p>30 m</p></td>
+<td><p>Cloud-free median over 30 days before</p></td>
+</tr>
+<tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">Elevation</span></code></p></td>
+<td><p>Height above sea level (m)</p></td>
+<td><p><a class="reference external" href="https://developers.google.com/earth-engine/datasets/catalog/NASA_NASADEM_HGT_001">NASADEM</a></p></td>
+<td><p>NASA</p></td>
+<td><p>30 m</p></td>
+<td><p>Does not change</p></td>
+</tr>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">Relative_elevation</span></code></p></td>
+<td><p>Elevation compared with the average within 1 km (m); negative means lower than the surroundings</p></td>
+<td><p>NASADEM</p></td>
+<td><p>NASA</p></td>
+<td><p>30 m</p></td>
+<td><p>Does not change</p></td>
+</tr>
+<tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">Night_lights</span></code></p></td>
+<td><p>Brightness of lights at night within 500 m</p></td>
+<td><p><a class="reference external" href="https://developers.google.com/earth-engine/datasets/catalog/NOAA_VIIRS_DNB_MONTHLY_V1_VCMSLCFG">VIIRS monthly</a></p></td>
+<td><p>NOAA, from the NASA and NOAA Suomi NPP satellite</p></td>
+<td><p>about 500 m</p></td>
+<td><p>Median over 12 months before</p></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>We also already have one feature from GLOBE: <code class="docutils literal notranslate"><span class="pre">Container</span></code> (1 for containers, 0 for other water).</p>
+</section>
+<section id="remove-poor-quality-pixels">
+<h2>Remove Poor-Quality Pixels<a class="headerlink" href="#remove-poor-quality-pixels" title="Link to this heading">#</a></h2>
+<p>Just like in earlier lessons, we write functions that hide pixels we can’t trust:</p>
+<ul class="simple">
+<li><p><strong>MODIS</strong> land surface temperature: keep pixels that the MODIS team marks as reliable (an error of 2 °C or less), then convert to °C. (See <a class="reference internal" href="../ch4/lesson2.html"><span class="std std-doc">Chapter 4, Lesson 2</span></a>.)</p></li>
+<li><p><strong>HLS</strong>: hide pixels with clouds, next to clouds, or in cloud shadows, using the <code class="docutils literal notranslate"><span class="pre">Fmask</span></code> band. (See <a class="reference internal" href="../ch3/lesson3.html"><span class="std std-doc">Chapter 3, Lesson 3</span></a>.)</p></li>
+</ul>
+<div class="cell docutils container">
+<div class="cell_input docutils container">
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="k">def</span><span class="w"> </span><span class="nf">mask_modis_lst</span><span class="p">(</span><span class="n">image</span><span class="p">):</span>
+<span class="w">    </span><span class="sd">"""Keeps reliable MODIS land surface temperature pixels and converts them to degrees Celsius."""</span>
+    <span class="n">bands</span> <span class="o">=</span> <span class="p">[]</span>
+    <span class="k">for</span> <span class="n">lst_band</span><span class="p">,</span> <span class="n">qc_band</span> <span class="ow">in</span> <span class="p">[(</span><span class="s1">'LST_Day_1km'</span><span class="p">,</span> <span class="s1">'QC_Day'</span><span class="p">),</span> <span class="p">(</span><span class="s1">'LST_Night_1km'</span><span class="p">,</span> <span class="s1">'QC_Night'</span><span class="p">)]:</span>
+        <span class="n">qc</span> <span class="o">=</span> <span class="n">image</span><span class="o">.</span><span class="n">select</span><span class="p">(</span><span class="n">qc_band</span><span class="p">)</span>
+        <span class="n">produced</span> <span class="o">=</span> <span class="n">qc</span><span class="o">.</span><span class="n">bitwiseAnd</span><span class="p">(</span><span class="mi">3</span><span class="p">)</span><span class="o">.</span><span class="n">lte</span><span class="p">(</span><span class="mi">1</span><span class="p">)</span>                   <span class="c1"># Bits 0-1: a temperature was measured</span>
+        <span class="n">small_error</span> <span class="o">=</span> <span class="n">qc</span><span class="o">.</span><span class="n">rightShift</span><span class="p">(</span><span class="mi">6</span><span class="p">)</span><span class="o">.</span><span class="n">bitwiseAnd</span><span class="p">(</span><span class="mi">3</span><span class="p">)</span><span class="o">.</span><span class="n">lte</span><span class="p">(</span><span class="mi">1</span><span class="p">)</span>  <span class="c1"># Bits 6-7: off by 2 degrees C or less</span>
+        <span class="n">celsius</span> <span class="o">=</span> <span class="n">image</span><span class="o">.</span><span class="n">select</span><span class="p">(</span><span class="n">lst_band</span><span class="p">)</span><span class="o">.</span><span class="n">updateMask</span><span class="p">(</span><span class="n">produced</span><span class="o">.</span><span class="n">And</span><span class="p">(</span><span class="n">small_error</span><span class="p">))</span><span class="o">.</span><span class="n">multiply</span><span class="p">(</span><span class="mf">0.02</span><span class="p">)</span><span class="o">.</span><span class="n">subtract</span><span class="p">(</span><span class="mf">273.15</span><span class="p">)</span>
+        <span class="n">bands</span><span class="o">.</span><span class="n">append</span><span class="p">(</span><span class="n">celsius</span><span class="p">)</span>
+    <span class="k">return</span> <span class="n">ee</span><span class="o">.</span><span class="n">Image</span><span class="o">.</span><span class="n">cat</span><span class="p">(</span><span class="n">bands</span><span class="p">)</span><span class="o">.</span><span class="n">rename</span><span class="p">([</span><span class="s1">'LST_Day_C'</span><span class="p">,</span> <span class="s1">'LST_Night_C'</span><span class="p">])</span>
+
+
+<span class="k">def</span><span class="w"> </span><span class="nf">mask_hls_clouds</span><span class="p">(</span><span class="n">image</span><span class="p">):</span>
+<span class="w">    </span><span class="sd">"""Hides HLS pixels with clouds (bit 1), next to clouds (bit 2), or in cloud shadows (bit 3)."""</span>
+    <span class="n">fmask</span> <span class="o">=</span> <span class="n">image</span><span class="o">.</span><span class="n">select</span><span class="p">(</span><span class="s1">'Fmask'</span><span class="p">)</span>
+    <span class="n">clear</span> <span class="o">=</span> <span class="p">(</span>
+        <span class="n">fmask</span><span class="o">.</span><span class="n">bitwiseAnd</span><span class="p">(</span><span class="mi">1</span> <span class="o">&lt;&lt;</span> <span class="mi">1</span><span class="p">)</span><span class="o">.</span><span class="n">eq</span><span class="p">(</span><span class="mi">0</span><span class="p">)</span>
+        <span class="o">.</span><span class="n">And</span><span class="p">(</span><span class="n">fmask</span><span class="o">.</span><span class="n">bitwiseAnd</span><span class="p">(</span><span class="mi">1</span> <span class="o">&lt;&lt;</span> <span class="mi">2</span><span class="p">)</span><span class="o">.</span><span class="n">eq</span><span class="p">(</span><span class="mi">0</span><span class="p">))</span>
+        <span class="o">.</span><span class="n">And</span><span class="p">(</span><span class="n">fmask</span><span class="o">.</span><span class="n">bitwiseAnd</span><span class="p">(</span><span class="mi">1</span> <span class="o">&lt;&lt;</span> <span class="mi">3</span><span class="p">)</span><span class="o">.</span><span class="n">eq</span><span class="p">(</span><span class="mi">0</span><span class="p">))</span>
+    <span class="p">)</span>
+    <span class="k">return</span> <span class="n">image</span><span class="o">.</span><span class="n">updateMask</span><span class="p">(</span><span class="n">clear</span><span class="p">)</span>
+</pre></div>
+</div>
+</div>
+</div>
+</section>
+<section id="load-the-datasets">
+<h2>Load the Datasets<a class="headerlink" href="#load-the-datasets" title="Link to this heading">#</a></h2>
+<p>Next, we load each dataset from Earth Engine.</p>
+<p>For <code class="docutils literal notranslate"><span class="pre">Relative_elevation</span></code>, we compare each pixel’s elevation with the average elevation within 1 km around it. A place that is 2 m lower than its surroundings has a value of -2. Water tends to collect in these low places.</p>
+<div class="cell docutils container">
+<div class="cell_input docutils container">
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">lst_collection</span> <span class="o">=</span> <span class="n">ee</span><span class="o">.</span><span class="n">ImageCollection</span><span class="p">(</span><span class="s1">'MODIS/061/MOD11A1'</span><span class="p">)</span>
+<span class="n">rain_collection</span> <span class="o">=</span> <span class="n">ee</span><span class="o">.</span><span class="n">ImageCollection</span><span class="p">(</span><span class="s1">'NASA/GPM_L3/IMERG_V07'</span><span class="p">)</span><span class="o">.</span><span class="n">select</span><span class="p">(</span><span class="s1">'precipitation'</span><span class="p">)</span>
+<span class="n">soil_collection</span> <span class="o">=</span> <span class="n">ee</span><span class="o">.</span><span class="n">ImageCollection</span><span class="p">(</span><span class="s1">'NASA/SMAP/SPL4SMGP/008'</span><span class="p">)</span><span class="o">.</span><span class="n">select</span><span class="p">(</span><span class="s1">'sm_surface'</span><span class="p">)</span>
+<span class="n">air_collection</span> <span class="o">=</span> <span class="n">ee</span><span class="o">.</span><span class="n">ImageCollection</span><span class="p">(</span><span class="s1">'NASA/GSFC/MERRA/slv/2'</span><span class="p">)</span><span class="o">.</span><span class="n">select</span><span class="p">(</span><span class="s1">'T2MDEW'</span><span class="p">)</span>
+<span class="n">hls_landsat</span> <span class="o">=</span> <span class="n">ee</span><span class="o">.</span><span class="n">ImageCollection</span><span class="p">(</span><span class="s1">'NASA/HLS/HLSL30/v002'</span><span class="p">)</span>
+<span class="n">hls_sentinel</span> <span class="o">=</span> <span class="n">ee</span><span class="o">.</span><span class="n">ImageCollection</span><span class="p">(</span><span class="s1">'NASA/HLS/HLSS30/v002'</span><span class="p">)</span>
+<span class="n">lights_collection</span> <span class="o">=</span> <span class="n">ee</span><span class="o">.</span><span class="n">ImageCollection</span><span class="p">(</span><span class="s1">'NOAA/VIIRS/DNB/MONTHLY_V1/VCMSLCFG'</span><span class="p">)</span><span class="o">.</span><span class="n">select</span><span class="p">(</span><span class="s1">'avg_rad'</span><span class="p">)</span>
+
+<span class="n">elevation</span> <span class="o">=</span> <span class="n">ee</span><span class="o">.</span><span class="n">Image</span><span class="p">(</span><span class="s1">'NASA/NASADEM_HGT/001'</span><span class="p">)</span><span class="o">.</span><span class="n">select</span><span class="p">(</span><span class="s1">'elevation'</span><span class="p">)</span>
+<span class="n">nearby_average</span> <span class="o">=</span> <span class="n">elevation</span><span class="o">.</span><span class="n">reduceNeighborhood</span><span class="p">(</span><span class="n">ee</span><span class="o">.</span><span class="n">Reducer</span><span class="o">.</span><span class="n">mean</span><span class="p">(),</span> <span class="n">ee</span><span class="o">.</span><span class="n">Kernel</span><span class="o">.</span><span class="n">circle</span><span class="p">(</span><span class="mi">1000</span><span class="p">,</span> <span class="s1">'meters'</span><span class="p">))</span>
+<span class="n">relative_elevation</span> <span class="o">=</span> <span class="n">elevation</span><span class="o">.</span><span class="n">subtract</span><span class="p">(</span><span class="n">nearby_average</span><span class="p">)</span><span class="o">.</span><span class="n">rename</span><span class="p">(</span><span class="s1">'Relative_elevation'</span><span class="p">)</span>
+</pre></div>
+</div>
+</div>
+</div>
+</section>
+<section id="get-the-data-for-one-site-visit">
+<h2>Get the Data for One Site Visit<a class="headerlink" href="#get-the-data-for-one-site-visit" title="Link to this heading">#</a></h2>
+<p>Now we write a function that gets every feature for one site visit. Earth Engine will run this function for every point.</p>
+<p>A few details to notice:</p>
+<ul class="simple">
+<li><p><strong>GPM IMERG</strong> gives a rain rate (mm per hour) every 30 minutes, so we add up the images and multiply by 0.5 to get the total rain in mm (just like in <a class="reference internal" href="../ch4/lesson1.html"><span class="std std-doc">Chapter 4, Lesson 1</span></a>).</p></li>
+<li><p><strong>MERRA-2</strong> gives the dew point in Kelvin, so we subtract 273.15 to get °C.</p></li>
+<li><p><strong>HLS</strong>: Landsat and Sentinel-2 use different names for the near infrared band (B5 and B8A), so we rename the bands before combining them (see <a class="reference internal" href="../ch3/lesson3.html"><span class="std std-doc">Chapter 3, Lesson 3</span></a>).</p></li>
+<li><p>The <code class="docutils literal notranslate"><span class="pre">scale</span></code> in each <code class="docutils literal notranslate"><span class="pre">reduceRegion</span></code> is the pixel size of that dataset, in meters.</p></li>
+</ul>
+<div class="cell docutils container">
+<div class="cell_input docutils container">
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="k">def</span><span class="w"> </span><span class="nf">get_data_for_point</span><span class="p">(</span><span class="n">point</span><span class="p">):</span>
+    <span class="n">date</span> <span class="o">=</span> <span class="n">ee</span><span class="o">.</span><span class="n">Date</span><span class="p">(</span><span class="n">point</span><span class="o">.</span><span class="n">get</span><span class="p">(</span><span class="s1">'MeasuredDate'</span><span class="p">))</span>
+    <span class="n">location</span> <span class="o">=</span> <span class="n">point</span><span class="o">.</span><span class="n">geometry</span><span class="p">()</span>
+
+    <span class="c1">#### Land surface temperature: average of reliable pixels over the 16 days before ####</span>
+    <span class="n">lst</span> <span class="o">=</span> <span class="p">(</span>
+        <span class="n">lst_collection</span>
+        <span class="o">.</span><span class="n">filterDate</span><span class="p">(</span><span class="n">date</span><span class="o">.</span><span class="n">advance</span><span class="p">(</span><span class="o">-</span><span class="mi">16</span><span class="p">,</span> <span class="s1">'day'</span><span class="p">),</span> <span class="n">date</span><span class="p">)</span>
+        <span class="o">.</span><span class="n">map</span><span class="p">(</span><span class="n">mask_modis_lst</span><span class="p">)</span>
+        <span class="o">.</span><span class="n">mean</span><span class="p">()</span>
+        <span class="o">.</span><span class="n">reduceRegion</span><span class="p">(</span><span class="n">ee</span><span class="o">.</span><span class="n">Reducer</span><span class="o">.</span><span class="n">mean</span><span class="p">(),</span> <span class="n">location</span><span class="p">,</span> <span class="n">scale</span><span class="o">=</span><span class="mi">1000</span><span class="p">)</span>
+    <span class="p">)</span>
+
+    <span class="c1">#### Rainfall: total over the 7 days and 30 days before ####</span>
+    <span class="n">rain_7_days</span> <span class="o">=</span> <span class="n">rain_collection</span><span class="o">.</span><span class="n">filterDate</span><span class="p">(</span><span class="n">date</span><span class="o">.</span><span class="n">advance</span><span class="p">(</span><span class="o">-</span><span class="mi">7</span><span class="p">,</span> <span class="s1">'day'</span><span class="p">),</span> <span class="n">date</span><span class="p">)</span><span class="o">.</span><span class="n">sum</span><span class="p">()</span><span class="o">.</span><span class="n">multiply</span><span class="p">(</span><span class="mf">0.5</span><span class="p">)</span><span class="o">.</span><span class="n">rename</span><span class="p">(</span><span class="s1">'Rain_7d'</span><span class="p">)</span>
+    <span class="n">rain_30_days</span> <span class="o">=</span> <span class="n">rain_collection</span><span class="o">.</span><span class="n">filterDate</span><span class="p">(</span><span class="n">date</span><span class="o">.</span><span class="n">advance</span><span class="p">(</span><span class="o">-</span><span class="mi">30</span><span class="p">,</span> <span class="s1">'day'</span><span class="p">),</span> <span class="n">date</span><span class="p">)</span><span class="o">.</span><span class="n">sum</span><span class="p">()</span><span class="o">.</span><span class="n">multiply</span><span class="p">(</span><span class="mf">0.5</span><span class="p">)</span><span class="o">.</span><span class="n">rename</span><span class="p">(</span><span class="s1">'Rain_30d'</span><span class="p">)</span>
+    <span class="n">rain</span> <span class="o">=</span> <span class="n">rain_7_days</span><span class="o">.</span><span class="n">addBands</span><span class="p">(</span><span class="n">rain_30_days</span><span class="p">)</span><span class="o">.</span><span class="n">reduceRegion</span><span class="p">(</span><span class="n">ee</span><span class="o">.</span><span class="n">Reducer</span><span class="o">.</span><span class="n">first</span><span class="p">(),</span> <span class="n">location</span><span class="p">,</span> <span class="n">scale</span><span class="o">=</span><span class="mi">11132</span><span class="p">)</span>
+
+    <span class="c1">#### Soil moisture and dew point: averages over the 7 days before ####</span>
+    <span class="n">soil</span> <span class="o">=</span> <span class="p">(</span>
+        <span class="n">soil_collection</span><span class="o">.</span><span class="n">filterDate</span><span class="p">(</span><span class="n">date</span><span class="o">.</span><span class="n">advance</span><span class="p">(</span><span class="o">-</span><span class="mi">7</span><span class="p">,</span> <span class="s1">'day'</span><span class="p">),</span> <span class="n">date</span><span class="p">)</span><span class="o">.</span><span class="n">mean</span><span class="p">()</span><span class="o">.</span><span class="n">rename</span><span class="p">(</span><span class="s1">'Soil_moisture'</span><span class="p">)</span>
+        <span class="o">.</span><span class="n">reduceRegion</span><span class="p">(</span><span class="n">ee</span><span class="o">.</span><span class="n">Reducer</span><span class="o">.</span><span class="n">first</span><span class="p">(),</span> <span class="n">location</span><span class="p">,</span> <span class="n">scale</span><span class="o">=</span><span class="mi">11000</span><span class="p">)</span>
+    <span class="p">)</span>
+    <span class="n">air</span> <span class="o">=</span> <span class="p">(</span>
+        <span class="n">air_collection</span><span class="o">.</span><span class="n">filterDate</span><span class="p">(</span><span class="n">date</span><span class="o">.</span><span class="n">advance</span><span class="p">(</span><span class="o">-</span><span class="mi">7</span><span class="p">,</span> <span class="s1">'day'</span><span class="p">),</span> <span class="n">date</span><span class="p">)</span><span class="o">.</span><span class="n">mean</span><span class="p">()</span><span class="o">.</span><span class="n">subtract</span><span class="p">(</span><span class="mf">273.15</span><span class="p">)</span><span class="o">.</span><span class="n">rename</span><span class="p">(</span><span class="s1">'Dew_point_C'</span><span class="p">)</span>
+        <span class="o">.</span><span class="n">reduceRegion</span><span class="p">(</span><span class="n">ee</span><span class="o">.</span><span class="n">Reducer</span><span class="o">.</span><span class="n">first</span><span class="p">(),</span> <span class="n">location</span><span class="p">,</span> <span class="n">scale</span><span class="o">=</span><span class="mi">50000</span><span class="p">)</span>
+    <span class="p">)</span>
+
+    <span class="c1">#### Vegetation and water: cloud-free median over the 30 days before, averaged within 100 m ####</span>
+    <span class="n">landsat</span> <span class="o">=</span> <span class="p">(</span>
+        <span class="n">hls_landsat</span><span class="o">.</span><span class="n">filterBounds</span><span class="p">(</span><span class="n">location</span><span class="p">)</span><span class="o">.</span><span class="n">filterDate</span><span class="p">(</span><span class="n">date</span><span class="o">.</span><span class="n">advance</span><span class="p">(</span><span class="o">-</span><span class="mi">30</span><span class="p">,</span> <span class="s1">'day'</span><span class="p">),</span> <span class="n">date</span><span class="p">)</span>
+        <span class="o">.</span><span class="n">map</span><span class="p">(</span><span class="n">mask_hls_clouds</span><span class="p">)</span><span class="o">.</span><span class="n">select</span><span class="p">([</span><span class="s1">'B3'</span><span class="p">,</span> <span class="s1">'B4'</span><span class="p">,</span> <span class="s1">'B5'</span><span class="p">],</span> <span class="p">[</span><span class="s1">'green'</span><span class="p">,</span> <span class="s1">'red'</span><span class="p">,</span> <span class="s1">'nir'</span><span class="p">])</span>
+    <span class="p">)</span>
+    <span class="nb">sentinel</span> <span class="o">=</span> <span class="p">(</span>
+        <span class="n">hls_sentinel</span><span class="o">.</span><span class="n">filterBounds</span><span class="p">(</span><span class="n">location</span><span class="p">)</span><span class="o">.</span><span class="n">filterDate</span><span class="p">(</span><span class="n">date</span><span class="o">.</span><span class="n">advance</span><span class="p">(</span><span class="o">-</span><span class="mi">30</span><span class="p">,</span> <span class="s1">'day'</span><span class="p">),</span> <span class="n">date</span><span class="p">)</span>
+        <span class="o">.</span><span class="n">map</span><span class="p">(</span><span class="n">mask_hls_clouds</span><span class="p">)</span><span class="o">.</span><span class="n">select</span><span class="p">([</span><span class="s1">'B3'</span><span class="p">,</span> <span class="s1">'B4'</span><span class="p">,</span> <span class="s1">'B8A'</span><span class="p">],</span> <span class="p">[</span><span class="s1">'green'</span><span class="p">,</span> <span class="s1">'red'</span><span class="p">,</span> <span class="s1">'nir'</span><span class="p">])</span>
+    <span class="p">)</span>
+    <span class="n">hls</span> <span class="o">=</span> <span class="n">landsat</span><span class="o">.</span><span class="n">merge</span><span class="p">(</span><span class="nb">sentinel</span><span class="p">)</span><span class="o">.</span><span class="n">median</span><span class="p">()</span>
+    <span class="n">ndvi</span> <span class="o">=</span> <span class="n">hls</span><span class="o">.</span><span class="n">normalizedDifference</span><span class="p">([</span><span class="s1">'nir'</span><span class="p">,</span> <span class="s1">'red'</span><span class="p">])</span><span class="o">.</span><span class="n">rename</span><span class="p">(</span><span class="s1">'NDVI'</span><span class="p">)</span>
+    <span class="n">ndwi</span> <span class="o">=</span> <span class="n">hls</span><span class="o">.</span><span class="n">normalizedDifference</span><span class="p">([</span><span class="s1">'green'</span><span class="p">,</span> <span class="s1">'nir'</span><span class="p">])</span><span class="o">.</span><span class="n">rename</span><span class="p">(</span><span class="s1">'NDWI'</span><span class="p">)</span>
+    <span class="n">indices</span> <span class="o">=</span> <span class="n">ndvi</span><span class="o">.</span><span class="n">addBands</span><span class="p">(</span><span class="n">ndwi</span><span class="p">)</span><span class="o">.</span><span class="n">reduceRegion</span><span class="p">(</span><span class="n">ee</span><span class="o">.</span><span class="n">Reducer</span><span class="o">.</span><span class="n">mean</span><span class="p">(),</span> <span class="n">location</span><span class="o">.</span><span class="n">buffer</span><span class="p">(</span><span class="mi">100</span><span class="p">),</span> <span class="n">scale</span><span class="o">=</span><span class="mi">30</span><span class="p">)</span>
+
+    <span class="c1">#### Elevation: at the point ####</span>
+    <span class="n">land</span> <span class="o">=</span> <span class="p">(</span>
+        <span class="n">elevation</span><span class="o">.</span><span class="n">rename</span><span class="p">(</span><span class="s1">'Elevation'</span><span class="p">)</span><span class="o">.</span><span class="n">addBands</span><span class="p">(</span><span class="n">relative_elevation</span><span class="p">)</span>
+        <span class="o">.</span><span class="n">reduceRegion</span><span class="p">(</span><span class="n">ee</span><span class="o">.</span><span class="n">Reducer</span><span class="o">.</span><span class="n">first</span><span class="p">(),</span> <span class="n">location</span><span class="p">,</span> <span class="n">scale</span><span class="o">=</span><span class="mi">30</span><span class="p">)</span>
+    <span class="p">)</span>
+
+    <span class="c1">#### Night lights: median over the 12 months before, averaged within 500 m ####</span>
+    <span class="n">lights</span> <span class="o">=</span> <span class="p">(</span>
+        <span class="n">lights_collection</span><span class="o">.</span><span class="n">filterDate</span><span class="p">(</span><span class="n">date</span><span class="o">.</span><span class="n">advance</span><span class="p">(</span><span class="o">-</span><span class="mi">12</span><span class="p">,</span> <span class="s1">'month'</span><span class="p">),</span> <span class="n">date</span><span class="p">)</span><span class="o">.</span><span class="n">median</span><span class="p">()</span><span class="o">.</span><span class="n">rename</span><span class="p">(</span><span class="s1">'Night_lights'</span><span class="p">)</span>
+        <span class="o">.</span><span class="n">reduceRegion</span><span class="p">(</span><span class="n">ee</span><span class="o">.</span><span class="n">Reducer</span><span class="o">.</span><span class="n">mean</span><span class="p">(),</span> <span class="n">location</span><span class="o">.</span><span class="n">buffer</span><span class="p">(</span><span class="mi">500</span><span class="p">),</span> <span class="n">scale</span><span class="o">=</span><span class="mi">464</span><span class="p">)</span>
+    <span class="p">)</span>
+
+    <span class="k">return</span> <span class="n">point</span><span class="o">.</span><span class="n">set</span><span class="p">(</span><span class="n">lst</span><span class="p">)</span><span class="o">.</span><span class="n">set</span><span class="p">(</span><span class="n">rain</span><span class="p">)</span><span class="o">.</span><span class="n">set</span><span class="p">(</span><span class="n">soil</span><span class="p">)</span><span class="o">.</span><span class="n">set</span><span class="p">(</span><span class="n">air</span><span class="p">)</span><span class="o">.</span><span class="n">set</span><span class="p">(</span><span class="n">indices</span><span class="p">)</span><span class="o">.</span><span class="n">set</span><span class="p">(</span><span class="n">land</span><span class="p">)</span><span class="o">.</span><span class="n">set</span><span class="p">(</span><span class="n">lights</span><span class="p">)</span>
+</pre></div>
+</div>
+</div>
+</div>
+<p>Before running the function on all of the points, it’s a good habit to test it on <strong>one</strong> point. That way, if there is a mistake, we find out quickly. Let’s try the first site visit in Florida.</p>
+<div class="cell docutils container">
+<div class="cell_input docutils container">
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">one_visit</span> <span class="o">=</span> <span class="n">visits</span><span class="p">[</span><span class="n">visits</span><span class="p">[</span><span class="s1">'Florida'</span><span class="p">]</span> <span class="o">==</span> <span class="mi">1</span><span class="p">]</span><span class="o">.</span><span class="n">head</span><span class="p">(</span><span class="mi">1</span><span class="p">)</span>
+<span class="n">one_point</span> <span class="o">=</span> <span class="n">geemap</span><span class="o">.</span><span class="n">geopandas_to_ee</span><span class="p">(</span><span class="n">one_visit</span><span class="p">)</span><span class="o">.</span><span class="n">first</span><span class="p">()</span>
+
+<span class="n">result</span> <span class="o">=</span> <span class="n">get_data_for_point</span><span class="p">(</span><span class="n">one_point</span><span class="p">)</span><span class="o">.</span><span class="n">getInfo</span><span class="p">()[</span><span class="s1">'properties'</span><span class="p">]</span>
+<span class="n">pd</span><span class="o">.</span><span class="n">Series</span><span class="p">(</span><span class="n">result</span><span class="p">)</span>
+</pre></div>
+</div>
+</div>
+<div class="cell_output docutils container">
+<div class="output text_plain highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>Container                                 1
+Dew_point_C                       23.007013
+Elevation                                 9
+Florida                                   1
+LST_Day_C                            36.866
+LST_Night_C                           24.79
+LarvaePresent                             1
+Latitude                            25.9686
+Longitude                          -80.1299
+MeasuredDate                     2022-06-29
+Month                                     6
+NDVI                               0.259544
+NDWI                              -0.316406
+Night_lights                      71.896654
+Rain_30d                         310.994993
+Rain_7d                              13.305
+Records                                   1
+Relative_elevation                 0.609986
+Set                       train (2017-2024)
+Soil_moisture                      0.177101
+VisitId                                   4
+WaterSourceType       container: artificial
+Year                                   2022
+dtype: object
+</pre></div>
+</div>
+</div>
+</div>
+</section>
+<section id="get-the-data-for-every-site-visit">
+<h2>Get the Data for Every Site Visit<a class="headerlink" href="#get-the-data-for-every-site-visit" title="Link to this heading">#</a></h2>
+<p>As in Chapter 4, we send the points to Earth Engine in <strong>batches</strong> to stay under its memory limit, then combine the results. This takes a few minutes.</p>
+<div class="cell docutils container">
+<div class="cell_input docutils container">
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">batch_size</span> <span class="o">=</span> <span class="mi">200</span>
+<span class="n">results</span> <span class="o">=</span> <span class="p">[]</span>
+
+<span class="k">for</span> <span class="n">start</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="mi">0</span><span class="p">,</span> <span class="nb">len</span><span class="p">(</span><span class="n">visits</span><span class="p">),</span> <span class="n">batch_size</span><span class="p">):</span>
+    <span class="n">batch</span> <span class="o">=</span> <span class="n">visits</span><span class="o">.</span><span class="n">iloc</span><span class="p">[</span><span class="n">start</span><span class="p">:</span><span class="n">start</span> <span class="o">+</span> <span class="n">batch_size</span><span class="p">]</span>
+    <span class="n">batch_fc</span> <span class="o">=</span> <span class="n">geemap</span><span class="o">.</span><span class="n">geopandas_to_ee</span><span class="p">(</span><span class="n">batch</span><span class="p">)</span>
+    <span class="n">results</span><span class="o">.</span><span class="n">append</span><span class="p">(</span><span class="n">geemap</span><span class="o">.</span><span class="n">ee_to_gdf</span><span class="p">(</span><span class="n">batch_fc</span><span class="o">.</span><span class="n">map</span><span class="p">(</span><span class="n">get_data_for_point</span><span class="p">)))</span>
+    <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"Finished points </span><span class="si">{</span><span class="n">start</span><span class="si">}</span><span class="s2"> to </span><span class="si">{</span><span class="n">start</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="nb">len</span><span class="p">(</span><span class="n">batch</span><span class="p">)</span><span class="w"> </span><span class="o">-</span><span class="w"> </span><span class="mi">1</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
+
+<span class="n">features</span> <span class="o">=</span> <span class="n">pd</span><span class="o">.</span><span class="n">concat</span><span class="p">(</span><span class="n">results</span><span class="p">,</span> <span class="n">ignore_index</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span><span class="o">.</span><span class="n">sort_values</span><span class="p">(</span><span class="s1">'VisitId'</span><span class="p">)</span><span class="o">.</span><span class="n">reset_index</span><span class="p">(</span><span class="n">drop</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+
+<span class="c1"># Make sure every feature has a column, even if all of its values were missing</span>
+<span class="n">variables</span> <span class="o">=</span> <span class="p">[</span><span class="s1">'LST_Day_C'</span><span class="p">,</span> <span class="s1">'LST_Night_C'</span><span class="p">,</span> <span class="s1">'Rain_7d'</span><span class="p">,</span> <span class="s1">'Rain_30d'</span><span class="p">,</span> <span class="s1">'Soil_moisture'</span><span class="p">,</span> <span class="s1">'Dew_point_C'</span><span class="p">,</span>
+             <span class="s1">'NDVI'</span><span class="p">,</span> <span class="s1">'NDWI'</span><span class="p">,</span> <span class="s1">'Elevation'</span><span class="p">,</span> <span class="s1">'Relative_elevation'</span><span class="p">,</span> <span class="s1">'Night_lights'</span><span class="p">]</span>
+<span class="n">features</span> <span class="o">=</span> <span class="n">features</span><span class="o">.</span><span class="n">reindex</span><span class="p">(</span><span class="n">columns</span><span class="o">=</span><span class="nb">list</span><span class="p">(</span><span class="nb">dict</span><span class="o">.</span><span class="n">fromkeys</span><span class="p">(</span><span class="nb">list</span><span class="p">(</span><span class="n">visits</span><span class="o">.</span><span class="n">columns</span><span class="p">)</span> <span class="o">+</span> <span class="n">variables</span><span class="p">)))</span>
+<span class="n">features</span> <span class="o">=</span> <span class="n">gpd</span><span class="o">.</span><span class="n">GeoDataFrame</span><span class="p">(</span><span class="n">features</span><span class="p">,</span> <span class="n">geometry</span><span class="o">=</span><span class="s1">'geometry'</span><span class="p">,</span> <span class="n">crs</span><span class="o">=</span><span class="mi">4326</span><span class="p">)</span>
+</pre></div>
+</div>
+</div>
+<div class="cell_output docutils container">
+<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>Finished points 0 to 199
+</pre></div>
+</div>
+<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>Finished points 200 to 399
+</pre></div>
+</div>
+<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>Finished points 400 to 599
+</pre></div>
+</div>
+<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>Finished points 600 to 799
+</pre></div>
+</div>
+<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>Finished points 800 to 999
+</pre></div>
+</div>
+<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>Finished points 1000 to 1199
+</pre></div>
+</div>
+<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>Finished points 1200 to 1242
+</pre></div>
+</div>
+</div>
+</div>
+<p>If you ran into any errors with the code above, you can run the code below to read a copy of the results that we saved on GitHub.</p>
+<div class="cell docutils container">
+<div class="cell_input docutils container">
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">features</span> <span class="o">=</span> <span class="n">gpd</span><span class="o">.</span><span class="n">read_file</span><span class="p">(</span><span class="s1">'https://github.com/geo-di-lab/emerge-lessons/raw/refs/heads/main/docs/data/globe_mosquito_southeast_features.zip'</span><span class="p">)</span>
+</pre></div>
+</div>
+</div>
+</div>
+</section>
+<section id="check-for-missing-data">
+<h2>Check for Missing Data<a class="headerlink" href="#check-for-missing-data" title="Link to this heading">#</a></h2>
+<p>Let’s see what percent of the site visits are missing each feature.</p>
+<div class="cell docutils container">
+<div class="cell_input docutils container">
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="p">(</span><span class="n">features</span><span class="p">[</span><span class="n">variables</span><span class="p">]</span><span class="o">.</span><span class="n">isna</span><span class="p">()</span><span class="o">.</span><span class="n">mean</span><span class="p">()</span> <span class="o">*</span> <span class="mi">100</span><span class="p">)</span><span class="o">.</span><span class="n">round</span><span class="p">(</span><span class="mi">1</span><span class="p">)</span><span class="o">.</span><span class="n">rename</span><span class="p">(</span><span class="s1">'Percent missing'</span><span class="p">)</span>
+</pre></div>
+</div>
+</div>
+<div class="cell_output docutils container">
+<div class="output text_plain highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>LST_Day_C             2.7
+LST_Night_C           3.1
+Rain_7d               0.0
+Rain_30d              0.0
+Soil_moisture         0.0
+Dew_point_C           0.0
+NDVI                  4.2
+NDWI                  4.2
+Elevation             0.0
+Relative_elevation    0.0
+Night_lights          0.0
+Name: Percent missing, dtype: float64
+</pre></div>
+</div>
+</div>
+</div>
+<p>Only a few values are missing. Land surface temperature and the HLS indices (NDVI and NDWI) can be missing when a place was cloudy for the whole time window, since those satellites can’t see through clouds. Rainfall, soil moisture, and dew point come from datasets that fill in the gaps, so they are almost never missing.</p>
+<p>In the next lessons, we’ll fill in the few missing values with the median (middle value) of each feature.</p>
+</section>
+<section id="a-first-look-at-the-features">
+<h2>A First Look at the Features<a class="headerlink" href="#a-first-look-at-the-features" title="Link to this heading">#</a></h2>
+<p>The <code class="docutils literal notranslate"><span class="pre">describe()</span></code> function gives a summary of each feature: the number of values (<code class="docutils literal notranslate"><span class="pre">count</span></code>), the average (<code class="docutils literal notranslate"><span class="pre">mean</span></code>), the spread (<code class="docutils literal notranslate"><span class="pre">std</span></code>, standard deviation), and the smallest, middle, and largest values.</p>
+<div class="cell docutils container">
+<div class="cell_input docutils container">
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">features</span><span class="p">[</span><span class="n">variables</span><span class="p">]</span><span class="o">.</span><span class="n">describe</span><span class="p">()</span><span class="o">.</span><span class="n">T</span><span class="o">.</span><span class="n">round</span><span class="p">(</span><span class="mi">2</span><span class="p">)</span>
+</pre></div>
+</div>
+</div>
+<div class="cell_output docutils container">
+<div class="output text_html"><div>
+<style scoped>
+    .dataframe tbody tr th:only-of-type {
+        vertical-align: middle;
+    }
+
+    .dataframe tbody tr th {
+        vertical-align: top;
+    }
+
+    .dataframe thead th {
+        text-align: right;
+    }
+</style>
+<table border="1" class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th></th>
+      <th>count</th>
+      <th>mean</th>
+      <th>std</th>
+      <th>min</th>
+      <th>25%</th>
+      <th>50%</th>
+      <th>75%</th>
+      <th>max</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <th>LST_Day_C</th>
+      <td>1210.0</td>
+      <td>32.02</td>
+      <td>6.27</td>
+      <td>8.75</td>
+      <td>28.20</td>
+      <td>33.22</td>
+      <td>37.09</td>
+      <td>43.79</td>
+    </tr>
+    <tr>
+      <th>LST_Night_C</th>
+      <td>1204.0</td>
+      <td>21.77</td>
+      <td>5.36</td>
+      <td>2.78</td>
+      <td>19.23</td>
+      <td>23.99</td>
+      <td>25.42</td>
+      <td>29.04</td>
+    </tr>
+    <tr>
+      <th>Rain_7d</th>
+      <td>1243.0</td>
+      <td>28.52</td>
+      <td>35.98</td>
+      <td>0.00</td>
+      <td>2.64</td>
+      <td>16.14</td>
+      <td>37.40</td>
+      <td>229.97</td>
+    </tr>
+    <tr>
+      <th>Rain_30d</th>
+      <td>1243.0</td>
+      <td>130.04</td>
+      <td>79.71</td>
+      <td>1.63</td>
+      <td>66.50</td>
+      <td>122.18</td>
+      <td>174.15</td>
+      <td>542.47</td>
+    </tr>
+    <tr>
+      <th>Soil_moisture</th>
+      <td>1243.0</td>
+      <td>0.23</td>
+      <td>0.08</td>
+      <td>0.04</td>
+      <td>0.17</td>
+      <td>0.23</td>
+      <td>0.28</td>
+      <td>0.65</td>
+    </tr>
+    <tr>
+      <th>Dew_point_C</th>
+      <td>1243.0</td>
+      <td>19.55</td>
+      <td>4.99</td>
+      <td>-0.19</td>
+      <td>17.36</td>
+      <td>21.37</td>
+      <td>23.18</td>
+      <td>26.52</td>
+    </tr>
+    <tr>
+      <th>NDVI</th>
+      <td>1191.0</td>
+      <td>0.54</td>
+      <td>0.15</td>
+      <td>0.02</td>
+      <td>0.44</td>
+      <td>0.55</td>
+      <td>0.64</td>
+      <td>0.87</td>
+    </tr>
+    <tr>
+      <th>NDWI</th>
+      <td>1191.0</td>
+      <td>-0.53</td>
+      <td>0.12</td>
+      <td>-0.78</td>
+      <td>-0.61</td>
+      <td>-0.54</td>
+      <td>-0.46</td>
+      <td>0.01</td>
+    </tr>
+    <tr>
+      <th>Elevation</th>
+      <td>1243.0</td>
+      <td>134.77</td>
+      <td>125.01</td>
+      <td>-4.00</td>
+      <td>21.00</td>
+      <td>116.00</td>
+      <td>215.00</td>
+      <td>737.00</td>
+    </tr>
+    <tr>
+      <th>Relative_elevation</th>
+      <td>1243.0</td>
+      <td>-0.73</td>
+      <td>6.53</td>
+      <td>-59.25</td>
+      <td>-3.02</td>
+      <td>-0.36</td>
+      <td>2.26</td>
+      <td>25.99</td>
+    </tr>
+    <tr>
+      <th>Night_lights</th>
+      <td>1243.0</td>
+      <td>24.52</td>
+      <td>22.48</td>
+      <td>0.35</td>
+      <td>8.17</td>
+      <td>19.50</td>
+      <td>33.88</td>
+      <td>160.61</td>
+    </tr>
+  </tbody>
+</table>
+</div></div></div>
+</div>
+<p>These values make sense for the Southeast US. For example, daytime land surface temperatures are mostly 25 to 40 °C, and most sites have an NDVI around 0.5 (a mix of plants and buildings).</p>
+</section>
+<section id="save-the-feature-table">
+<h2>Save the Feature Table<a class="headerlink" href="#save-the-feature-table" title="Link to this heading">#</a></h2>
+<p>We save the feature table for the next lessons. A copy is also saved on GitHub.</p>
+<div class="cell docutils container">
+<div class="cell_input docutils container">
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">features</span><span class="o">.</span><span class="n">to_file</span><span class="p">(</span><span class="s1">'globe_mosquito_southeast_features.gpkg'</span><span class="p">,</span> <span class="n">driver</span><span class="o">=</span><span class="s1">'GPKG'</span><span class="p">)</span>
+</pre></div>
+</div>
+</div>
+</div>
+</section>
+<section id="what-we-learned">
+<h2>What We Learned<a class="headerlink" href="#what-we-learned" title="Link to this heading">#</a></h2>
+<ul class="simple">
+<li><p>A <strong>feature table</strong> has one row per observation and one column per feature.</p></li>
+<li><p>We matched each GLOBE site visit with <strong>seven NASA datasets</strong>, using time windows from <em>before</em> each visit and areas <em>around</em> each point.</p></li>
+<li><p>It’s a good habit to <strong>test on one point</strong> before running code on all of them.</p></li>
+<li><p>Satellite data can have <strong>missing values</strong>, mostly because of clouds. Checking how many values are missing (and why) is an important step.</p></li>
+</ul>
+<p>In the next lesson, we’ll explore how each feature is related to whether larvae were found.</p>
+<p>References</p>
+<ul class="simple">
+<li><p>Data: <a class="reference external" href="https://developers.google.com/earth-engine/datasets/catalog/MODIS_061_MOD11A1">MOD11A1.061 Terra Land Surface Temperature and Emissivity Daily Global 1km</a> (NASA)</p></li>
+<li><p>Data: <a class="reference external" href="https://developers.google.com/earth-engine/datasets/catalog/NASA_GPM_L3_IMERG_V07">GPM IMERG Final Precipitation L3 Half Hourly V07</a> (NASA and JAXA)</p></li>
+<li><p>Data: <a class="reference external" href="https://developers.google.com/earth-engine/datasets/catalog/NASA_SMAP_SPL4SMGP_008">SMAP L4 Global 3-hourly 9-km Surface and Root Zone Soil Moisture</a> (NASA)</p></li>
+<li><p>Data: <a class="reference external" href="https://developers.google.com/earth-engine/datasets/catalog/NASA_GSFC_MERRA_slv_2">MERRA-2 M2T1NXSLV: Single-Level Diagnostics</a> (NASA Global Modeling and Assimilation Office)</p></li>
+<li><p>Data: <a class="reference external" href="https://developers.google.com/earth-engine/datasets/catalog/NASA_HLS_HLSL30_v002">HLSL30 and HLSS30: Harmonized Landsat and Sentinel-2</a> (NASA)</p></li>
+<li><p>Data: <a class="reference external" href="https://developers.google.com/earth-engine/datasets/catalog/NASA_NASADEM_HGT_001">NASADEM: NASA NASADEM Digital Elevation 30m</a> (NASA)</p></li>
+<li><p>Data: <a class="reference external" href="https://developers.google.com/earth-engine/datasets/catalog/NOAA_VIIRS_DNB_MONTHLY_V1_VCMSLCFG">VIIRS Nighttime Day/Night Band Composites Version 1</a> (NOAA, Earth Observation Group)</p></li>
+</ul>
+</section>
 </section>
 
     <script type="text/x-thebe-config">
@@ -494,12 +1242,56 @@
                 <footer class="prev-next-footer d-print-none">
                   
 <div class="prev-next-area">
+    <a class="left-prev"
+       href="lesson2.html"
+       title="previous page">
+      <i class="fa-solid fa-angle-left"></i>
+      <div class="prev-next-info">
+        <p class="prev-next-subtitle">previous</p>
+        <p class="prev-next-title">Preparing GLOBE Data for Modeling</p>
+      </div>
+    </a>
+    <a class="right-next"
+       href="lesson4.html"
+       title="next page">
+      <div class="prev-next-info">
+        <p class="prev-next-subtitle">next</p>
+        <p class="prev-next-title">Exploring Relationships</p>
+      </div>
+      <i class="fa-solid fa-angle-right"></i>
+    </a>
 </div>
                 </footer>
               
             </div>
             
             
+              
+                <dialog id="pst-secondary-sidebar-modal"></dialog>
+                <div id="pst-secondary-sidebar" class="bd-sidebar-secondary bd-toc"><div class="sidebar-secondary-items sidebar-secondary__inner">
+
+
+  <div class="sidebar-secondary-item"><div
+    id="pst-page-navigation-heading-2"
+    class="page-toc tocsection onthispage">
+    <i class="fa-solid fa-list"></i> Contents
+  </div>
+  <nav id="pst-page-toc-nav" class="page-toc" aria-labelledby="pst-page-navigation-heading-2">
+    <ul class="pst-show_toc_level nav section-nav flex-column">
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#load-the-site-visits">Load the Site Visits</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#the-features">The Features</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#remove-poor-quality-pixels">Remove Poor-Quality Pixels</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#load-the-datasets">Load the Datasets</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#get-the-data-for-one-site-visit">Get the Data for One Site Visit</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#get-the-data-for-every-site-visit">Get the Data for Every Site Visit</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#check-for-missing-data">Check for Missing Data</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#a-first-look-at-the-features">A First Look at the Features</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#save-the-feature-table">Save the Feature Table</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#what-we-learned">What We Learned</a></li>
+</ul>
+  </nav></div>
+
+</div></div>
               
             
           </div>
