@@ -16,43 +16,46 @@
     document.documentElement.dataset.mode = localStorage.getItem("mode") || "";
     document.documentElement.dataset.theme = localStorage.getItem("theme") || "";
   </script>
+  <!--
+    this give us a css class that will be invisible only if js is disabled
+  -->
+  <noscript>
+    <style>
+      .pst-js-only { display: none !important; }
+
+    </style>
+  </noscript>
   
   <!-- Loaded before other Sphinx assets -->
-  <link href="../../_static/styles/theme.css?digest=dfe6caa3a7d634c4db9b" rel="stylesheet" />
-<link href="../../_static/styles/bootstrap.css?digest=dfe6caa3a7d634c4db9b" rel="stylesheet" />
-<link href="../../_static/styles/pydata-sphinx-theme.css?digest=dfe6caa3a7d634c4db9b" rel="stylesheet" />
-
-  
-  <link href="../../_static/vendor/fontawesome/6.5.2/css/all.min.css?digest=dfe6caa3a7d634c4db9b" rel="stylesheet" />
-  <link rel="preload" as="font" type="font/woff2" crossorigin href="../../_static/vendor/fontawesome/6.5.2/webfonts/fa-solid-900.woff2" />
-<link rel="preload" as="font" type="font/woff2" crossorigin href="../../_static/vendor/fontawesome/6.5.2/webfonts/fa-brands-400.woff2" />
-<link rel="preload" as="font" type="font/woff2" crossorigin href="../../_static/vendor/fontawesome/6.5.2/webfonts/fa-regular-400.woff2" />
+  <link href="../../_static/styles/theme.css?digest=55c26ed414f5f8a31ebb" rel="stylesheet" />
+<link href="../../_static/styles/pydata-sphinx-theme.css?digest=55c26ed414f5f8a31ebb" rel="stylesheet" />
 
     <link rel="stylesheet" type="text/css" href="../../_static/pygments.css?v=03e43079" />
-    <link rel="stylesheet" type="text/css" href="../../_static/styles/sphinx-book-theme.css?v=eba8b062" />
-    <link rel="stylesheet" type="text/css" href="../../_static/togglebutton.css?v=13237357" />
+    <link rel="stylesheet" type="text/css" href="../../_static/styles/sphinx-book-theme.css?v=3c74b3bc" />
+    <link rel="stylesheet" type="text/css" href="../../_static/togglebutton.css?v=9c3e77be" />
     <link rel="stylesheet" type="text/css" href="../../_static/copybutton.css?v=76b2166b" />
-    <link rel="stylesheet" type="text/css" href="../../_static/mystnb.4510f1fc1dee50b3e5859aac5469c37c29e427902b24a333a5f9fcb2f0b3ac41.css" />
+    <link rel="stylesheet" type="text/css" href="../../_static/mystnb.11b39860a7a0cbfd473a3ad8a317855267ff0bd372690045ca344a6b62be495e.css" />
     <link rel="stylesheet" type="text/css" href="../../_static/sphinx-thebe.css?v=4fa983c6" />
-    <link rel="stylesheet" type="text/css" href="../../_static/sphinx-design.min.css?v=95c83b7e" />
+    <link rel="stylesheet" type="text/css" href="../../_static/sphinx-design.min.css?v=6a604523" />
   
+  <!-- So that users can add custom icons -->
+  <script defer src="../../_static/scripts/fontawesome.js?digest=55c26ed414f5f8a31ebb"></script>
   <!-- Pre-loaded scripts that we'll load fully later -->
-  <link rel="preload" as="script" href="../../_static/scripts/bootstrap.js?digest=dfe6caa3a7d634c4db9b" />
-<link rel="preload" as="script" href="../../_static/scripts/pydata-sphinx-theme.js?digest=dfe6caa3a7d634c4db9b" />
-  <script src="../../_static/vendor/fontawesome/6.5.2/js/all.min.js?digest=dfe6caa3a7d634c4db9b"></script>
+  <link rel="preload" as="script" href="../../_static/scripts/bootstrap.js?digest=55c26ed414f5f8a31ebb" />
+<link rel="preload" as="script" href="../../_static/scripts/pydata-sphinx-theme.js?digest=55c26ed414f5f8a31ebb" />
 
     <script src="../../_static/documentation_options.js?v=9eb32ce0"></script>
     <script src="../../_static/doctools.js?v=9a2dae69"></script>
     <script src="../../_static/sphinx_highlight.js?v=dc90522c"></script>
     <script src="../../_static/clipboard.min.js?v=a7894cd8"></script>
     <script src="../../_static/copybutton.js?v=f281be69"></script>
-    <script src="../../_static/scripts/sphinx-book-theme.js?v=887ef09a"></script>
+    <script src="../../_static/scripts/sphinx-book-theme.js?v=fab101a9"></script>
     <script>let toggleHintShow = 'Click to show';</script>
     <script>let toggleHintHide = 'Click to hide';</script>
     <script>let toggleOpenOnPrint = 'true';</script>
-    <script src="../../_static/togglebutton.js?v=4a39c7ea"></script>
+    <script src="../../_static/togglebutton.js?v=b8b12719"></script>
     <script>var togglebuttonSelector = '.toggle, .admonition.dropdown';</script>
-    <script src="../../_static/design-tabs.js?v=f930bc37"></script>
+    <script data-sd-tabs-storage-prefix="sphinx-design-tab-id-" src="../../_static/design-tabs.js?v=fcb327ea"></script>
     <script>const THEBE_JS_URL = "https://unpkg.com/thebe@0.8.2/lib/index.js"; const thebe_selector = ".thebe,.cell"; const thebe_selector_input = "pre"; const thebe_selector_output = ".output, .cell_output"</script>
     <script async="async" src="../../_static/sphinx-thebe.js?v=c100c467"></script>
     <script>var togglebuttonSelector = '.toggle, .admonition.dropdown';</script>
@@ -60,39 +63,36 @@
     <script>window.MathJax = {"options": {"processHtmlClass": "tex2jax_process|mathjax_process|math|output_area"}}</script>
     <script defer="defer" src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
     <script>DOCUMENTATION_OPTIONS.pagename = 'docs/activities/2_globe_analysis';</script>
+    <script>DOCUMENTATION_OPTIONS.search_as_you_type = false;</script>
     <link rel="icon" href="../../_static/GeoDI_Logo.png"/>
     <link rel="index" title="Index" href="../../genindex.html" />
     <link rel="search" title="Search" href="../../search.html" />
   <meta name="viewport" content="width=device-width, initial-scale=1"/>
   <meta name="docsearch:language" content="en"/>
+  <meta name="docsearch:version" content="" />
+  
+    
+    <script src="../../_static/searchtools.js"></script>
+    <script src="../../_static/language_data.js"></script>
+    <script src="../../searchindex.js"></script>
+  
   </head>
-  
-  
-  <body data-bs-spy="scroll" data-bs-target=".bd-toc-nav" data-offset="180" data-bs-root-margin="0px 0px -60%" data-default-mode="">
-
+  <body data-default-mode="">
   
   
   <div id="pst-skip-link" class="skip-link d-print-none"><a href="#main-content">Skip to main content</a></div>
+
   
   <div id="pst-scroll-pixel-helper"></div>
   
   <button type="button" class="btn rounded-pill" id="pst-back-to-top">
     <i class="fa-solid fa-arrow-up"></i>Back to top</button>
-
   
-  <input type="checkbox"
-          class="sidebar-toggle"
-          id="pst-primary-sidebar-checkbox"/>
-  <label class="overlay overlay-primary" for="pst-primary-sidebar-checkbox"></label>
   
-  <input type="checkbox"
-          class="sidebar-toggle"
-          id="pst-secondary-sidebar-checkbox"/>
-  <label class="overlay overlay-secondary" for="pst-secondary-sidebar-checkbox"></label>
   
-  <div class="search-button__wrapper">
-    <div class="search-button__overlay"></div>
-    <div class="search-button__search-container">
+  
+  <dialog id="pst-search-dialog">
+    
 <form class="bd-search d-flex align-items-center"
       action="../../search.html"
       method="get">
@@ -100,7 +100,6 @@
   <input type="search"
          class="form-control"
          name="q"
-         id="search-input"
          placeholder="Search this book..."
          aria-label="Search this book..."
          autocomplete="off"
@@ -108,15 +107,59 @@
          autocapitalize="off"
          spellcheck="false"/>
   <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd>K</kbd></span>
-</form></div>
-  </div>
+</form>
+  </dialog>
 
   <div class="pst-async-banner-revealer d-none">
   <aside id="bd-header-version-warning" class="d-none d-print-none" aria-label="Version warning"></aside>
 </div>
 
   
-    <header class="bd-header navbar navbar-expand-lg bd-navbar d-print-none">
+    <header id="pst-header" class="bd-header navbar navbar-expand-lg bd-navbar d-print-none">
+<div class="bd-header__inner bd-page-width">
+  <button class="pst-navbar-icon sidebar-toggle primary-toggle" aria-label="Site navigation">
+    <span class="fa-solid fa-bars"></span>
+  </button>
+  
+  
+  <div class="col-lg-9 navbar-header-items">
+    
+    
+    <div class="navbar-header-items__end">
+      
+        <div class="navbar-item navbar-persistent--container">
+          
+
+<button class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">Search</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button>
+        </div>
+      
+      
+    </div>
+    
+  </div>
+  
+  
+    <div class="navbar-persistent--mobile">
+
+<button class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">Search</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button>
+    </div>
+  
+
+  
+    <button class="pst-navbar-icon sidebar-toggle secondary-toggle" aria-label="On this page">
+      <span class="fa-solid fa-outdent"></span>
+    </button>
+  
+</div>
+
     </header>
   
 
@@ -127,7 +170,8 @@
       
         
       
-      <div class="bd-sidebar-primary bd-sidebar">
+      <dialog id="pst-primary-sidebar-modal"></dialog>
+      <div id="pst-primary-sidebar" class="bd-sidebar-primary bd-sidebar">
         
 
   
@@ -157,21 +201,17 @@
     
     
     <img src="../../_static/EMERGE_Landsat.png" class="logo__image only-light" alt="EMERGE Lessons - Home"/>
-    <script>document.write(`<img src="../../_static/EMERGE_Landsat.png" class="logo__image only-dark" alt="EMERGE Lessons - Home"/>`);</script>
+    <img src="../../_static/EMERGE_Landsat.png" class="logo__image only-dark pst-js-only" alt="EMERGE Lessons - Home"/>
   
   
 </a></div>
         <div class="sidebar-primary-item">
 
- <script>
- document.write(`
-   <button class="btn search-button-field search-button__button" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
-    <i class="fa-solid fa-magnifying-glass"></i>
-    <span class="search-button__default-text">Search</span>
-    <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
-   </button>
- `);
- </script></div>
+<button class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">Search</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button></div>
         <div class="sidebar-primary-item"><nav class="bd-links bd-docs-nav" aria-label="Main">
     <div class="bd-toc-item navbar-nav active">
         
@@ -239,9 +279,14 @@
   
   
   <div class="sidebar-primary-items__end sidebar-primary__section">
+      <div class="sidebar-primary-item">
+<div id="ethical-ad-placement"
+      class="flat"
+      data-ea-publisher="readthedocs"
+      data-ea-type="readthedocs-sidebar"
+      data-ea-manual="true">
+</div></div>
   </div>
-  
-  <div id="rtd-footer-container"></div>
 
 
       </div>
@@ -402,7 +447,7 @@
 
 
 <button onclick="toggleFullScreen()"
-  class="btn btn-sm btn-fullscreen-button"
+  class="btn btn-sm btn-fullscreen-button pst-navbar-icon"
   title="Fullscreen mode"
   data-bs-placement="bottom" data-bs-toggle="tooltip"
 >
@@ -416,25 +461,17 @@
 
 
 
-<script>
-document.write(`
-  <button class="btn btn-sm nav-link pst-navbar-icon theme-switch-button" title="light/dark" aria-label="light/dark" data-bs-placement="bottom" data-bs-toggle="tooltip">
-    <i class="theme-switch fa-solid fa-sun fa-lg" data-mode="light"></i>
-    <i class="theme-switch fa-solid fa-moon fa-lg" data-mode="dark"></i>
-    <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg" data-mode="auto"></i>
-  </button>
-`);
-</script>
+<button class="btn btn-sm nav-link pst-navbar-icon theme-switch-button pst-js-only" aria-label="Color mode" data-bs-title="Color mode"  data-bs-placement="bottom" data-bs-toggle="tooltip">
+  <i class="theme-switch fa-solid fa-sun                fa-lg" data-mode="light" title="Light"></i>
+  <i class="theme-switch fa-solid fa-moon               fa-lg" data-mode="dark"  title="Dark"></i>
+  <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg" data-mode="auto"  title="System Settings"></i>
+</button>
 
 
-<script>
-document.write(`
-  <button class="btn btn-sm pst-navbar-icon search-button search-button__button" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+<button class="btn btn-sm pst-navbar-icon search-button search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
     <i class="fa-solid fa-magnifying-glass fa-lg"></i>
-  </button>
-`);
-</script>
-<button class="sidebar-toggle secondary-toggle btn btn-sm" title="Toggle secondary sidebar" data-bs-placement="bottom" data-bs-toggle="tooltip">
+</button>
+<button class="sidebar-toggle secondary-toggle btn btn-sm pst-navbar-icon" title="Toggle secondary sidebar" data-bs-placement="bottom" data-bs-toggle="tooltip">
     <span class="fa-solid fa-list"></span>
 </button>
 </div></div>
@@ -456,7 +493,7 @@ document.write(`
                 <h2> Contents </h2>
             </div>
             <nav aria-label="Page">
-                <ul class="visible nav section-nav flex-column">
+                <ul class="pst-show_toc_level nav section-nav flex-column">
 <li class="toc-h1 nav-item toc-entry"><a class="reference internal nav-link" href="#">Part 2. GLOBE Analysis with Environmental Data</a></li>
 <li class="toc-h1 nav-item toc-entry"><a class="reference internal nav-link" href="#introduction-to-the-tools">Introduction to the Tools</a></li>
 <li class="toc-h1 nav-item toc-entry"><a class="reference internal nav-link" href="#tying-it-all-together-getting-remote-sensing-data-for-a-globe-point">Tying it all together: Getting Remote Sensing Data for a GLOBE point</a></li>
@@ -490,23 +527,23 @@ Earth Engine project. This will let you load environmental data for your GLOBE a
 <div class="cell docutils container">
 <div class="cell_input docutils container">
 <div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="c1"># Write your project ID for Google Earth Engine below</span>
-<span class="n">projectID</span> <span class="o">=</span> <span class="s2">&quot;Write Your Project ID&quot;</span>
+<span class="n">projectID</span> <span class="o">=</span> <span class="s2">"Write Your Project ID"</span>
 
 <span class="c1"># For example,</span>
-<span class="c1"># projectID = &quot;emerge-lessons-23148&quot;</span>
+<span class="c1"># projectID = "emerge-lessons-23148"</span>
 </pre></div>
 </div>
 </div>
 </div>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
-<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="n">state_name</span> <span class="o">=</span> <span class="s2">&quot;Your State Name&quot;</span>
-<span class="n">county_name</span> <span class="o">=</span> <span class="s2">&quot;Your County Name&quot;</span>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="n">state_name</span> <span class="o">=</span> <span class="s2">"Your State Name"</span>
+<span class="n">county_name</span> <span class="o">=</span> <span class="s2">"Your County Name"</span>
 
 <span class="c1"># For example,</span>
-<span class="c1"># state_name = &quot;Florida&quot;</span>
-<span class="c1"># county_name = &quot;Broward County&quot;</span>
-<span class="c1"># Make sure the county ends in the word &quot;County&quot;</span>
+<span class="c1"># state_name = "Florida"</span>
+<span class="c1"># county_name = "Broward County"</span>
+<span class="c1"># Make sure the county ends in the word "County"</span>
 </pre></div>
 </div>
 </div>
@@ -515,7 +552,7 @@ Earth Engine project. This will let you load environmental data for your GLOBE a
 <div class="cell_input docutils container">
 <div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="c1"># Import libraries</span>
 <span class="kn">import</span><span class="w"> </span><span class="nn">pandas</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">pd</span>                           <span class="c1"># For working with data</span>
-<span class="n">pd</span><span class="o">.</span><span class="n">set_option</span><span class="p">(</span><span class="s2">&quot;display.max_columns&quot;</span><span class="p">,</span> <span class="kc">None</span><span class="p">)</span>    <span class="c1"># Lets us see all columns of the data instead of just a preview</span>
+<span class="n">pd</span><span class="o">.</span><span class="n">set_option</span><span class="p">(</span><span class="s2">"display.max_columns"</span><span class="p">,</span> <span class="kc">None</span><span class="p">)</span>    <span class="c1"># Lets us see all columns of the data instead of just a preview</span>
 <span class="kn">import</span><span class="w"> </span><span class="nn">geopandas</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">gpd</span>                       <span class="c1"># For working with spatial data</span>
 <span class="kn">import</span><span class="w"> </span><span class="nn">numpy</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">np</span>                            <span class="c1"># For working with numbers</span>
 <span class="kn">from</span><span class="w"> </span><span class="nn">datetime</span><span class="w"> </span><span class="kn">import</span> <span class="n">date</span>                     <span class="c1"># For working with dates</span>
@@ -523,7 +560,6 @@ Earth Engine project. This will let you load environmental data for your GLOBE a
 <span class="kn">from</span><span class="w"> </span><span class="nn">matplotlib.colors</span><span class="w"> </span><span class="kn">import</span> <span class="n">to_rgb</span>          <span class="c1"># For getting colors</span>
 <span class="kn">import</span><span class="w"> </span><span class="nn">branca.colormap</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">cm</span>                  <span class="c1"># For creating color scales</span>
 <span class="kn">import</span><span class="w"> </span><span class="nn">seaborn</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">sns</span>                         <span class="c1"># For more options to load colors and create plots</span>
-<span class="kn">import</span><span class="w"> </span><span class="nn">folium</span>                                 <span class="c1"># For creating interactive maps</span>
 <span class="kn">import</span><span class="w"> </span><span class="nn">ee</span>                                     <span class="c1"># For loading environmental data with Google Earth Engine</span>
 <span class="kn">import</span><span class="w"> </span><span class="nn">geemap</span>                                 <span class="c1"># For creating interactive maps for Google Earth Engine data</span>
 
@@ -537,13 +573,13 @@ Earth Engine project. This will let you load environmental data for your GLOBE a
 <div class="cell docutils container">
 <div class="cell_input docutils container">
 <div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="c1"># Load data</span>
-<span class="n">mosquito</span> <span class="o">=</span> <span class="n">gpd</span><span class="o">.</span><span class="n">read_file</span><span class="p">(</span><span class="s1">&#39;https://github.com/geo-di-lab/emerge-lessons/raw/refs/heads/main/docs/data/globe_mosquito.zip&#39;</span><span class="p">)</span>
-<span class="n">land_cover</span> <span class="o">=</span> <span class="n">gpd</span><span class="o">.</span><span class="n">read_file</span><span class="p">(</span><span class="s1">&#39;https://github.com/geo-di-lab/emerge-lessons/raw/refs/heads/main/docs/data/globe_land_cover.zip&#39;</span><span class="p">)</span>
-<span class="n">counties</span> <span class="o">=</span> <span class="n">gpd</span><span class="o">.</span><span class="n">read_file</span><span class="p">(</span><span class="s1">&#39;https://github.com/geo-di-lab/emerge-lessons/raw/refs/heads/main/docs/data/us_counties.zip&#39;</span><span class="p">)</span><span class="o">.</span><span class="n">to_crs</span><span class="p">(</span><span class="s1">&#39;EPSG:4326&#39;</span><span class="p">)</span>
+<span class="n">mosquito</span> <span class="o">=</span> <span class="n">gpd</span><span class="o">.</span><span class="n">read_file</span><span class="p">(</span><span class="s1">'https://github.com/geo-di-lab/emerge-lessons/raw/refs/heads/main/docs/data/globe_mosquito.zip'</span><span class="p">)</span>
+<span class="n">land_cover</span> <span class="o">=</span> <span class="n">gpd</span><span class="o">.</span><span class="n">read_file</span><span class="p">(</span><span class="s1">'https://github.com/geo-di-lab/emerge-lessons/raw/refs/heads/main/docs/data/globe_land_cover.zip'</span><span class="p">)</span>
+<span class="n">counties</span> <span class="o">=</span> <span class="n">gpd</span><span class="o">.</span><span class="n">read_file</span><span class="p">(</span><span class="s1">'https://github.com/geo-di-lab/emerge-lessons/raw/refs/heads/main/docs/data/us_counties.zip'</span><span class="p">)</span><span class="o">.</span><span class="n">to_crs</span><span class="p">(</span><span class="s1">'EPSG:4326'</span><span class="p">)</span>
 
 <span class="c1"># Get boundary for chosen county</span>
-<span class="n">county</span> <span class="o">=</span> <span class="n">counties</span><span class="o">.</span><span class="n">loc</span><span class="p">[(</span><span class="n">counties</span><span class="p">[</span><span class="s1">&#39;STATE_NAME&#39;</span><span class="p">]</span> <span class="o">==</span> <span class="n">state_name</span><span class="p">)</span> <span class="o">&amp;</span>
-                      <span class="p">(</span><span class="n">counties</span><span class="p">[</span><span class="s1">&#39;NAMELSAD&#39;</span><span class="p">]</span> <span class="o">==</span> <span class="n">county_name</span><span class="p">)]</span>
+<span class="n">county</span> <span class="o">=</span> <span class="n">counties</span><span class="o">.</span><span class="n">loc</span><span class="p">[(</span><span class="n">counties</span><span class="p">[</span><span class="s1">'STATE_NAME'</span><span class="p">]</span> <span class="o">==</span> <span class="n">state_name</span><span class="p">)</span> <span class="o">&amp;</span>
+                      <span class="p">(</span><span class="n">counties</span><span class="p">[</span><span class="s1">'NAMELSAD'</span><span class="p">]</span> <span class="o">==</span> <span class="n">county_name</span><span class="p">)]</span>
 </pre></div>
 </div>
 </div>
@@ -558,7 +594,6 @@ Earth Engine project. This will let you load environmental data for your GLOBE a
 
 <span class="nb">map</span> <span class="o">=</span> <span class="n">geemap</span><span class="o">.</span><span class="n">Map</span><span class="p">(</span><span class="n">center</span><span class="o">=</span><span class="p">[</span><span class="n">county_center</span><span class="o">.</span><span class="n">y</span><span class="p">,</span> <span class="n">county_center</span><span class="o">.</span><span class="n">x</span><span class="p">],</span>
                  <span class="n">zoom</span><span class="o">=</span><span class="mi">10</span><span class="p">)</span>
-<span class="nb">map</span><span class="o">.</span><span class="n">add_basemap</span><span class="p">(</span><span class="s1">&#39;CartoDB.DarkMatter&#39;</span><span class="p">)</span>
 </pre></div>
 </div>
 </div>
@@ -566,8 +601,8 @@ Earth Engine project. This will let you load environmental data for your GLOBE a
 <p>Now, we will map land surface temperature across the county. First, define a date range which would be used to find the average temperature across those dates.</p>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
-<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="n">start_date</span> <span class="o">=</span> <span class="s2">&quot;2025-06-01&quot;</span>
-<span class="n">end_date</span> <span class="o">=</span> <span class="s2">&quot;2025-07-01&quot;</span>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="n">start_date</span> <span class="o">=</span> <span class="s2">"2025-06-01"</span>
+<span class="n">end_date</span> <span class="o">=</span> <span class="s2">"2025-07-01"</span>
 </pre></div>
 </div>
 </div>
@@ -592,31 +627,31 @@ Earth Engine project. This will let you load environmental data for your GLOBE a
 <div class="cell_input docutils container">
 <div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="c1"># Load Google Earth Engine data</span>
 <span class="n">lst</span> <span class="o">=</span> <span class="p">(</span>
-    <span class="n">ee</span><span class="o">.</span><span class="n">ImageCollection</span><span class="p">(</span><span class="s1">&#39;MODIS/061/MOD11A1&#39;</span><span class="p">)</span>
+    <span class="n">ee</span><span class="o">.</span><span class="n">ImageCollection</span><span class="p">(</span><span class="s1">'MODIS/061/MOD11A1'</span><span class="p">)</span>
       <span class="o">.</span><span class="n">filterDate</span><span class="p">(</span><span class="n">start_date</span><span class="p">,</span> <span class="n">end_date</span><span class="p">)</span>
-      <span class="o">.</span><span class="n">select</span><span class="p">(</span><span class="s1">&#39;LST_Day_1km&#39;</span><span class="p">)</span>
+      <span class="o">.</span><span class="n">select</span><span class="p">(</span><span class="s1">'LST_Day_1km'</span><span class="p">)</span>
       <span class="o">.</span><span class="n">median</span><span class="p">()</span>
       <span class="o">.</span><span class="n">clip</span><span class="p">(</span><span class="n">region</span><span class="p">)</span>
 <span class="p">)</span>
 
 <span class="c1"># Define color range</span>
 <span class="n">colors</span> <span class="o">=</span> <span class="p">[</span>
-    <span class="s1">&#39;040274&#39;</span><span class="p">,</span> <span class="s1">&#39;040281&#39;</span><span class="p">,</span> <span class="s1">&#39;0502a3&#39;</span><span class="p">,</span> <span class="s1">&#39;0502b8&#39;</span><span class="p">,</span> <span class="s1">&#39;0502ce&#39;</span><span class="p">,</span> <span class="s1">&#39;0502e6&#39;</span><span class="p">,</span>
-    <span class="s1">&#39;0602ff&#39;</span><span class="p">,</span> <span class="s1">&#39;235cb1&#39;</span><span class="p">,</span> <span class="s1">&#39;307ef3&#39;</span><span class="p">,</span> <span class="s1">&#39;269db1&#39;</span><span class="p">,</span> <span class="s1">&#39;30c8e2&#39;</span><span class="p">,</span> <span class="s1">&#39;32d3ef&#39;</span><span class="p">,</span>
-    <span class="s1">&#39;3be285&#39;</span><span class="p">,</span> <span class="s1">&#39;3ff38f&#39;</span><span class="p">,</span> <span class="s1">&#39;86e26f&#39;</span><span class="p">,</span> <span class="s1">&#39;3ae237&#39;</span><span class="p">,</span> <span class="s1">&#39;b5e22e&#39;</span><span class="p">,</span> <span class="s1">&#39;d6e21f&#39;</span><span class="p">,</span>
-    <span class="s1">&#39;fff705&#39;</span><span class="p">,</span> <span class="s1">&#39;ffd611&#39;</span><span class="p">,</span> <span class="s1">&#39;ffb613&#39;</span><span class="p">,</span> <span class="s1">&#39;ff8b13&#39;</span><span class="p">,</span> <span class="s1">&#39;ff6e08&#39;</span><span class="p">,</span> <span class="s1">&#39;ff500d&#39;</span><span class="p">,</span>
-    <span class="s1">&#39;ff0000&#39;</span><span class="p">,</span> <span class="s1">&#39;de0101&#39;</span><span class="p">,</span> <span class="s1">&#39;c21301&#39;</span><span class="p">,</span> <span class="s1">&#39;a71001&#39;</span><span class="p">,</span> <span class="s1">&#39;911003&#39;</span>
+    <span class="s1">'040274'</span><span class="p">,</span> <span class="s1">'040281'</span><span class="p">,</span> <span class="s1">'0502a3'</span><span class="p">,</span> <span class="s1">'0502b8'</span><span class="p">,</span> <span class="s1">'0502ce'</span><span class="p">,</span> <span class="s1">'0502e6'</span><span class="p">,</span>
+    <span class="s1">'0602ff'</span><span class="p">,</span> <span class="s1">'235cb1'</span><span class="p">,</span> <span class="s1">'307ef3'</span><span class="p">,</span> <span class="s1">'269db1'</span><span class="p">,</span> <span class="s1">'30c8e2'</span><span class="p">,</span> <span class="s1">'32d3ef'</span><span class="p">,</span>
+    <span class="s1">'3be285'</span><span class="p">,</span> <span class="s1">'3ff38f'</span><span class="p">,</span> <span class="s1">'86e26f'</span><span class="p">,</span> <span class="s1">'3ae237'</span><span class="p">,</span> <span class="s1">'b5e22e'</span><span class="p">,</span> <span class="s1">'d6e21f'</span><span class="p">,</span>
+    <span class="s1">'fff705'</span><span class="p">,</span> <span class="s1">'ffd611'</span><span class="p">,</span> <span class="s1">'ffb613'</span><span class="p">,</span> <span class="s1">'ff8b13'</span><span class="p">,</span> <span class="s1">'ff6e08'</span><span class="p">,</span> <span class="s1">'ff500d'</span><span class="p">,</span>
+    <span class="s1">'ff0000'</span><span class="p">,</span> <span class="s1">'de0101'</span><span class="p">,</span> <span class="s1">'c21301'</span><span class="p">,</span> <span class="s1">'a71001'</span><span class="p">,</span> <span class="s1">'911003'</span>
 <span class="p">]</span>
 
 <span class="c1"># Define minimum and maximum values and color scale</span>
 <span class="n">lst_vis</span> <span class="o">=</span> <span class="p">{</span>
-    <span class="s1">&#39;min&#39;</span><span class="p">:</span> <span class="n">to_lst</span><span class="p">(</span><span class="mi">50</span><span class="p">),</span>
-    <span class="s1">&#39;max&#39;</span><span class="p">:</span> <span class="n">to_lst</span><span class="p">(</span><span class="mi">100</span><span class="p">),</span>
-    <span class="s1">&#39;palette&#39;</span><span class="p">:</span> <span class="n">colors</span><span class="p">,</span>
+    <span class="s1">'min'</span><span class="p">:</span> <span class="n">to_lst</span><span class="p">(</span><span class="mi">50</span><span class="p">),</span>
+    <span class="s1">'max'</span><span class="p">:</span> <span class="n">to_lst</span><span class="p">(</span><span class="mi">100</span><span class="p">),</span>
+    <span class="s1">'palette'</span><span class="p">:</span> <span class="n">colors</span><span class="p">,</span>
 <span class="p">}</span>
 
 <span class="c1"># Add data to map</span>
-<span class="nb">map</span><span class="o">.</span><span class="n">addLayer</span><span class="p">(</span><span class="n">lst</span><span class="p">,</span> <span class="n">lst_vis</span><span class="p">,</span> <span class="s2">&quot;LST&quot;</span><span class="p">)</span>
+<span class="nb">map</span><span class="o">.</span><span class="n">addLayer</span><span class="p">(</span><span class="n">lst</span><span class="p">,</span> <span class="n">lst_vis</span><span class="p">,</span> <span class="s2">"LST"</span><span class="p">)</span>
 
 <span class="n">display</span><span class="p">(</span><span class="nb">map</span><span class="p">)</span>
 </pre></div>
@@ -627,12 +662,12 @@ Earth Engine project. This will let you load environmental data for your GLOBE a
 <div class="cell docutils container">
 <div class="cell_input docutils container">
 <div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="n">plt</span><span class="o">.</span><span class="n">figure</span><span class="p">(</span><span class="n">figsize</span><span class="o">=</span><span class="p">(</span><span class="nb">len</span><span class="p">(</span><span class="n">colors</span><span class="p">),</span> <span class="mi">1</span><span class="p">))</span>
-<span class="n">plt</span><span class="o">.</span><span class="n">imshow</span><span class="p">([</span> <span class="p">[</span><span class="n">to_rgb</span><span class="p">(</span><span class="sa">f</span><span class="s1">&#39;#</span><span class="si">{</span><span class="n">c</span><span class="si">}</span><span class="s1">&#39;</span><span class="p">)</span> <span class="k">for</span> <span class="n">c</span> <span class="ow">in</span> <span class="n">colors</span><span class="p">]</span> <span class="p">])</span>
+<span class="n">plt</span><span class="o">.</span><span class="n">imshow</span><span class="p">([</span> <span class="p">[</span><span class="n">to_rgb</span><span class="p">(</span><span class="sa">f</span><span class="s1">'#</span><span class="si">{</span><span class="n">c</span><span class="si">}</span><span class="s1">'</span><span class="p">)</span> <span class="k">for</span> <span class="n">c</span> <span class="ow">in</span> <span class="n">colors</span><span class="p">]</span> <span class="p">])</span>
 
-<span class="n">plt</span><span class="o">.</span><span class="n">text</span><span class="p">(</span><span class="o">-</span><span class="mf">0.6</span><span class="p">,</span> <span class="mf">0.1</span><span class="p">,</span> <span class="s1">&#39;50 °F&#39;</span><span class="p">,</span> <span class="n">va</span><span class="o">=</span><span class="s1">&#39;center&#39;</span><span class="p">,</span> <span class="n">ha</span><span class="o">=</span><span class="s1">&#39;right&#39;</span><span class="p">,</span> <span class="n">fontsize</span><span class="o">=</span><span class="mi">24</span><span class="p">)</span>
-<span class="n">plt</span><span class="o">.</span><span class="n">text</span><span class="p">(</span><span class="nb">len</span><span class="p">(</span><span class="n">colors</span><span class="p">)</span> <span class="o">-</span> <span class="mf">0.4</span><span class="p">,</span> <span class="mf">0.1</span><span class="p">,</span> <span class="s1">&#39;100 °F&#39;</span><span class="p">,</span> <span class="n">va</span><span class="o">=</span><span class="s1">&#39;center&#39;</span><span class="p">,</span> <span class="n">ha</span><span class="o">=</span><span class="s1">&#39;left&#39;</span><span class="p">,</span> <span class="n">fontsize</span><span class="o">=</span><span class="mi">24</span><span class="p">)</span>
+<span class="n">plt</span><span class="o">.</span><span class="n">text</span><span class="p">(</span><span class="o">-</span><span class="mf">0.6</span><span class="p">,</span> <span class="mf">0.1</span><span class="p">,</span> <span class="s1">'50 °F'</span><span class="p">,</span> <span class="n">va</span><span class="o">=</span><span class="s1">'center'</span><span class="p">,</span> <span class="n">ha</span><span class="o">=</span><span class="s1">'right'</span><span class="p">,</span> <span class="n">fontsize</span><span class="o">=</span><span class="mi">24</span><span class="p">)</span>
+<span class="n">plt</span><span class="o">.</span><span class="n">text</span><span class="p">(</span><span class="nb">len</span><span class="p">(</span><span class="n">colors</span><span class="p">)</span> <span class="o">-</span> <span class="mf">0.4</span><span class="p">,</span> <span class="mf">0.1</span><span class="p">,</span> <span class="s1">'100 °F'</span><span class="p">,</span> <span class="n">va</span><span class="o">=</span><span class="s1">'center'</span><span class="p">,</span> <span class="n">ha</span><span class="o">=</span><span class="s1">'left'</span><span class="p">,</span> <span class="n">fontsize</span><span class="o">=</span><span class="mi">24</span><span class="p">)</span>
 
-<span class="n">plt</span><span class="o">.</span><span class="n">axis</span><span class="p">(</span><span class="s1">&#39;off&#39;</span><span class="p">)</span>
+<span class="n">plt</span><span class="o">.</span><span class="n">axis</span><span class="p">(</span><span class="s1">'off'</span><span class="p">)</span>
 <span class="n">plt</span><span class="o">.</span><span class="n">show</span><span class="p">()</span>
 </pre></div>
 </div>
@@ -642,9 +677,9 @@ Earth Engine project. This will let you load environmental data for your GLOBE a
 <div class="cell docutils container">
 <div class="cell_input docutils container">
 <div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="n">mean_lst</span> <span class="o">=</span> <span class="n">lst</span><span class="o">.</span><span class="n">reduceRegion</span><span class="p">(</span><span class="n">reducer</span><span class="o">=</span><span class="n">ee</span><span class="o">.</span><span class="n">Reducer</span><span class="o">.</span><span class="n">mean</span><span class="p">(),</span> <span class="n">geometry</span><span class="o">=</span><span class="n">region</span><span class="p">,</span> <span class="n">scale</span><span class="o">=</span><span class="mi">1000</span><span class="p">,</span>
-                              <span class="n">maxPixels</span><span class="o">=</span><span class="mf">1e12</span><span class="p">)</span><span class="o">.</span><span class="n">get</span><span class="p">(</span><span class="s1">&#39;LST_Day_1km&#39;</span><span class="p">)</span><span class="o">.</span><span class="n">getInfo</span><span class="p">()</span>
+                              <span class="n">maxPixels</span><span class="o">=</span><span class="mf">1e12</span><span class="p">)</span><span class="o">.</span><span class="n">get</span><span class="p">(</span><span class="s1">'LST_Day_1km'</span><span class="p">)</span><span class="o">.</span><span class="n">getInfo</span><span class="p">()</span>
 
-<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">&quot;The average temperature for </span><span class="si">{</span><span class="n">county_name</span><span class="si">}</span><span class="s2"> from </span><span class="si">{</span><span class="n">start_date</span><span class="si">}</span><span class="s2"> to </span><span class="si">{</span><span class="n">end_date</span><span class="si">}</span><span class="s2"> is </span><span class="si">{</span><span class="nb">round</span><span class="p">(</span><span class="n">to_fahrenheit</span><span class="p">(</span><span class="n">mean_lst</span><span class="p">),</span><span class="w"> </span><span class="mi">2</span><span class="p">)</span><span class="si">}</span><span class="s2">°F&quot;</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"The average temperature for </span><span class="si">{</span><span class="n">county_name</span><span class="si">}</span><span class="s2"> from </span><span class="si">{</span><span class="n">start_date</span><span class="si">}</span><span class="s2"> to </span><span class="si">{</span><span class="n">end_date</span><span class="si">}</span><span class="s2"> is </span><span class="si">{</span><span class="nb">round</span><span class="p">(</span><span class="n">to_fahrenheit</span><span class="p">(</span><span class="n">mean_lst</span><span class="p">),</span><span class="w"> </span><span class="mi">2</span><span class="p">)</span><span class="si">}</span><span class="s2">°F"</span><span class="p">)</span>
 </pre></div>
 </div>
 </div>
@@ -657,33 +692,32 @@ Earth Engine project. This will let you load environmental data for your GLOBE a
 <span class="c1"># Reset the map</span>
 <span class="nb">map</span> <span class="o">=</span> <span class="n">geemap</span><span class="o">.</span><span class="n">Map</span><span class="p">(</span><span class="n">center</span><span class="o">=</span><span class="p">[</span><span class="n">county_center</span><span class="o">.</span><span class="n">y</span><span class="p">,</span> <span class="n">county_center</span><span class="o">.</span><span class="n">x</span><span class="p">],</span>
                  <span class="n">zoom</span><span class="o">=</span><span class="mi">10</span><span class="p">)</span>
-<span class="nb">map</span><span class="o">.</span><span class="n">add_basemap</span><span class="p">(</span><span class="s1">&#39;CartoDB.DarkMatter&#39;</span><span class="p">)</span>
 
 <span class="c1"># Define land cover color palette</span>
-<span class="n">palette</span> <span class="o">=</span> <span class="p">[</span><span class="s1">&#39;fbff97&#39;</span><span class="p">,</span> <span class="s1">&#39;e6558b&#39;</span><span class="p">,</span> <span class="s1">&#39;004e2b&#39;</span><span class="p">,</span> <span class="s1">&#39;9dbac5&#39;</span><span class="p">,</span> <span class="s1">&#39;a6976a&#39;</span><span class="p">,</span> <span class="s1">&#39;1b1716&#39;</span><span class="p">]</span>
-<span class="n">visual</span> <span class="o">=</span> <span class="p">{</span><span class="s1">&#39;min&#39;</span><span class="p">:</span> <span class="mi">1</span><span class="p">,</span> <span class="s1">&#39;max&#39;</span><span class="p">:</span> <span class="mi">6</span><span class="p">,</span> <span class="s1">&#39;palette&#39;</span><span class="p">:</span> <span class="n">palette</span><span class="p">}</span>
+<span class="n">palette</span> <span class="o">=</span> <span class="p">[</span><span class="s1">'fbff97'</span><span class="p">,</span> <span class="s1">'e6558b'</span><span class="p">,</span> <span class="s1">'004e2b'</span><span class="p">,</span> <span class="s1">'9dbac5'</span><span class="p">,</span> <span class="s1">'a6976a'</span><span class="p">,</span> <span class="s1">'1b1716'</span><span class="p">]</span>
+<span class="n">visual</span> <span class="o">=</span> <span class="p">{</span><span class="s1">'min'</span><span class="p">:</span> <span class="mi">1</span><span class="p">,</span> <span class="s1">'max'</span><span class="p">:</span> <span class="mi">6</span><span class="p">,</span> <span class="s1">'palette'</span><span class="p">:</span> <span class="n">palette</span><span class="p">}</span>
 
 <span class="c1"># Add 1985 land use</span>
 <span class="n">landcover_1985</span> <span class="o">=</span> <span class="p">(</span>
-    <span class="n">ee</span><span class="o">.</span><span class="n">ImageCollection</span><span class="p">(</span><span class="s1">&#39;USFS/GTAC/LCMS/v2024-10&#39;</span><span class="p">)</span>
-      <span class="o">.</span><span class="n">filterDate</span><span class="p">(</span><span class="s1">&#39;1985&#39;</span><span class="p">,</span> <span class="s1">&#39;1986&#39;</span><span class="p">)</span>
-      <span class="o">.</span><span class="n">filter</span><span class="p">(</span><span class="s1">&#39;study_area == &quot;CONUS&quot;&#39;</span><span class="p">)</span>
+    <span class="n">ee</span><span class="o">.</span><span class="n">ImageCollection</span><span class="p">(</span><span class="s1">'USFS/GTAC/LCMS/v2024-10'</span><span class="p">)</span>
+      <span class="o">.</span><span class="n">filterDate</span><span class="p">(</span><span class="s1">'1985'</span><span class="p">,</span> <span class="s1">'1986'</span><span class="p">)</span>
+      <span class="o">.</span><span class="n">filter</span><span class="p">(</span><span class="s1">'study_area == "CONUS"'</span><span class="p">)</span>
       <span class="o">.</span><span class="n">first</span><span class="p">()</span>
       <span class="o">.</span><span class="n">clip</span><span class="p">(</span><span class="n">region</span><span class="p">)</span>
 <span class="p">)</span>
 
-<span class="nb">map</span><span class="o">.</span><span class="n">addLayer</span><span class="p">(</span><span class="n">landcover_1985</span><span class="o">.</span><span class="n">select</span><span class="p">(</span><span class="s1">&#39;Land_Use&#39;</span><span class="p">),</span> <span class="n">visual</span><span class="p">,</span> <span class="s1">&#39;1985 Land Use&#39;</span><span class="p">)</span>
+<span class="nb">map</span><span class="o">.</span><span class="n">addLayer</span><span class="p">(</span><span class="n">landcover_1985</span><span class="o">.</span><span class="n">select</span><span class="p">(</span><span class="s1">'Land_Use'</span><span class="p">),</span> <span class="n">visual</span><span class="p">,</span> <span class="s1">'1985 Land Use'</span><span class="p">)</span>
 
 <span class="c1"># Add 2024 land use</span>
 <span class="n">landcover_2024</span> <span class="o">=</span> <span class="p">(</span>
-    <span class="n">ee</span><span class="o">.</span><span class="n">ImageCollection</span><span class="p">(</span><span class="s1">&#39;USFS/GTAC/LCMS/v2024-10&#39;</span><span class="p">)</span>
-      <span class="o">.</span><span class="n">filterDate</span><span class="p">(</span><span class="s1">&#39;2024&#39;</span><span class="p">,</span> <span class="s1">&#39;2025&#39;</span><span class="p">)</span>
-      <span class="o">.</span><span class="n">filter</span><span class="p">(</span><span class="s1">&#39;study_area == &quot;CONUS&quot;&#39;</span><span class="p">)</span>
+    <span class="n">ee</span><span class="o">.</span><span class="n">ImageCollection</span><span class="p">(</span><span class="s1">'USFS/GTAC/LCMS/v2024-10'</span><span class="p">)</span>
+      <span class="o">.</span><span class="n">filterDate</span><span class="p">(</span><span class="s1">'2024'</span><span class="p">,</span> <span class="s1">'2025'</span><span class="p">)</span>
+      <span class="o">.</span><span class="n">filter</span><span class="p">(</span><span class="s1">'study_area == "CONUS"'</span><span class="p">)</span>
       <span class="o">.</span><span class="n">first</span><span class="p">()</span>
       <span class="o">.</span><span class="n">clip</span><span class="p">(</span><span class="n">region</span><span class="p">)</span>
 <span class="p">)</span>
 
-<span class="nb">map</span><span class="o">.</span><span class="n">addLayer</span><span class="p">(</span><span class="n">landcover_2024</span><span class="o">.</span><span class="n">select</span><span class="p">(</span><span class="s1">&#39;Land_Use&#39;</span><span class="p">),</span> <span class="n">visual</span><span class="p">,</span> <span class="s1">&#39;2024 Land Use&#39;</span><span class="p">)</span>
+<span class="nb">map</span><span class="o">.</span><span class="n">addLayer</span><span class="p">(</span><span class="n">landcover_2024</span><span class="o">.</span><span class="n">select</span><span class="p">(</span><span class="s1">'Land_Use'</span><span class="p">),</span> <span class="n">visual</span><span class="p">,</span> <span class="s1">'2024 Land Use'</span><span class="p">)</span>
 
 <span class="n">display</span><span class="p">(</span><span class="nb">map</span><span class="p">)</span>
 </pre></div>
@@ -704,13 +738,13 @@ Earth Engine project. This will let you load environmental data for your GLOBE a
 <div class="cell docutils container">
 <div class="cell_input docutils container">
 <div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="k">def</span><span class="w"> </span><span class="nf">land_stats</span><span class="p">(</span><span class="n">image</span><span class="p">,</span> <span class="n">name</span><span class="p">,</span> <span class="n">labels</span><span class="p">):</span>
-<span class="w">  </span><span class="sd">&quot;&quot;&quot;</span>
+<span class="w">  </span><span class="sd">"""</span>
 <span class="sd">  Calculates the percent of each type of land use or land cover in the county.</span>
 <span class="sd">  Inputs:</span>
 <span class="sd">  - image: Earth Engine image</span>
 <span class="sd">  - name: Land_Use or Land_Cover</span>
 <span class="sd">  - labels: dictionary of labels</span>
-<span class="sd">  &quot;&quot;&quot;</span>
+<span class="sd">  """</span>
   <span class="n">count</span> <span class="o">=</span> <span class="n">image</span><span class="o">.</span><span class="n">select</span><span class="p">(</span><span class="n">name</span><span class="p">)</span><span class="o">.</span><span class="n">reduceRegion</span><span class="p">(</span><span class="n">ee</span><span class="o">.</span><span class="n">Reducer</span><span class="o">.</span><span class="n">frequencyHistogram</span><span class="p">(),</span> <span class="n">geometry</span><span class="o">=</span><span class="n">region</span><span class="p">,</span> <span class="n">scale</span><span class="o">=</span><span class="mi">30</span><span class="p">,</span> <span class="n">maxPixels</span><span class="o">=</span><span class="mf">1e12</span><span class="p">)</span><span class="o">.</span><span class="n">getInfo</span><span class="p">()</span>
 
   <span class="n">land_cover_counts</span> <span class="o">=</span> <span class="p">{}</span>
@@ -724,7 +758,7 @@ Earth Engine project. This will let you load environmental data for your GLOBE a
   <span class="k">for</span> <span class="n">label</span><span class="p">,</span> <span class="n">num</span> <span class="ow">in</span> <span class="n">land_cover_counts</span><span class="o">.</span><span class="n">items</span><span class="p">():</span>
     <span class="n">percent</span> <span class="o">=</span> <span class="nb">round</span><span class="p">(</span><span class="mi">100</span> <span class="o">*</span> <span class="n">num</span> <span class="o">/</span> <span class="n">total_pixels</span><span class="p">,</span> <span class="mi">1</span><span class="p">)</span>
     <span class="k">if</span> <span class="n">percent</span> <span class="o">&gt;</span> <span class="mi">0</span><span class="p">:</span>
-      <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">&quot;</span><span class="si">{</span><span class="n">label</span><span class="si">}</span><span class="s2">: </span><span class="si">{</span><span class="n">percent</span><span class="si">}</span><span class="s2">%&quot;</span><span class="p">)</span>
+      <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"</span><span class="si">{</span><span class="n">label</span><span class="si">}</span><span class="s2">: </span><span class="si">{</span><span class="n">percent</span><span class="si">}</span><span class="s2">%"</span><span class="p">)</span>
 </pre></div>
 </div>
 </div>
@@ -732,14 +766,14 @@ Earth Engine project. This will let you load environmental data for your GLOBE a
 <p>Get the land use for 1985.</p>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
-<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="n">land_use_labels</span> <span class="o">=</span> <span class="p">{</span><span class="s1">&#39;1&#39;</span><span class="p">:</span> <span class="s1">&#39;Agriculture&#39;</span><span class="p">,</span>
-                   <span class="s1">&#39;2&#39;</span><span class="p">:</span> <span class="s1">&#39;Developed&#39;</span><span class="p">,</span>
-                   <span class="s1">&#39;3&#39;</span><span class="p">:</span> <span class="s1">&#39;Forest&#39;</span><span class="p">,</span>
-                   <span class="s1">&#39;4&#39;</span><span class="p">:</span> <span class="s1">&#39;Other&#39;</span><span class="p">,</span>
-                   <span class="s1">&#39;5&#39;</span><span class="p">:</span> <span class="s1">&#39;Rangeland or Pasture&#39;</span><span class="p">,</span>
-                   <span class="s1">&#39;6&#39;</span><span class="p">:</span> <span class="s1">&#39;Non-Processing Area Mask&#39;</span><span class="p">}</span>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="n">land_use_labels</span> <span class="o">=</span> <span class="p">{</span><span class="s1">'1'</span><span class="p">:</span> <span class="s1">'Agriculture'</span><span class="p">,</span>
+                   <span class="s1">'2'</span><span class="p">:</span> <span class="s1">'Developed'</span><span class="p">,</span>
+                   <span class="s1">'3'</span><span class="p">:</span> <span class="s1">'Forest'</span><span class="p">,</span>
+                   <span class="s1">'4'</span><span class="p">:</span> <span class="s1">'Other'</span><span class="p">,</span>
+                   <span class="s1">'5'</span><span class="p">:</span> <span class="s1">'Rangeland or Pasture'</span><span class="p">,</span>
+                   <span class="s1">'6'</span><span class="p">:</span> <span class="s1">'Non-Processing Area Mask'</span><span class="p">}</span>
 
-<span class="n">land_stats</span><span class="p">(</span><span class="n">landcover_1985</span><span class="p">,</span> <span class="s1">&#39;Land_Use&#39;</span><span class="p">,</span> <span class="n">land_use_labels</span><span class="p">)</span>
+<span class="n">land_stats</span><span class="p">(</span><span class="n">landcover_1985</span><span class="p">,</span> <span class="s1">'Land_Use'</span><span class="p">,</span> <span class="n">land_use_labels</span><span class="p">)</span>
 </pre></div>
 </div>
 </div>
@@ -747,7 +781,7 @@ Earth Engine project. This will let you load environmental data for your GLOBE a
 <p>Now, we repeat for 2024.</p>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
-<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="n">land_stats</span><span class="p">(</span><span class="n">landcover_2024</span><span class="p">,</span> <span class="s1">&#39;Land_Use&#39;</span><span class="p">,</span> <span class="n">land_use_labels</span><span class="p">)</span>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="n">land_stats</span><span class="p">(</span><span class="n">landcover_2024</span><span class="p">,</span> <span class="s1">'Land_Use'</span><span class="p">,</span> <span class="n">land_use_labels</span><span class="p">)</span>
 </pre></div>
 </div>
 </div>
@@ -760,15 +794,14 @@ Earth Engine project. This will let you load environmental data for your GLOBE a
 <span class="c1"># Reset the map</span>
 <span class="nb">map</span> <span class="o">=</span> <span class="n">geemap</span><span class="o">.</span><span class="n">Map</span><span class="p">(</span><span class="n">center</span><span class="o">=</span><span class="p">[</span><span class="n">county_center</span><span class="o">.</span><span class="n">y</span><span class="p">,</span> <span class="n">county_center</span><span class="o">.</span><span class="n">x</span><span class="p">],</span>
                  <span class="n">zoom</span><span class="o">=</span><span class="mi">10</span><span class="p">)</span>
-<span class="nb">map</span><span class="o">.</span><span class="n">add_basemap</span><span class="p">(</span><span class="s1">&#39;CartoDB.DarkMatter&#39;</span><span class="p">)</span>
 
 <span class="c1"># Define color palette</span>
-<span class="n">palette</span> <span class="o">=</span> <span class="p">[</span><span class="s1">&#39;004e2b&#39;</span><span class="p">,</span> <span class="s1">&#39;009344&#39;</span><span class="p">,</span> <span class="s1">&#39;61bb46&#39;</span><span class="p">,</span> <span class="s1">&#39;acbb67&#39;</span><span class="p">,</span> <span class="s1">&#39;8b8560&#39;</span><span class="p">,</span> <span class="s1">&#39;cafd4b&#39;</span><span class="p">,</span> <span class="s1">&#39;f89a1c&#39;</span><span class="p">,</span> <span class="s1">&#39;8fa55f&#39;</span><span class="p">,</span> <span class="s1">&#39;bebb8e&#39;</span><span class="p">,</span> <span class="s1">&#39;e5e98a&#39;</span><span class="p">,</span> <span class="s1">&#39;ddb925&#39;</span><span class="p">,</span> <span class="s1">&#39;893f54&#39;</span><span class="p">,</span> <span class="s1">&#39;e4f5fd&#39;</span><span class="p">,</span> <span class="s1">&#39;00b6f0&#39;</span><span class="p">,</span> <span class="s1">&#39;1b1716&#39;</span><span class="p">]</span>
-<span class="n">visual</span> <span class="o">=</span> <span class="p">{</span><span class="s1">&#39;min&#39;</span><span class="p">:</span> <span class="mi">1</span><span class="p">,</span> <span class="s1">&#39;max&#39;</span><span class="p">:</span> <span class="mi">15</span><span class="p">,</span> <span class="s1">&#39;palette&#39;</span><span class="p">:</span> <span class="n">palette</span><span class="p">}</span>
+<span class="n">palette</span> <span class="o">=</span> <span class="p">[</span><span class="s1">'004e2b'</span><span class="p">,</span> <span class="s1">'009344'</span><span class="p">,</span> <span class="s1">'61bb46'</span><span class="p">,</span> <span class="s1">'acbb67'</span><span class="p">,</span> <span class="s1">'8b8560'</span><span class="p">,</span> <span class="s1">'cafd4b'</span><span class="p">,</span> <span class="s1">'f89a1c'</span><span class="p">,</span> <span class="s1">'8fa55f'</span><span class="p">,</span> <span class="s1">'bebb8e'</span><span class="p">,</span> <span class="s1">'e5e98a'</span><span class="p">,</span> <span class="s1">'ddb925'</span><span class="p">,</span> <span class="s1">'893f54'</span><span class="p">,</span> <span class="s1">'e4f5fd'</span><span class="p">,</span> <span class="s1">'00b6f0'</span><span class="p">,</span> <span class="s1">'1b1716'</span><span class="p">]</span>
+<span class="n">visual</span> <span class="o">=</span> <span class="p">{</span><span class="s1">'min'</span><span class="p">:</span> <span class="mi">1</span><span class="p">,</span> <span class="s1">'max'</span><span class="p">:</span> <span class="mi">15</span><span class="p">,</span> <span class="s1">'palette'</span><span class="p">:</span> <span class="n">palette</span><span class="p">}</span>
 
 <span class="c1"># Add land cover for 1985 and 2024</span>
-<span class="nb">map</span><span class="o">.</span><span class="n">addLayer</span><span class="p">(</span><span class="n">landcover_1985</span><span class="o">.</span><span class="n">select</span><span class="p">(</span><span class="s1">&#39;Land_Cover&#39;</span><span class="p">),</span> <span class="n">visual</span><span class="p">,</span> <span class="s1">&#39;1985 Land Cover&#39;</span><span class="p">)</span>
-<span class="nb">map</span><span class="o">.</span><span class="n">addLayer</span><span class="p">(</span><span class="n">landcover_2024</span><span class="o">.</span><span class="n">select</span><span class="p">(</span><span class="s1">&#39;Land_Cover&#39;</span><span class="p">),</span> <span class="n">visual</span><span class="p">,</span> <span class="s1">&#39;2024 Land Cover&#39;</span><span class="p">)</span>
+<span class="nb">map</span><span class="o">.</span><span class="n">addLayer</span><span class="p">(</span><span class="n">landcover_1985</span><span class="o">.</span><span class="n">select</span><span class="p">(</span><span class="s1">'Land_Cover'</span><span class="p">),</span> <span class="n">visual</span><span class="p">,</span> <span class="s1">'1985 Land Cover'</span><span class="p">)</span>
+<span class="nb">map</span><span class="o">.</span><span class="n">addLayer</span><span class="p">(</span><span class="n">landcover_2024</span><span class="o">.</span><span class="n">select</span><span class="p">(</span><span class="s1">'Land_Cover'</span><span class="p">),</span> <span class="n">visual</span><span class="p">,</span> <span class="s1">'2024 Land Cover'</span><span class="p">)</span>
 
 <span class="n">display</span><span class="p">(</span><span class="nb">map</span><span class="p">)</span>
 </pre></div>
@@ -801,21 +834,21 @@ Earth Engine project. This will let you load environmental data for your GLOBE a
 <div class="cell docutils container">
 <div class="cell_input docutils container">
 <div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="n">land_cover_labels</span> <span class="o">=</span> <span class="p">{</span>
-    <span class="s1">&#39;1&#39;</span><span class="p">:</span> <span class="s1">&#39;Trees&#39;</span><span class="p">,</span>
-    <span class="s1">&#39;2&#39;</span><span class="p">:</span> <span class="s1">&#39;Tall Shrubs &amp; Trees Mix (AK Only)&#39;</span><span class="p">,</span>
-    <span class="s1">&#39;3&#39;</span><span class="p">:</span> <span class="s1">&#39;Shrubs &amp; Trees Mix&#39;</span><span class="p">,</span>
-    <span class="s1">&#39;4&#39;</span><span class="p">:</span> <span class="s1">&#39;Grass/Forb/Herb &amp; Trees Mix&#39;</span><span class="p">,</span>
-    <span class="s1">&#39;5&#39;</span><span class="p">:</span> <span class="s1">&#39;Barren &amp; Trees Mix&#39;</span><span class="p">,</span>
-    <span class="s1">&#39;6&#39;</span><span class="p">:</span> <span class="s1">&#39;Tall Shrubs (AK Only)&#39;</span><span class="p">,</span>
-    <span class="s1">&#39;7&#39;</span><span class="p">:</span> <span class="s1">&#39;Shrubs&#39;</span><span class="p">,</span>
-    <span class="s1">&#39;8&#39;</span><span class="p">:</span> <span class="s1">&#39;Grass/Forb/Herb &amp; Shrubs Mix&#39;</span><span class="p">,</span>
-    <span class="s1">&#39;9&#39;</span><span class="p">:</span> <span class="s1">&#39;Barren &amp; Shrubs Mix&#39;</span><span class="p">,</span>
-    <span class="s1">&#39;10&#39;</span><span class="p">:</span> <span class="s1">&#39;Grass/Forb/Herb&#39;</span><span class="p">,</span>
-    <span class="s1">&#39;11&#39;</span><span class="p">:</span> <span class="s1">&#39;Barren &amp; Grass/Forb/Herb Mix&#39;</span><span class="p">,</span>
-    <span class="s1">&#39;12&#39;</span><span class="p">:</span> <span class="s1">&#39;Barren or Impervious&#39;</span><span class="p">,</span>
-    <span class="s1">&#39;13&#39;</span><span class="p">:</span> <span class="s1">&#39;Snow or Ice&#39;</span><span class="p">,</span>
-    <span class="s1">&#39;14&#39;</span><span class="p">:</span> <span class="s1">&#39;Water&#39;</span><span class="p">,</span>
-    <span class="s1">&#39;15&#39;</span><span class="p">:</span> <span class="s1">&#39;Non-Processing Area Mask&#39;</span>
+    <span class="s1">'1'</span><span class="p">:</span> <span class="s1">'Trees'</span><span class="p">,</span>
+    <span class="s1">'2'</span><span class="p">:</span> <span class="s1">'Tall Shrubs &amp; Trees Mix (AK Only)'</span><span class="p">,</span>
+    <span class="s1">'3'</span><span class="p">:</span> <span class="s1">'Shrubs &amp; Trees Mix'</span><span class="p">,</span>
+    <span class="s1">'4'</span><span class="p">:</span> <span class="s1">'Grass/Forb/Herb &amp; Trees Mix'</span><span class="p">,</span>
+    <span class="s1">'5'</span><span class="p">:</span> <span class="s1">'Barren &amp; Trees Mix'</span><span class="p">,</span>
+    <span class="s1">'6'</span><span class="p">:</span> <span class="s1">'Tall Shrubs (AK Only)'</span><span class="p">,</span>
+    <span class="s1">'7'</span><span class="p">:</span> <span class="s1">'Shrubs'</span><span class="p">,</span>
+    <span class="s1">'8'</span><span class="p">:</span> <span class="s1">'Grass/Forb/Herb &amp; Shrubs Mix'</span><span class="p">,</span>
+    <span class="s1">'9'</span><span class="p">:</span> <span class="s1">'Barren &amp; Shrubs Mix'</span><span class="p">,</span>
+    <span class="s1">'10'</span><span class="p">:</span> <span class="s1">'Grass/Forb/Herb'</span><span class="p">,</span>
+    <span class="s1">'11'</span><span class="p">:</span> <span class="s1">'Barren &amp; Grass/Forb/Herb Mix'</span><span class="p">,</span>
+    <span class="s1">'12'</span><span class="p">:</span> <span class="s1">'Barren or Impervious'</span><span class="p">,</span>
+    <span class="s1">'13'</span><span class="p">:</span> <span class="s1">'Snow or Ice'</span><span class="p">,</span>
+    <span class="s1">'14'</span><span class="p">:</span> <span class="s1">'Water'</span><span class="p">,</span>
+    <span class="s1">'15'</span><span class="p">:</span> <span class="s1">'Non-Processing Area Mask'</span>
 <span class="p">}</span>
 </pre></div>
 </div>
@@ -823,14 +856,14 @@ Earth Engine project. This will let you load environmental data for your GLOBE a
 </div>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
-<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="n">land_stats</span><span class="p">(</span><span class="n">landcover_1985</span><span class="p">,</span> <span class="s1">&#39;Land_Cover&#39;</span><span class="p">,</span> <span class="n">land_cover_labels</span><span class="p">)</span>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="n">land_stats</span><span class="p">(</span><span class="n">landcover_1985</span><span class="p">,</span> <span class="s1">'Land_Cover'</span><span class="p">,</span> <span class="n">land_cover_labels</span><span class="p">)</span>
 </pre></div>
 </div>
 </div>
 </div>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
-<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="n">land_stats</span><span class="p">(</span><span class="n">landcover_2024</span><span class="p">,</span> <span class="s1">&#39;Land_Cover&#39;</span><span class="p">,</span> <span class="n">land_cover_labels</span><span class="p">)</span>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="n">land_stats</span><span class="p">(</span><span class="n">landcover_2024</span><span class="p">,</span> <span class="s1">'Land_Cover'</span><span class="p">,</span> <span class="n">land_cover_labels</span><span class="p">)</span>
 </pre></div>
 </div>
 </div>
@@ -842,7 +875,7 @@ Earth Engine project. This will let you load environmental data for your GLOBE a
 <div class="cell docutils container">
 <div class="cell_input docutils container">
 <div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="c1"># Show mosquito observations for chosen county</span>
-<span class="n">data_county</span> <span class="o">=</span> <span class="n">mosquito</span><span class="o">.</span><span class="n">sjoin</span><span class="p">(</span><span class="n">county</span><span class="p">,</span> <span class="n">how</span><span class="o">=</span><span class="s2">&quot;inner&quot;</span><span class="p">,</span> <span class="n">predicate</span><span class="o">=</span><span class="s2">&quot;within&quot;</span><span class="p">)</span>
+<span class="n">data_county</span> <span class="o">=</span> <span class="n">mosquito</span><span class="o">.</span><span class="n">sjoin</span><span class="p">(</span><span class="n">county</span><span class="p">,</span> <span class="n">how</span><span class="o">=</span><span class="s2">"inner"</span><span class="p">,</span> <span class="n">predicate</span><span class="o">=</span><span class="s2">"within"</span><span class="p">)</span>
 <span class="n">data_county</span>
 </pre></div>
 </div>
@@ -872,19 +905,19 @@ Earth Engine project. This will let you load environmental data for your GLOBE a
 <div class="cell docutils container">
 <div class="cell_input docutils container">
 <div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="k">def</span><span class="w"> </span><span class="nf">mask_s2_clouds</span><span class="p">(</span><span class="n">image</span><span class="p">):</span>
-<span class="w">  </span><span class="sd">&quot;&quot;&quot;Masks clouds in a Sentinel-2 image using the QA band.</span>
+<span class="w">  </span><span class="sd">"""Masks clouds in a Sentinel-2 image using the QA band.</span>
 <span class="sd">  Args:</span>
 <span class="sd">      image (ee.Image): A Sentinel-2 image.</span>
 <span class="sd">  Returns:</span>
 <span class="sd">      ee.Image: A cloud-masked Sentinel-2 image.</span>
-<span class="sd">  &quot;&quot;&quot;</span>
-  <span class="n">qa</span> <span class="o">=</span> <span class="n">image</span><span class="o">.</span><span class="n">select</span><span class="p">(</span><span class="s1">&#39;QA60&#39;</span><span class="p">)</span>
+<span class="sd">  """</span>
+  <span class="n">qa</span> <span class="o">=</span> <span class="n">image</span><span class="o">.</span><span class="n">select</span><span class="p">(</span><span class="s1">'QA60'</span><span class="p">)</span>
 
-  <span class="c1"># Bits 10 and 11 are clouds and cirrus, respectively.</span>
+  <span class="c1"># The QA60 band marks clouds (bit 10) and thin, high clouds called cirrus (bit 11)</span>
   <span class="n">cloud_bit_mask</span> <span class="o">=</span> <span class="mi">1</span> <span class="o">&lt;&lt;</span> <span class="mi">10</span>
   <span class="n">cirrus_bit_mask</span> <span class="o">=</span> <span class="mi">1</span> <span class="o">&lt;&lt;</span> <span class="mi">11</span>
 
-  <span class="c1"># Both flags should be set to zero, indicating clear conditions.</span>
+  <span class="c1"># Keep only pixels where both are 0, which means the sky was clear</span>
   <span class="n">mask</span> <span class="o">=</span> <span class="p">(</span>
       <span class="n">qa</span><span class="o">.</span><span class="n">bitwiseAnd</span><span class="p">(</span><span class="n">cloud_bit_mask</span><span class="p">)</span>
       <span class="o">.</span><span class="n">eq</span><span class="p">(</span><span class="mi">0</span><span class="p">)</span>
@@ -894,16 +927,16 @@ Earth Engine project. This will let you load environmental data for your GLOBE a
   <span class="k">return</span> <span class="n">image</span><span class="o">.</span><span class="n">updateMask</span><span class="p">(</span><span class="n">mask</span><span class="p">)</span><span class="o">.</span><span class="n">divide</span><span class="p">(</span><span class="mi">10000</span><span class="p">)</span>
 
 <span class="k">def</span><span class="w"> </span><span class="nf">get_data_for_point</span><span class="p">(</span><span class="n">point</span><span class="p">):</span>
-    <span class="c1"># Extract the point&#39;s date property</span>
-    <span class="n">point_date</span> <span class="o">=</span> <span class="n">ee</span><span class="o">.</span><span class="n">Date</span><span class="p">(</span><span class="n">point</span><span class="o">.</span><span class="n">get</span><span class="p">(</span><span class="s1">&#39;MeasuredDate&#39;</span><span class="p">))</span>
-    <span class="n">day_before</span> <span class="o">=</span> <span class="n">point_date</span><span class="o">.</span><span class="n">advance</span><span class="p">(</span><span class="o">-</span><span class="mi">1</span><span class="p">,</span> <span class="s1">&#39;day&#39;</span><span class="p">)</span>
-    <span class="n">month_before</span> <span class="o">=</span> <span class="n">point_date</span><span class="o">.</span><span class="n">advance</span><span class="p">(</span><span class="o">-</span><span class="mi">30</span><span class="p">,</span> <span class="s1">&#39;day&#39;</span><span class="p">)</span>
+    <span class="c1"># Extract the point's date property</span>
+    <span class="n">point_date</span> <span class="o">=</span> <span class="n">ee</span><span class="o">.</span><span class="n">Date</span><span class="p">(</span><span class="n">point</span><span class="o">.</span><span class="n">get</span><span class="p">(</span><span class="s1">'MeasuredDate'</span><span class="p">))</span>
+    <span class="n">day_before</span> <span class="o">=</span> <span class="n">point_date</span><span class="o">.</span><span class="n">advance</span><span class="p">(</span><span class="o">-</span><span class="mi">1</span><span class="p">,</span> <span class="s1">'day'</span><span class="p">)</span>
+    <span class="n">month_before</span> <span class="o">=</span> <span class="n">point_date</span><span class="o">.</span><span class="n">advance</span><span class="p">(</span><span class="o">-</span><span class="mi">30</span><span class="p">,</span> <span class="s1">'day'</span><span class="p">)</span>
 
-    <span class="c1">#### Land Surface Temperature from NASA&#39;s MODIS ####</span>
+    <span class="c1">#### Land Surface Temperature from NASA's MODIS ####</span>
     <span class="n">lst</span> <span class="o">=</span> <span class="p">(</span>
-        <span class="n">ee</span><span class="o">.</span><span class="n">ImageCollection</span><span class="p">(</span><span class="s1">&#39;MODIS/061/MOD11A1&#39;</span><span class="p">)</span>
+        <span class="n">ee</span><span class="o">.</span><span class="n">ImageCollection</span><span class="p">(</span><span class="s1">'MODIS/061/MOD11A1'</span><span class="p">)</span>
         <span class="o">.</span><span class="n">filterDate</span><span class="p">(</span><span class="n">month_before</span><span class="p">,</span> <span class="n">point_date</span><span class="p">)</span>
-        <span class="o">.</span><span class="n">select</span><span class="p">([</span><span class="s1">&#39;LST_Day_1km&#39;</span><span class="p">,</span> <span class="s1">&#39;QC_Day&#39;</span><span class="p">,</span> <span class="s1">&#39;LST_Night_1km&#39;</span><span class="p">,</span> <span class="s1">&#39;QC_Night&#39;</span><span class="p">,</span> <span class="s1">&#39;Clear_day_cov&#39;</span><span class="p">,</span> <span class="s1">&#39;Clear_night_cov&#39;</span><span class="p">])</span>
+        <span class="o">.</span><span class="n">select</span><span class="p">([</span><span class="s1">'LST_Day_1km'</span><span class="p">,</span> <span class="s1">'QC_Day'</span><span class="p">,</span> <span class="s1">'LST_Night_1km'</span><span class="p">,</span> <span class="s1">'QC_Night'</span><span class="p">,</span> <span class="s1">'Clear_day_cov'</span><span class="p">,</span> <span class="s1">'Clear_night_cov'</span><span class="p">])</span>
         <span class="o">.</span><span class="n">median</span><span class="p">()</span>
         <span class="c1"># Sample LST at the point’s location</span>
         <span class="o">.</span><span class="n">reduceRegion</span><span class="p">(</span>
@@ -913,11 +946,11 @@ Earth Engine project. This will let you load environmental data for your GLOBE a
         <span class="p">)</span>
     <span class="p">)</span>
     <span class="n">point</span> <span class="o">=</span> <span class="n">point</span><span class="o">.</span><span class="n">set</span><span class="p">(</span><span class="n">lst</span><span class="p">)</span>
-    <span class="n">point</span> <span class="o">=</span> <span class="n">point</span><span class="o">.</span><span class="n">set</span><span class="p">(</span><span class="s1">&#39;LST_Day_1km_F&#39;</span><span class="p">,</span> <span class="n">to_fahrenheit</span><span class="p">(</span><span class="n">point</span><span class="o">.</span><span class="n">get</span><span class="p">(</span><span class="s1">&#39;LST_Day_1km&#39;</span><span class="p">)</span><span class="o">.</span><span class="n">getInfo</span><span class="p">()))</span>
+    <span class="n">point</span> <span class="o">=</span> <span class="n">point</span><span class="o">.</span><span class="n">set</span><span class="p">(</span><span class="s1">'LST_Day_1km_F'</span><span class="p">,</span> <span class="n">to_fahrenheit</span><span class="p">(</span><span class="n">point</span><span class="o">.</span><span class="n">get</span><span class="p">(</span><span class="s1">'LST_Day_1km'</span><span class="p">)</span><span class="o">.</span><span class="n">getInfo</span><span class="p">()))</span>
 
     <span class="c1">#### Sentinel-2, Median of Previous Month (used to calculate NDVI) ####</span>
     <span class="n">sentinel2</span> <span class="o">=</span> <span class="p">(</span>
-        <span class="n">ee</span><span class="o">.</span><span class="n">ImageCollection</span><span class="p">(</span><span class="s1">&#39;COPERNICUS/S2_SR_HARMONIZED&#39;</span><span class="p">)</span>
+        <span class="n">ee</span><span class="o">.</span><span class="n">ImageCollection</span><span class="p">(</span><span class="s1">'COPERNICUS/S2_SR_HARMONIZED'</span><span class="p">)</span>
         <span class="o">.</span><span class="n">filterDate</span><span class="p">(</span><span class="n">month_before</span><span class="p">,</span> <span class="n">point_date</span><span class="p">)</span>
         <span class="o">.</span><span class="n">map</span><span class="p">(</span><span class="n">mask_s2_clouds</span><span class="p">)</span>
         <span class="o">.</span><span class="n">median</span><span class="p">()</span>
@@ -930,11 +963,11 @@ Earth Engine project. This will let you load environmental data for your GLOBE a
     <span class="p">)</span>
     <span class="n">point</span> <span class="o">=</span> <span class="n">point</span><span class="o">.</span><span class="n">set</span><span class="p">(</span><span class="n">sentinel2</span><span class="p">)</span>
 
-    <span class="c1">#### Precipitation from NASA&#39;s Daymet V4 ####</span>
+    <span class="c1">#### Precipitation from NASA's Daymet V4 ####</span>
     <span class="n">rain</span> <span class="o">=</span> <span class="p">(</span>
-        <span class="n">ee</span><span class="o">.</span><span class="n">ImageCollection</span><span class="p">(</span><span class="s1">&#39;NASA/ORNL/DAYMET_V4&#39;</span><span class="p">)</span>
+        <span class="n">ee</span><span class="o">.</span><span class="n">ImageCollection</span><span class="p">(</span><span class="s1">'NASA/ORNL/DAYMET_V4'</span><span class="p">)</span>
         <span class="o">.</span><span class="n">filterDate</span><span class="p">(</span><span class="n">day_before</span><span class="p">,</span> <span class="n">point_date</span><span class="p">)</span>
-        <span class="o">.</span><span class="n">select</span><span class="p">(</span><span class="s1">&#39;prcp&#39;</span><span class="p">)</span>     <span class="c1"># Daily total precipitation</span>
+        <span class="o">.</span><span class="n">select</span><span class="p">(</span><span class="s1">'prcp'</span><span class="p">)</span>     <span class="c1"># Daily total precipitation</span>
         <span class="o">.</span><span class="n">sum</span><span class="p">()</span>
         <span class="c1"># Sample median band values at the point’s location</span>
         <span class="o">.</span><span class="n">reduceRegion</span><span class="p">(</span>
@@ -946,9 +979,9 @@ Earth Engine project. This will let you load environmental data for your GLOBE a
     <span class="n">point</span> <span class="o">=</span> <span class="n">point</span><span class="o">.</span><span class="n">set</span><span class="p">(</span><span class="n">rain</span><span class="p">)</span>
 
     <span class="c1"># Add additional information</span>
-    <span class="n">b8</span> <span class="o">=</span> <span class="n">ee</span><span class="o">.</span><span class="n">Number</span><span class="p">(</span><span class="n">point</span><span class="o">.</span><span class="n">get</span><span class="p">(</span><span class="s1">&#39;B8&#39;</span><span class="p">))</span>
-    <span class="n">b4</span> <span class="o">=</span> <span class="n">ee</span><span class="o">.</span><span class="n">Number</span><span class="p">(</span><span class="n">point</span><span class="o">.</span><span class="n">get</span><span class="p">(</span><span class="s1">&#39;B4&#39;</span><span class="p">))</span>
-    <span class="n">point</span> <span class="o">=</span> <span class="n">point</span><span class="o">.</span><span class="n">set</span><span class="p">(</span><span class="s1">&#39;NDVI&#39;</span><span class="p">,</span> <span class="n">b8</span><span class="o">.</span><span class="n">subtract</span><span class="p">(</span><span class="n">b4</span><span class="p">)</span><span class="o">.</span><span class="n">divide</span><span class="p">(</span><span class="n">b8</span><span class="o">.</span><span class="n">add</span><span class="p">(</span><span class="n">b4</span><span class="p">)))</span>
+    <span class="n">b8</span> <span class="o">=</span> <span class="n">ee</span><span class="o">.</span><span class="n">Number</span><span class="p">(</span><span class="n">point</span><span class="o">.</span><span class="n">get</span><span class="p">(</span><span class="s1">'B8'</span><span class="p">))</span>
+    <span class="n">b4</span> <span class="o">=</span> <span class="n">ee</span><span class="o">.</span><span class="n">Number</span><span class="p">(</span><span class="n">point</span><span class="o">.</span><span class="n">get</span><span class="p">(</span><span class="s1">'B4'</span><span class="p">))</span>
+    <span class="n">point</span> <span class="o">=</span> <span class="n">point</span><span class="o">.</span><span class="n">set</span><span class="p">(</span><span class="s1">'NDVI'</span><span class="p">,</span> <span class="n">b8</span><span class="o">.</span><span class="n">subtract</span><span class="p">(</span><span class="n">b4</span><span class="p">)</span><span class="o">.</span><span class="n">divide</span><span class="p">(</span><span class="n">b8</span><span class="o">.</span><span class="n">add</span><span class="p">(</span><span class="n">b4</span><span class="p">)))</span>
 
     <span class="k">return</span> <span class="n">point</span>
 </pre></div>
@@ -968,12 +1001,12 @@ Earth Engine project. This will let you load environmental data for your GLOBE a
 <p>The Normalized Difference Vegetation Index (NDVI)  is a value from -1 to 1 representing vegetation levels. High values close to 1 indicate areas of high vegetation like forests, whereas low values close to -1 indicate areas of low vegetation.</p>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
-<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">&quot;GLOBE Mosquito observation in </span><span class="si">{</span><span class="n">county_name</span><span class="si">}</span><span class="s2">, </span><span class="si">{</span><span class="n">state_name</span><span class="si">}</span><span class="s2">&quot;</span><span class="p">)</span>
-<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">&quot;Date: </span><span class="si">{</span><span class="n">result</span><span class="o">.</span><span class="n">get</span><span class="p">(</span><span class="s1">&#39;MeasuredDate&#39;</span><span class="p">)</span><span class="o">.</span><span class="n">getInfo</span><span class="p">()</span><span class="si">}</span><span class="s2">&quot;</span><span class="p">)</span>
-<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">&quot;Water source: </span><span class="si">{</span><span class="n">result</span><span class="o">.</span><span class="n">get</span><span class="p">(</span><span class="s1">&#39;WaterSource&#39;</span><span class="p">)</span><span class="o">.</span><span class="n">getInfo</span><span class="p">()</span><span class="si">}</span><span class="s2">&quot;</span><span class="p">)</span>
-<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">&quot;Precipitation: </span><span class="si">{</span><span class="nb">round</span><span class="p">(</span><span class="n">result</span><span class="o">.</span><span class="n">get</span><span class="p">(</span><span class="s1">&#39;prcp&#39;</span><span class="p">)</span><span class="o">.</span><span class="n">getInfo</span><span class="p">(),</span><span class="w"> </span><span class="mi">2</span><span class="p">)</span><span class="si">}</span><span class="s2"> mm&quot;</span><span class="p">)</span>
-<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">&quot;Land Surface Temperature: </span><span class="si">{</span><span class="nb">round</span><span class="p">(</span><span class="n">result</span><span class="o">.</span><span class="n">get</span><span class="p">(</span><span class="s1">&#39;LST_Day_1km_F&#39;</span><span class="p">)</span><span class="o">.</span><span class="n">getInfo</span><span class="p">(),</span><span class="w"> </span><span class="mi">2</span><span class="p">)</span><span class="si">}</span><span class="s2"> </span><span class="se">\N{degree sign}</span><span class="s2">F&quot;</span><span class="p">)</span>
-<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">&quot;Normalized Difference Vegetation Index (NDVI): </span><span class="si">{</span><span class="nb">round</span><span class="p">(</span><span class="n">result</span><span class="o">.</span><span class="n">get</span><span class="p">(</span><span class="s1">&#39;NDVI&#39;</span><span class="p">)</span><span class="o">.</span><span class="n">getInfo</span><span class="p">(),</span><span class="w"> </span><span class="mi">2</span><span class="p">)</span><span class="si">}</span><span class="s2">&quot;</span><span class="p">)</span>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"GLOBE Mosquito observation in </span><span class="si">{</span><span class="n">county_name</span><span class="si">}</span><span class="s2">, </span><span class="si">{</span><span class="n">state_name</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"Date: </span><span class="si">{</span><span class="n">result</span><span class="o">.</span><span class="n">get</span><span class="p">(</span><span class="s1">'MeasuredDate'</span><span class="p">)</span><span class="o">.</span><span class="n">getInfo</span><span class="p">()</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"Water source: </span><span class="si">{</span><span class="n">result</span><span class="o">.</span><span class="n">get</span><span class="p">(</span><span class="s1">'WaterSource'</span><span class="p">)</span><span class="o">.</span><span class="n">getInfo</span><span class="p">()</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"Precipitation: </span><span class="si">{</span><span class="nb">round</span><span class="p">(</span><span class="n">result</span><span class="o">.</span><span class="n">get</span><span class="p">(</span><span class="s1">'prcp'</span><span class="p">)</span><span class="o">.</span><span class="n">getInfo</span><span class="p">(),</span><span class="w"> </span><span class="mi">2</span><span class="p">)</span><span class="si">}</span><span class="s2"> mm"</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"Land Surface Temperature: </span><span class="si">{</span><span class="nb">round</span><span class="p">(</span><span class="n">result</span><span class="o">.</span><span class="n">get</span><span class="p">(</span><span class="s1">'LST_Day_1km_F'</span><span class="p">)</span><span class="o">.</span><span class="n">getInfo</span><span class="p">(),</span><span class="w"> </span><span class="mi">2</span><span class="p">)</span><span class="si">}</span><span class="s2"> </span><span class="se">\N{degree sign}</span><span class="s2">F"</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"Normalized Difference Vegetation Index (NDVI): </span><span class="si">{</span><span class="nb">round</span><span class="p">(</span><span class="n">result</span><span class="o">.</span><span class="n">get</span><span class="p">(</span><span class="s1">'NDVI'</span><span class="p">)</span><span class="o">.</span><span class="n">getInfo</span><span class="p">(),</span><span class="w"> </span><span class="mi">2</span><span class="p">)</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
 </pre></div>
 </div>
 </div>
@@ -1024,15 +1057,17 @@ Earth Engine project. This will let you load environmental data for your GLOBE a
             
             
               
-                <div class="bd-sidebar-secondary bd-toc"><div class="sidebar-secondary-items sidebar-secondary__inner">
+                <dialog id="pst-secondary-sidebar-modal"></dialog>
+                <div id="pst-secondary-sidebar" class="bd-sidebar-secondary bd-toc"><div class="sidebar-secondary-items sidebar-secondary__inner">
 
 
-  <div class="sidebar-secondary-item">
-  <div class="page-toc tocsection onthispage">
+  <div class="sidebar-secondary-item"><div
+    id="pst-page-navigation-heading-2"
+    class="page-toc tocsection onthispage">
     <i class="fa-solid fa-list"></i> Contents
   </div>
-  <nav class="bd-toc-nav page-toc">
-    <ul class="visible nav section-nav flex-column">
+  <nav id="pst-page-toc-nav" class="page-toc" aria-labelledby="pst-page-navigation-heading-2">
+    <ul class="pst-show_toc_level nav section-nav flex-column">
 <li class="toc-h1 nav-item toc-entry"><a class="reference internal nav-link" href="#">Part 2. GLOBE Analysis with Environmental Data</a></li>
 <li class="toc-h1 nav-item toc-entry"><a class="reference internal nav-link" href="#introduction-to-the-tools">Introduction to the Tools</a></li>
 <li class="toc-h1 nav-item toc-entry"><a class="reference internal nav-link" href="#tying-it-all-together-getting-remote-sensing-data-for-a-globe-point">Tying it all together: Getting Remote Sensing Data for a GLOBE point</a></li>
@@ -1085,8 +1120,8 @@ By GeoDI Lab
   </div>
   
   <!-- Scripts loaded after <body> so the DOM is not blocked -->
-  <script src="../../_static/scripts/bootstrap.js?digest=dfe6caa3a7d634c4db9b"></script>
-<script src="../../_static/scripts/pydata-sphinx-theme.js?digest=dfe6caa3a7d634c4db9b"></script>
+  <script defer src="../../_static/scripts/bootstrap.js?digest=55c26ed414f5f8a31ebb"></script>
+<script defer src="../../_static/scripts/pydata-sphinx-theme.js?digest=55c26ed414f5f8a31ebb"></script>
 
   <footer class="bd-footer">
   </footer>

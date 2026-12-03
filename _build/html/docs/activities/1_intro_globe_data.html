@@ -16,81 +16,81 @@
     document.documentElement.dataset.mode = localStorage.getItem("mode") || "";
     document.documentElement.dataset.theme = localStorage.getItem("theme") || "";
   </script>
+  <!--
+    this give us a css class that will be invisible only if js is disabled
+  -->
+  <noscript>
+    <style>
+      .pst-js-only { display: none !important; }
+
+    </style>
+  </noscript>
   
   <!-- Loaded before other Sphinx assets -->
-  <link href="../../_static/styles/theme.css?digest=dfe6caa3a7d634c4db9b" rel="stylesheet" />
-<link href="../../_static/styles/bootstrap.css?digest=dfe6caa3a7d634c4db9b" rel="stylesheet" />
-<link href="../../_static/styles/pydata-sphinx-theme.css?digest=dfe6caa3a7d634c4db9b" rel="stylesheet" />
-
-  
-  <link href="../../_static/vendor/fontawesome/6.5.2/css/all.min.css?digest=dfe6caa3a7d634c4db9b" rel="stylesheet" />
-  <link rel="preload" as="font" type="font/woff2" crossorigin href="../../_static/vendor/fontawesome/6.5.2/webfonts/fa-solid-900.woff2" />
-<link rel="preload" as="font" type="font/woff2" crossorigin href="../../_static/vendor/fontawesome/6.5.2/webfonts/fa-brands-400.woff2" />
-<link rel="preload" as="font" type="font/woff2" crossorigin href="../../_static/vendor/fontawesome/6.5.2/webfonts/fa-regular-400.woff2" />
+  <link href="../../_static/styles/theme.css?digest=55c26ed414f5f8a31ebb" rel="stylesheet" />
+<link href="../../_static/styles/pydata-sphinx-theme.css?digest=55c26ed414f5f8a31ebb" rel="stylesheet" />
 
     <link rel="stylesheet" type="text/css" href="../../_static/pygments.css?v=03e43079" />
-    <link rel="stylesheet" type="text/css" href="../../_static/styles/sphinx-book-theme.css?v=eba8b062" />
-    <link rel="stylesheet" type="text/css" href="../../_static/togglebutton.css?v=13237357" />
+    <link rel="stylesheet" type="text/css" href="../../_static/styles/sphinx-book-theme.css?v=3c74b3bc" />
+    <link rel="stylesheet" type="text/css" href="../../_static/togglebutton.css?v=9c3e77be" />
     <link rel="stylesheet" type="text/css" href="../../_static/copybutton.css?v=76b2166b" />
-    <link rel="stylesheet" type="text/css" href="../../_static/mystnb.4510f1fc1dee50b3e5859aac5469c37c29e427902b24a333a5f9fcb2f0b3ac41.css" />
+    <link rel="stylesheet" type="text/css" href="../../_static/mystnb.11b39860a7a0cbfd473a3ad8a317855267ff0bd372690045ca344a6b62be495e.css" />
     <link rel="stylesheet" type="text/css" href="../../_static/sphinx-thebe.css?v=4fa983c6" />
-    <link rel="stylesheet" type="text/css" href="../../_static/sphinx-design.min.css?v=95c83b7e" />
+    <link rel="stylesheet" type="text/css" href="../../_static/sphinx-design.min.css?v=6a604523" />
   
+  <!-- So that users can add custom icons -->
+  <script defer src="../../_static/scripts/fontawesome.js?digest=55c26ed414f5f8a31ebb"></script>
   <!-- Pre-loaded scripts that we'll load fully later -->
-  <link rel="preload" as="script" href="../../_static/scripts/bootstrap.js?digest=dfe6caa3a7d634c4db9b" />
-<link rel="preload" as="script" href="../../_static/scripts/pydata-sphinx-theme.js?digest=dfe6caa3a7d634c4db9b" />
-  <script src="../../_static/vendor/fontawesome/6.5.2/js/all.min.js?digest=dfe6caa3a7d634c4db9b"></script>
+  <link rel="preload" as="script" href="../../_static/scripts/bootstrap.js?digest=55c26ed414f5f8a31ebb" />
+<link rel="preload" as="script" href="../../_static/scripts/pydata-sphinx-theme.js?digest=55c26ed414f5f8a31ebb" />
 
     <script src="../../_static/documentation_options.js?v=9eb32ce0"></script>
     <script src="../../_static/doctools.js?v=9a2dae69"></script>
     <script src="../../_static/sphinx_highlight.js?v=dc90522c"></script>
     <script src="../../_static/clipboard.min.js?v=a7894cd8"></script>
     <script src="../../_static/copybutton.js?v=f281be69"></script>
-    <script src="../../_static/scripts/sphinx-book-theme.js?v=887ef09a"></script>
+    <script src="../../_static/scripts/sphinx-book-theme.js?v=fab101a9"></script>
     <script>let toggleHintShow = 'Click to show';</script>
     <script>let toggleHintHide = 'Click to hide';</script>
     <script>let toggleOpenOnPrint = 'true';</script>
-    <script src="../../_static/togglebutton.js?v=4a39c7ea"></script>
+    <script src="../../_static/togglebutton.js?v=b8b12719"></script>
     <script>var togglebuttonSelector = '.toggle, .admonition.dropdown';</script>
-    <script src="../../_static/design-tabs.js?v=f930bc37"></script>
+    <script data-sd-tabs-storage-prefix="sphinx-design-tab-id-" src="../../_static/design-tabs.js?v=fcb327ea"></script>
     <script>const THEBE_JS_URL = "https://unpkg.com/thebe@0.8.2/lib/index.js"; const thebe_selector = ".thebe,.cell"; const thebe_selector_input = "pre"; const thebe_selector_output = ".output, .cell_output"</script>
     <script async="async" src="../../_static/sphinx-thebe.js?v=c100c467"></script>
     <script>var togglebuttonSelector = '.toggle, .admonition.dropdown';</script>
     <script>const THEBE_JS_URL = "https://unpkg.com/thebe@0.8.2/lib/index.js"; const thebe_selector = ".thebe,.cell"; const thebe_selector_input = "pre"; const thebe_selector_output = ".output, .cell_output"</script>
     <script>DOCUMENTATION_OPTIONS.pagename = 'docs/activities/1_intro_globe_data';</script>
+    <script>DOCUMENTATION_OPTIONS.search_as_you_type = false;</script>
     <link rel="icon" href="../../_static/GeoDI_Logo.png"/>
     <link rel="index" title="Index" href="../../genindex.html" />
     <link rel="search" title="Search" href="../../search.html" />
   <meta name="viewport" content="width=device-width, initial-scale=1"/>
   <meta name="docsearch:language" content="en"/>
+  <meta name="docsearch:version" content="" />
+  
+    
+    <script src="../../_static/searchtools.js"></script>
+    <script src="../../_static/language_data.js"></script>
+    <script src="../../searchindex.js"></script>
+  
   </head>
-  
-  
-  <body data-bs-spy="scroll" data-bs-target=".bd-toc-nav" data-offset="180" data-bs-root-margin="0px 0px -60%" data-default-mode="">
-
+  <body data-default-mode="">
   
   
   <div id="pst-skip-link" class="skip-link d-print-none"><a href="#main-content">Skip to main content</a></div>
+
   
   <div id="pst-scroll-pixel-helper"></div>
   
   <button type="button" class="btn rounded-pill" id="pst-back-to-top">
     <i class="fa-solid fa-arrow-up"></i>Back to top</button>
-
   
-  <input type="checkbox"
-          class="sidebar-toggle"
-          id="pst-primary-sidebar-checkbox"/>
-  <label class="overlay overlay-primary" for="pst-primary-sidebar-checkbox"></label>
   
-  <input type="checkbox"
-          class="sidebar-toggle"
-          id="pst-secondary-sidebar-checkbox"/>
-  <label class="overlay overlay-secondary" for="pst-secondary-sidebar-checkbox"></label>
   
-  <div class="search-button__wrapper">
-    <div class="search-button__overlay"></div>
-    <div class="search-button__search-container">
+  
+  <dialog id="pst-search-dialog">
+    
 <form class="bd-search d-flex align-items-center"
       action="../../search.html"
       method="get">
@@ -98,7 +98,6 @@
   <input type="search"
          class="form-control"
          name="q"
-         id="search-input"
          placeholder="Search this book..."
          aria-label="Search this book..."
          autocomplete="off"
@@ -106,15 +105,59 @@
          autocapitalize="off"
          spellcheck="false"/>
   <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd>K</kbd></span>
-</form></div>
-  </div>
+</form>
+  </dialog>
 
   <div class="pst-async-banner-revealer d-none">
   <aside id="bd-header-version-warning" class="d-none d-print-none" aria-label="Version warning"></aside>
 </div>
 
   
-    <header class="bd-header navbar navbar-expand-lg bd-navbar d-print-none">
+    <header id="pst-header" class="bd-header navbar navbar-expand-lg bd-navbar d-print-none">
+<div class="bd-header__inner bd-page-width">
+  <button class="pst-navbar-icon sidebar-toggle primary-toggle" aria-label="Site navigation">
+    <span class="fa-solid fa-bars"></span>
+  </button>
+  
+  
+  <div class="col-lg-9 navbar-header-items">
+    
+    
+    <div class="navbar-header-items__end">
+      
+        <div class="navbar-item navbar-persistent--container">
+          
+
+<button class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">Search</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button>
+        </div>
+      
+      
+    </div>
+    
+  </div>
+  
+  
+    <div class="navbar-persistent--mobile">
+
+<button class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">Search</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button>
+    </div>
+  
+
+  
+    <button class="pst-navbar-icon sidebar-toggle secondary-toggle" aria-label="On this page">
+      <span class="fa-solid fa-outdent"></span>
+    </button>
+  
+</div>
+
     </header>
   
 
@@ -125,7 +168,8 @@
       
         
       
-      <div class="bd-sidebar-primary bd-sidebar">
+      <dialog id="pst-primary-sidebar-modal"></dialog>
+      <div id="pst-primary-sidebar" class="bd-sidebar-primary bd-sidebar">
         
 
   
@@ -155,21 +199,17 @@
     
     
     <img src="../../_static/EMERGE_Landsat.png" class="logo__image only-light" alt="EMERGE Lessons - Home"/>
-    <script>document.write(`<img src="../../_static/EMERGE_Landsat.png" class="logo__image only-dark" alt="EMERGE Lessons - Home"/>`);</script>
+    <img src="../../_static/EMERGE_Landsat.png" class="logo__image only-dark pst-js-only" alt="EMERGE Lessons - Home"/>
   
   
 </a></div>
         <div class="sidebar-primary-item">
 
- <script>
- document.write(`
-   <button class="btn search-button-field search-button__button" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
-    <i class="fa-solid fa-magnifying-glass"></i>
-    <span class="search-button__default-text">Search</span>
-    <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
-   </button>
- `);
- </script></div>
+<button class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">Search</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button></div>
         <div class="sidebar-primary-item"><nav class="bd-links bd-docs-nav" aria-label="Main">
     <div class="bd-toc-item navbar-nav active">
         
@@ -237,9 +277,14 @@
   
   
   <div class="sidebar-primary-items__end sidebar-primary__section">
+      <div class="sidebar-primary-item">
+<div id="ethical-ad-placement"
+      class="flat"
+      data-ea-publisher="readthedocs"
+      data-ea-type="readthedocs-sidebar"
+      data-ea-manual="true">
+</div></div>
   </div>
-  
-  <div id="rtd-footer-container"></div>
 
 
       </div>
@@ -400,7 +445,7 @@
 
 
 <button onclick="toggleFullScreen()"
-  class="btn btn-sm btn-fullscreen-button"
+  class="btn btn-sm btn-fullscreen-button pst-navbar-icon"
   title="Fullscreen mode"
   data-bs-placement="bottom" data-bs-toggle="tooltip"
 >
@@ -414,25 +459,17 @@
 
 
 
-<script>
-document.write(`
-  <button class="btn btn-sm nav-link pst-navbar-icon theme-switch-button" title="light/dark" aria-label="light/dark" data-bs-placement="bottom" data-bs-toggle="tooltip">
-    <i class="theme-switch fa-solid fa-sun fa-lg" data-mode="light"></i>
-    <i class="theme-switch fa-solid fa-moon fa-lg" data-mode="dark"></i>
-    <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg" data-mode="auto"></i>
-  </button>
-`);
-</script>
+<button class="btn btn-sm nav-link pst-navbar-icon theme-switch-button pst-js-only" aria-label="Color mode" data-bs-title="Color mode"  data-bs-placement="bottom" data-bs-toggle="tooltip">
+  <i class="theme-switch fa-solid fa-sun                fa-lg" data-mode="light" title="Light"></i>
+  <i class="theme-switch fa-solid fa-moon               fa-lg" data-mode="dark"  title="Dark"></i>
+  <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg" data-mode="auto"  title="System Settings"></i>
+</button>
 
 
-<script>
-document.write(`
-  <button class="btn btn-sm pst-navbar-icon search-button search-button__button" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+<button class="btn btn-sm pst-navbar-icon search-button search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
     <i class="fa-solid fa-magnifying-glass fa-lg"></i>
-  </button>
-`);
-</script>
-<button class="sidebar-toggle secondary-toggle btn btn-sm" title="Toggle secondary sidebar" data-bs-placement="bottom" data-bs-toggle="tooltip">
+</button>
+<button class="sidebar-toggle secondary-toggle btn btn-sm pst-navbar-icon" title="Toggle secondary sidebar" data-bs-placement="bottom" data-bs-toggle="tooltip">
     <span class="fa-solid fa-list"></span>
 </button>
 </div></div>
@@ -454,7 +491,7 @@ document.write(`
                 <h2> Contents </h2>
             </div>
             <nav aria-label="Page">
-                <ul class="visible nav section-nav flex-column">
+                <ul class="pst-show_toc_level nav section-nav flex-column">
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#introduction-to-the-tools">Introduction to the Tools</a></li>
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#mosquitoes-around-the-globe">Mosquitoes Around the GLOBE</a></li>
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#land-cover-around-the-globe">Land Cover Around the GLOBE</a><ul class="nav section-nav flex-column">
@@ -491,7 +528,7 @@ document.write(`
 <div class="cell_input docutils container">
 <div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="c1"># Import libraries</span>
 <span class="kn">import</span><span class="w"> </span><span class="nn">pandas</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">pd</span>                           <span class="c1"># For working with data</span>
-<span class="n">pd</span><span class="o">.</span><span class="n">set_option</span><span class="p">(</span><span class="s2">&quot;display.max_columns&quot;</span><span class="p">,</span> <span class="kc">None</span><span class="p">)</span>    <span class="c1"># Lets us see all columns of the data instead of just a preview</span>
+<span class="n">pd</span><span class="o">.</span><span class="n">set_option</span><span class="p">(</span><span class="s2">"display.max_columns"</span><span class="p">,</span> <span class="kc">None</span><span class="p">)</span>    <span class="c1"># Lets us see all columns of the data instead of just a preview</span>
 <span class="kn">import</span><span class="w"> </span><span class="nn">geopandas</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">gpd</span>                       <span class="c1"># For working with spatial data</span>
 <span class="kn">import</span><span class="w"> </span><span class="nn">numpy</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">np</span>                            <span class="c1"># For working with numbers</span>
 <span class="kn">from</span><span class="w"> </span><span class="nn">datetime</span><span class="w"> </span><span class="kn">import</span> <span class="n">date</span>                     <span class="c1"># For working with dates</span>
@@ -502,7 +539,7 @@ document.write(`
 <span class="kn">import</span><span class="w"> </span><span class="nn">folium</span>                                 <span class="c1"># For creating interactive maps</span>
 <span class="kn">from</span><span class="w"> </span><span class="nn">PIL</span><span class="w"> </span><span class="kn">import</span> <span class="n">Image</span>                         <span class="c1"># For getting and displaying images from links</span>
 <span class="kn">import</span><span class="w"> </span><span class="nn">requests</span>                               <span class="c1"># For getting information from links</span>
-<span class="kn">from</span><span class="w"> </span><span class="nn">io</span><span class="w"> </span><span class="kn">import</span> <span class="n">BytesIO</span>                        <span class="c1"># For working with types of input and output</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">io</span><span class="w"> </span><span class="kn">import</span> <span class="n">BytesIO</span>                        <span class="c1"># For opening downloaded images</span>
 </pre></div>
 </div>
 </div>
@@ -513,9 +550,9 @@ document.write(`
 <div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="c1"># This is a comment (added using # at the start), used by programmers to explain their code</span>
 <span class="c1"># Comments do not impact how the code runs</span>
 
-<span class="c1"># Print today&#39;s date</span>
+<span class="c1"># Print today's date</span>
 <span class="n">today</span> <span class="o">=</span> <span class="n">date</span><span class="o">.</span><span class="n">today</span><span class="p">()</span>
-<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">&quot;Today&#39;s date is </span><span class="si">{</span><span class="n">today</span><span class="si">}</span><span class="s2">.&quot;</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"Today's date is </span><span class="si">{</span><span class="n">today</span><span class="si">}</span><span class="s2">."</span><span class="p">)</span>
 </pre></div>
 </div>
 </div>
@@ -528,7 +565,7 @@ document.write(`
 <p>The data comes from GLOBE Observer accessed through <a class="reference external" href="https://www.globe.gov/globe-data/globe-api">the API</a>. You can see all the steps taken to process and clean the data in <a class="reference external" href="https://geo-di-lab.github.io/emerge-lessons/docs/ch1/lesson6.html">chapter 1 of the EMERGE curriculum</a>.</p>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
-<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">mosquito</span> <span class="o">=</span> <span class="n">gpd</span><span class="o">.</span><span class="n">read_file</span><span class="p">(</span><span class="s1">&#39;https://github.com/geo-di-lab/emerge-lessons/raw/refs/heads/main/docs/data/globe_mosquito.zip&#39;</span><span class="p">)</span>
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">mosquito</span> <span class="o">=</span> <span class="n">gpd</span><span class="o">.</span><span class="n">read_file</span><span class="p">(</span><span class="s1">'https://github.com/geo-di-lab/emerge-lessons/raw/refs/heads/main/docs/data/globe_mosquito.zip'</span><span class="p">)</span>
 <span class="n">mosquito</span><span class="o">.</span><span class="n">head</span><span class="p">()</span>
 </pre></div>
 </div>
@@ -550,10 +587,10 @@ document.write(`
 </div>
 </div>
 </div>
-<p>There were 43,012 citizen science contributions from 2018 to 2024. Now, let’s see the number of countries where people submitted data.</p>
+<p>There were 49,044 citizen science contributions from May 2017 to August 2026. Now, let’s see the number of countries where people submitted data.</p>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
-<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="nb">len</span><span class="p">(</span><span class="n">mosquito</span><span class="p">[</span><span class="s1">&#39;CountryCode&#39;</span><span class="p">]</span><span class="o">.</span><span class="n">unique</span><span class="p">())</span>
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="nb">len</span><span class="p">(</span><span class="n">mosquito</span><span class="p">[</span><span class="s1">'CountryCode'</span><span class="p">]</span><span class="o">.</span><span class="n">unique</span><span class="p">())</span>
 </pre></div>
 </div>
 </div>
@@ -562,7 +599,7 @@ document.write(`
 <div class="cell docutils container">
 <div class="cell_input docutils container">
 <div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="c1"># General water source types</span>
-<span class="n">mosquito</span><span class="p">[</span><span class="s1">&#39;WaterSourceType&#39;</span><span class="p">]</span><span class="o">.</span><span class="n">value_counts</span><span class="p">()</span>
+<span class="n">mosquito</span><span class="p">[</span><span class="s1">'WaterSourceType'</span><span class="p">]</span><span class="o">.</span><span class="n">value_counts</span><span class="p">()</span>
 </pre></div>
 </div>
 </div>
@@ -571,7 +608,7 @@ document.write(`
 <div class="cell docutils container">
 <div class="cell_input docutils container">
 <div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="c1"># More specific water source types</span>
-<span class="n">mosquito</span><span class="p">[</span><span class="s1">&#39;WaterSource&#39;</span><span class="p">]</span><span class="o">.</span><span class="n">value_counts</span><span class="p">()</span>
+<span class="n">mosquito</span><span class="p">[</span><span class="s1">'WaterSource'</span><span class="p">]</span><span class="o">.</span><span class="n">value_counts</span><span class="p">()</span>
 </pre></div>
 </div>
 </div>
@@ -580,13 +617,13 @@ document.write(`
 <div class="cell docutils container">
 <div class="cell_input docutils container">
 <div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="c1"># Here are some options for color palettes</span>
-<span class="n">display</span><span class="p">(</span><span class="n">sns</span><span class="o">.</span><span class="n">color_palette</span><span class="p">(</span><span class="n">palette</span><span class="o">=</span><span class="s1">&#39;rainbow&#39;</span><span class="p">))</span>
-<span class="n">display</span><span class="p">(</span><span class="n">sns</span><span class="o">.</span><span class="n">color_palette</span><span class="p">(</span><span class="n">palette</span><span class="o">=</span><span class="s1">&#39;CMRmap&#39;</span><span class="p">))</span>
-<span class="n">display</span><span class="p">(</span><span class="n">sns</span><span class="o">.</span><span class="n">color_palette</span><span class="p">(</span><span class="n">palette</span><span class="o">=</span><span class="s1">&#39;BrBG&#39;</span><span class="p">))</span>
-<span class="n">display</span><span class="p">(</span><span class="n">sns</span><span class="o">.</span><span class="n">color_palette</span><span class="p">(</span><span class="n">palette</span><span class="o">=</span><span class="s1">&#39;cubehelix&#39;</span><span class="p">))</span>
-<span class="n">display</span><span class="p">(</span><span class="n">sns</span><span class="o">.</span><span class="n">color_palette</span><span class="p">(</span><span class="n">palette</span><span class="o">=</span><span class="s1">&#39;Set2&#39;</span><span class="p">))</span>
-<span class="n">display</span><span class="p">(</span><span class="n">sns</span><span class="o">.</span><span class="n">color_palette</span><span class="p">(</span><span class="n">palette</span><span class="o">=</span><span class="s1">&#39;Set3&#39;</span><span class="p">))</span>
-<span class="n">display</span><span class="p">(</span><span class="n">sns</span><span class="o">.</span><span class="n">color_palette</span><span class="p">(</span><span class="n">palette</span><span class="o">=</span><span class="s1">&#39;tab20&#39;</span><span class="p">))</span>
+<span class="n">display</span><span class="p">(</span><span class="n">sns</span><span class="o">.</span><span class="n">color_palette</span><span class="p">(</span><span class="n">palette</span><span class="o">=</span><span class="s1">'rainbow'</span><span class="p">))</span>
+<span class="n">display</span><span class="p">(</span><span class="n">sns</span><span class="o">.</span><span class="n">color_palette</span><span class="p">(</span><span class="n">palette</span><span class="o">=</span><span class="s1">'CMRmap'</span><span class="p">))</span>
+<span class="n">display</span><span class="p">(</span><span class="n">sns</span><span class="o">.</span><span class="n">color_palette</span><span class="p">(</span><span class="n">palette</span><span class="o">=</span><span class="s1">'BrBG'</span><span class="p">))</span>
+<span class="n">display</span><span class="p">(</span><span class="n">sns</span><span class="o">.</span><span class="n">color_palette</span><span class="p">(</span><span class="n">palette</span><span class="o">=</span><span class="s1">'cubehelix'</span><span class="p">))</span>
+<span class="n">display</span><span class="p">(</span><span class="n">sns</span><span class="o">.</span><span class="n">color_palette</span><span class="p">(</span><span class="n">palette</span><span class="o">=</span><span class="s1">'Set2'</span><span class="p">))</span>
+<span class="n">display</span><span class="p">(</span><span class="n">sns</span><span class="o">.</span><span class="n">color_palette</span><span class="p">(</span><span class="n">palette</span><span class="o">=</span><span class="s1">'Set3'</span><span class="p">))</span>
+<span class="n">display</span><span class="p">(</span><span class="n">sns</span><span class="o">.</span><span class="n">color_palette</span><span class="p">(</span><span class="n">palette</span><span class="o">=</span><span class="s1">'tab20'</span><span class="p">))</span>
 </pre></div>
 </div>
 </div>
@@ -594,15 +631,15 @@ document.write(`
 <div class="cell docutils container">
 <div class="cell_input docutils container">
 <div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="c1"># Pie chart of water types</span>
-<span class="n">types</span> <span class="o">=</span> <span class="n">mosquito</span><span class="p">[[</span><span class="s1">&#39;SiteId&#39;</span><span class="p">,</span> <span class="s1">&#39;WaterSourceType&#39;</span><span class="p">]]</span><span class="o">.</span><span class="n">groupby</span><span class="p">(</span><span class="s1">&#39;WaterSourceType&#39;</span><span class="p">,</span> <span class="n">as_index</span><span class="o">=</span><span class="kc">False</span><span class="p">)</span><span class="o">.</span><span class="n">count</span><span class="p">()</span>
+<span class="n">types</span> <span class="o">=</span> <span class="n">mosquito</span><span class="p">[[</span><span class="s1">'SiteId'</span><span class="p">,</span> <span class="s1">'WaterSourceType'</span><span class="p">]]</span><span class="o">.</span><span class="n">groupby</span><span class="p">(</span><span class="s1">'WaterSourceType'</span><span class="p">,</span> <span class="n">as_index</span><span class="o">=</span><span class="kc">False</span><span class="p">)</span><span class="o">.</span><span class="n">count</span><span class="p">()</span>
 
 <span class="c1"># Create pie chart</span>
 <span class="n">plt</span><span class="o">.</span><span class="n">figure</span><span class="p">(</span><span class="n">figsize</span><span class="o">=</span><span class="p">(</span><span class="mi">5</span><span class="p">,</span> <span class="mi">5</span><span class="p">))</span>
-<span class="n">patches</span><span class="p">,</span> <span class="n">texts</span> <span class="o">=</span> <span class="n">plt</span><span class="o">.</span><span class="n">pie</span><span class="p">(</span><span class="n">colors</span> <span class="o">=</span> <span class="n">sns</span><span class="o">.</span><span class="n">color_palette</span><span class="p">(</span><span class="s1">&#39;Set2&#39;</span><span class="p">),</span> <span class="c1"># Enter the name of the color palette you want to use</span>
-                         <span class="n">x</span> <span class="o">=</span> <span class="n">types</span><span class="p">[</span><span class="s1">&#39;SiteId&#39;</span><span class="p">])</span>
-<span class="n">plt</span><span class="o">.</span><span class="n">title</span><span class="p">(</span><span class="s2">&quot;GLOBE Mosquito Sightings: Water Source Types (General)&quot;</span><span class="p">)</span>
-<span class="n">plt</span><span class="o">.</span><span class="n">legend</span><span class="p">(</span><span class="n">patches</span><span class="p">,</span> <span class="n">types</span><span class="p">[</span><span class="s1">&#39;WaterSourceType&#39;</span><span class="p">],</span>
-           <span class="n">loc</span> <span class="o">=</span> <span class="s1">&#39;center left&#39;</span><span class="p">,</span> <span class="n">bbox_to_anchor</span><span class="o">=</span><span class="p">(</span><span class="mi">1</span><span class="p">,</span> <span class="mf">0.5</span><span class="p">),</span> <span class="n">frameon</span><span class="o">=</span><span class="kc">False</span><span class="p">)</span>
+<span class="n">patches</span><span class="p">,</span> <span class="n">texts</span> <span class="o">=</span> <span class="n">plt</span><span class="o">.</span><span class="n">pie</span><span class="p">(</span><span class="n">colors</span> <span class="o">=</span> <span class="n">sns</span><span class="o">.</span><span class="n">color_palette</span><span class="p">(</span><span class="s1">'Set2'</span><span class="p">),</span> <span class="c1"># Enter the name of the color palette you want to use</span>
+                         <span class="n">x</span> <span class="o">=</span> <span class="n">types</span><span class="p">[</span><span class="s1">'SiteId'</span><span class="p">])</span>
+<span class="n">plt</span><span class="o">.</span><span class="n">title</span><span class="p">(</span><span class="s2">"GLOBE Mosquito Sightings: Water Source Types (General)"</span><span class="p">)</span>
+<span class="n">plt</span><span class="o">.</span><span class="n">legend</span><span class="p">(</span><span class="n">patches</span><span class="p">,</span> <span class="n">types</span><span class="p">[</span><span class="s1">'WaterSourceType'</span><span class="p">],</span>
+           <span class="n">loc</span> <span class="o">=</span> <span class="s1">'center left'</span><span class="p">,</span> <span class="n">bbox_to_anchor</span><span class="o">=</span><span class="p">(</span><span class="mi">1</span><span class="p">,</span> <span class="mf">0.5</span><span class="p">),</span> <span class="n">frameon</span><span class="o">=</span><span class="kc">False</span><span class="p">)</span>
 <span class="n">plt</span><span class="o">.</span><span class="n">show</span><span class="p">()</span>
 </pre></div>
 </div>
@@ -612,10 +649,10 @@ document.write(`
 <div class="cell docutils container">
 <div class="cell_input docutils container">
 <div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="c1"># Get 10 photo URLs from the dataset</span>
-<span class="n">rows_with_photos</span> <span class="o">=</span> <span class="n">mosquito</span><span class="o">.</span><span class="n">dropna</span><span class="p">(</span><span class="n">subset</span><span class="o">=</span><span class="p">[</span><span class="s1">&#39;WaterSourcePhotoUrls&#39;</span><span class="p">])</span> \
-    <span class="o">.</span><span class="n">loc</span><span class="p">[</span><span class="n">mosquito</span><span class="p">[</span><span class="s1">&#39;WaterSourcePhotoUrls&#39;</span><span class="p">]</span> <span class="o">!=</span> <span class="s1">&#39;rejected&#39;</span><span class="p">]</span><span class="o">.</span><span class="n">reset_index</span><span class="p">()</span><span class="o">.</span><span class="n">sample</span><span class="p">(</span><span class="n">n</span><span class="o">=</span><span class="mi">10</span><span class="p">,</span> <span class="n">random_state</span><span class="o">=</span><span class="mi">1</span><span class="p">)</span>
-<span class="n">url_list</span> <span class="o">=</span> <span class="n">rows_with_photos</span><span class="p">[</span><span class="s1">&#39;WaterSourcePhotoUrls&#39;</span><span class="p">]</span><span class="o">.</span><span class="n">str</span><span class="o">.</span><span class="n">split</span><span class="p">(</span><span class="s1">&#39;; &#39;</span><span class="p">)</span><span class="o">.</span><span class="n">str</span><span class="p">[</span><span class="mi">0</span><span class="p">]</span><span class="o">.</span><span class="n">tolist</span><span class="p">()</span>
-<span class="n">source_list</span> <span class="o">=</span> <span class="n">rows_with_photos</span><span class="p">[</span><span class="s1">&#39;WaterSource&#39;</span><span class="p">]</span><span class="o">.</span><span class="n">tolist</span><span class="p">()</span>
+<span class="n">rows_with_photos</span> <span class="o">=</span> <span class="n">mosquito</span><span class="o">.</span><span class="n">dropna</span><span class="p">(</span><span class="n">subset</span><span class="o">=</span><span class="p">[</span><span class="s1">'WaterSourcePhotoUrls'</span><span class="p">])</span> \
+    <span class="o">.</span><span class="n">loc</span><span class="p">[</span><span class="n">mosquito</span><span class="p">[</span><span class="s1">'WaterSourcePhotoUrls'</span><span class="p">]</span> <span class="o">!=</span> <span class="s1">'rejected'</span><span class="p">]</span><span class="o">.</span><span class="n">reset_index</span><span class="p">()</span><span class="o">.</span><span class="n">sample</span><span class="p">(</span><span class="n">n</span><span class="o">=</span><span class="mi">10</span><span class="p">,</span> <span class="n">random_state</span><span class="o">=</span><span class="mi">1</span><span class="p">)</span>
+<span class="n">url_list</span> <span class="o">=</span> <span class="n">rows_with_photos</span><span class="p">[</span><span class="s1">'WaterSourcePhotoUrls'</span><span class="p">]</span><span class="o">.</span><span class="n">str</span><span class="o">.</span><span class="n">split</span><span class="p">(</span><span class="s1">'; '</span><span class="p">)</span><span class="o">.</span><span class="n">str</span><span class="p">[</span><span class="mi">0</span><span class="p">]</span><span class="o">.</span><span class="n">tolist</span><span class="p">()</span>
+<span class="n">source_list</span> <span class="o">=</span> <span class="n">rows_with_photos</span><span class="p">[</span><span class="s1">'WaterSource'</span><span class="p">]</span><span class="o">.</span><span class="n">tolist</span><span class="p">()</span>
 
 <span class="c1"># Plot all of the photos</span>
 <span class="n">plt</span><span class="o">.</span><span class="n">figure</span><span class="p">(</span><span class="n">figsize</span><span class="o">=</span><span class="p">(</span><span class="mi">20</span><span class="p">,</span> <span class="mi">6</span><span class="p">))</span>
@@ -628,7 +665,7 @@ document.write(`
     <span class="n">plt</span><span class="o">.</span><span class="n">subplot</span><span class="p">(</span><span class="mi">2</span><span class="p">,</span> <span class="mi">5</span><span class="p">,</span> <span class="n">i</span> <span class="o">+</span> <span class="mi">1</span><span class="p">)</span>
     <span class="n">plt</span><span class="o">.</span><span class="n">imshow</span><span class="p">(</span><span class="n">img</span><span class="p">)</span>
     <span class="n">plt</span><span class="o">.</span><span class="n">title</span><span class="p">(</span><span class="n">title</span><span class="p">)</span>
-    <span class="n">plt</span><span class="o">.</span><span class="n">axis</span><span class="p">(</span><span class="s1">&#39;off&#39;</span><span class="p">)</span>
+    <span class="n">plt</span><span class="o">.</span><span class="n">axis</span><span class="p">(</span><span class="s1">'off'</span><span class="p">)</span>
 
 <span class="n">plt</span><span class="o">.</span><span class="n">tight_layout</span><span class="p">()</span>
 <span class="n">plt</span><span class="o">.</span><span class="n">show</span><span class="p">()</span>
@@ -639,7 +676,7 @@ document.write(`
 <p>What is the average larvae count by country?</p>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
-<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">mosquito_avg</span> <span class="o">=</span> <span class="n">mosquito</span><span class="o">.</span><span class="n">groupby</span><span class="p">(</span><span class="s1">&#39;CountryCode&#39;</span><span class="p">)[</span><span class="s1">&#39;LarvaeCountProcessed&#39;</span><span class="p">]</span><span class="o">.</span><span class="n">mean</span><span class="p">()</span>
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">mosquito_avg</span> <span class="o">=</span> <span class="n">mosquito</span><span class="o">.</span><span class="n">groupby</span><span class="p">(</span><span class="s1">'CountryCode'</span><span class="p">)[</span><span class="s1">'LarvaeCountProcessed'</span><span class="p">]</span><span class="o">.</span><span class="n">mean</span><span class="p">()</span>
 <span class="n">mosquito_avg</span>
 </pre></div>
 </div>
@@ -649,10 +686,10 @@ document.write(`
 <div class="cell docutils container">
 <div class="cell_input docutils container">
 <div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="c1"># Load country boundaries</span>
-<span class="n">countries</span> <span class="o">=</span> <span class="n">gpd</span><span class="o">.</span><span class="n">read_file</span><span class="p">(</span><span class="s1">&#39;https://github.com/geo-di-lab/emerge-lessons/raw/refs/heads/main/docs/data/world_countries_general.geojson&#39;</span><span class="p">)</span><span class="o">.</span><span class="n">to_crs</span><span class="p">(</span><span class="n">epsg</span><span class="o">=</span><span class="mi">4326</span><span class="p">)</span>
+<span class="n">countries</span> <span class="o">=</span> <span class="n">gpd</span><span class="o">.</span><span class="n">read_file</span><span class="p">(</span><span class="s1">'https://github.com/geo-di-lab/emerge-lessons/raw/refs/heads/main/docs/data/world_countries_general.geojson'</span><span class="p">)</span><span class="o">.</span><span class="n">to_crs</span><span class="p">(</span><span class="n">epsg</span><span class="o">=</span><span class="mi">4326</span><span class="p">)</span>
 
 <span class="c1"># Add mosquito data for each country</span>
-<span class="n">mosquito_avg</span> <span class="o">=</span> <span class="n">countries</span><span class="o">.</span><span class="n">merge</span><span class="p">(</span><span class="n">mosquito_avg</span><span class="p">,</span> <span class="n">left_on</span><span class="o">=</span><span class="s1">&#39;iso3&#39;</span><span class="p">,</span> <span class="n">right_on</span><span class="o">=</span><span class="s1">&#39;CountryCode&#39;</span><span class="p">,</span> <span class="n">how</span><span class="o">=</span><span class="s1">&#39;left&#39;</span><span class="p">)</span>
+<span class="n">mosquito_avg</span> <span class="o">=</span> <span class="n">countries</span><span class="o">.</span><span class="n">merge</span><span class="p">(</span><span class="n">mosquito_avg</span><span class="p">,</span> <span class="n">left_on</span><span class="o">=</span><span class="s1">'iso3'</span><span class="p">,</span> <span class="n">right_on</span><span class="o">=</span><span class="s1">'CountryCode'</span><span class="p">,</span> <span class="n">how</span><span class="o">=</span><span class="s1">'left'</span><span class="p">)</span>
 </pre></div>
 </div>
 </div>
@@ -662,11 +699,11 @@ document.write(`
 <div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">fig</span><span class="p">,</span> <span class="n">ax</span> <span class="o">=</span> <span class="n">plt</span><span class="o">.</span><span class="n">subplots</span><span class="p">(</span><span class="n">figsize</span> <span class="o">=</span> <span class="p">(</span><span class="mi">10</span><span class="p">,</span> <span class="mi">4</span><span class="p">))</span>
 
 <span class="c1"># Create plot of average larvae count by country</span>
-<span class="n">mosquito_avg</span><span class="o">.</span><span class="n">plot</span><span class="p">(</span><span class="n">column</span> <span class="o">=</span> <span class="s1">&#39;LarvaeCountProcessed&#39;</span><span class="p">,</span> <span class="n">cmap</span> <span class="o">=</span> <span class="s1">&#39;viridis&#39;</span><span class="p">,</span>
+<span class="n">mosquito_avg</span><span class="o">.</span><span class="n">plot</span><span class="p">(</span><span class="n">column</span> <span class="o">=</span> <span class="s1">'LarvaeCountProcessed'</span><span class="p">,</span> <span class="n">cmap</span> <span class="o">=</span> <span class="s1">'viridis'</span><span class="p">,</span>
                      <span class="n">legend</span> <span class="o">=</span> <span class="kc">True</span><span class="p">,</span> <span class="n">vmin</span> <span class="o">=</span> <span class="mi">0</span><span class="p">,</span> <span class="n">vmax</span> <span class="o">=</span> <span class="mi">50</span><span class="p">,</span> <span class="n">ax</span> <span class="o">=</span> <span class="n">ax</span><span class="p">,</span>
-                     <span class="n">missing_kwds</span> <span class="o">=</span> <span class="p">{</span><span class="s1">&#39;color&#39;</span><span class="p">:</span> <span class="s1">&#39;lightgrey&#39;</span><span class="p">})</span>
-<span class="n">plt</span><span class="o">.</span><span class="n">title</span><span class="p">(</span><span class="s1">&#39;GLOBE Mosquito Sightings: Average Larvae Count&#39;</span><span class="p">)</span>
-<span class="n">ax</span><span class="o">.</span><span class="n">axis</span><span class="p">(</span><span class="s1">&#39;off&#39;</span><span class="p">)</span>
+                     <span class="n">missing_kwds</span> <span class="o">=</span> <span class="p">{</span><span class="s1">'color'</span><span class="p">:</span> <span class="s1">'lightgrey'</span><span class="p">})</span>
+<span class="n">plt</span><span class="o">.</span><span class="n">title</span><span class="p">(</span><span class="s1">'GLOBE Mosquito Sightings: Average Larvae Count'</span><span class="p">)</span>
+<span class="n">ax</span><span class="o">.</span><span class="n">axis</span><span class="p">(</span><span class="s1">'off'</span><span class="p">)</span>
 <span class="n">plt</span><span class="o">.</span><span class="n">show</span><span class="p">()</span>
 </pre></div>
 </div>
@@ -676,9 +713,9 @@ document.write(`
 <div class="cell docutils container">
 <div class="cell_input docutils container">
 <div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="c1"># Get total GLOBE observations by country</span>
-<span class="n">mosquito_obs</span> <span class="o">=</span> <span class="n">mosquito</span><span class="o">.</span><span class="n">groupby</span><span class="p">(</span><span class="s1">&#39;CountryCode&#39;</span><span class="p">)</span><span class="o">.</span><span class="n">size</span><span class="p">()</span> \
-                       <span class="o">.</span><span class="n">reset_index</span><span class="p">(</span><span class="n">name</span><span class="o">=</span><span class="s1">&#39;GLOBE_Observations&#39;</span><span class="p">)</span>
-<span class="n">mosquito_obs</span> <span class="o">=</span> <span class="n">countries</span><span class="o">.</span><span class="n">merge</span><span class="p">(</span><span class="n">mosquito_obs</span><span class="p">,</span> <span class="n">left_on</span><span class="o">=</span><span class="s1">&#39;iso3&#39;</span><span class="p">,</span> <span class="n">right_on</span><span class="o">=</span><span class="s1">&#39;CountryCode&#39;</span><span class="p">,</span> <span class="n">how</span><span class="o">=</span><span class="s1">&#39;left&#39;</span><span class="p">)</span><span class="o">.</span><span class="n">dropna</span><span class="p">(</span><span class="n">subset</span><span class="o">=</span><span class="p">[</span><span class="s1">&#39;GLOBE_Observations&#39;</span><span class="p">])</span>
+<span class="n">mosquito_obs</span> <span class="o">=</span> <span class="n">mosquito</span><span class="o">.</span><span class="n">groupby</span><span class="p">(</span><span class="s1">'CountryCode'</span><span class="p">)</span><span class="o">.</span><span class="n">size</span><span class="p">()</span> \
+                       <span class="o">.</span><span class="n">reset_index</span><span class="p">(</span><span class="n">name</span><span class="o">=</span><span class="s1">'GLOBE_Observations'</span><span class="p">)</span>
+<span class="n">mosquito_obs</span> <span class="o">=</span> <span class="n">countries</span><span class="o">.</span><span class="n">merge</span><span class="p">(</span><span class="n">mosquito_obs</span><span class="p">,</span> <span class="n">left_on</span><span class="o">=</span><span class="s1">'iso3'</span><span class="p">,</span> <span class="n">right_on</span><span class="o">=</span><span class="s1">'CountryCode'</span><span class="p">,</span> <span class="n">how</span><span class="o">=</span><span class="s1">'left'</span><span class="p">)</span><span class="o">.</span><span class="n">dropna</span><span class="p">(</span><span class="n">subset</span><span class="o">=</span><span class="p">[</span><span class="s1">'GLOBE_Observations'</span><span class="p">])</span>
 </pre></div>
 </div>
 </div>
@@ -695,22 +732,22 @@ document.write(`
 </div>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
-<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="nb">map</span> <span class="o">=</span> <span class="n">folium</span><span class="o">.</span><span class="n">Map</span><span class="p">(</span><span class="n">location</span><span class="o">=</span><span class="p">[</span><span class="mi">0</span><span class="p">,</span> <span class="mi">0</span><span class="p">],</span> <span class="n">zoom_start</span><span class="o">=</span><span class="mi">3</span><span class="p">,</span> <span class="n">tiles</span><span class="o">=</span><span class="s2">&quot;CartoDB positron&quot;</span><span class="p">)</span>
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="nb">map</span> <span class="o">=</span> <span class="n">folium</span><span class="o">.</span><span class="n">Map</span><span class="p">(</span><span class="n">location</span><span class="o">=</span><span class="p">[</span><span class="mi">0</span><span class="p">,</span> <span class="mi">0</span><span class="p">],</span> <span class="n">zoom_start</span><span class="o">=</span><span class="mi">3</span><span class="p">,</span> <span class="n">tiles</span><span class="o">=</span><span class="s2">"OpenStreetMap"</span><span class="p">)</span>
 
 <span class="c1"># Create interactive map of GLOBE observations by country</span>
 <span class="n">folium</span><span class="o">.</span><span class="n">GeoJson</span><span class="p">(</span>
     <span class="n">geo_data</span> <span class="o">=</span> <span class="n">mosquito_obs</span><span class="o">.</span><span class="n">to_json</span><span class="p">(),</span>
     <span class="n">data</span> <span class="o">=</span> <span class="n">mosquito_obs</span><span class="p">,</span>
-    <span class="n">key_on</span> <span class="o">=</span> <span class="s2">&quot;feature.properties.name&quot;</span><span class="p">,</span>
+    <span class="n">key_on</span> <span class="o">=</span> <span class="s2">"feature.properties.name"</span><span class="p">,</span>
     <span class="n">tooltip</span> <span class="o">=</span> <span class="n">folium</span><span class="o">.</span><span class="n">features</span><span class="o">.</span><span class="n">GeoJsonTooltip</span><span class="p">(</span>
-        <span class="n">fields</span> <span class="o">=</span> <span class="p">[</span><span class="s1">&#39;name&#39;</span><span class="p">,</span> <span class="s1">&#39;GLOBE_Observations&#39;</span><span class="p">],</span>
-        <span class="n">aliases</span> <span class="o">=</span> <span class="p">[</span><span class="s1">&#39;Country:&#39;</span><span class="p">,</span> <span class="s1">&#39;Observations:&#39;</span><span class="p">]</span>
+        <span class="n">fields</span> <span class="o">=</span> <span class="p">[</span><span class="s1">'name'</span><span class="p">,</span> <span class="s1">'GLOBE_Observations'</span><span class="p">],</span>
+        <span class="n">aliases</span> <span class="o">=</span> <span class="p">[</span><span class="s1">'Country:'</span><span class="p">,</span> <span class="s1">'Observations:'</span><span class="p">]</span>
     <span class="p">),</span>
     <span class="n">style_function</span> <span class="o">=</span> <span class="k">lambda</span> <span class="n">feature</span><span class="p">:</span> <span class="p">{</span>
-        <span class="s2">&quot;fillColor&quot;</span><span class="p">:</span> <span class="n">colors</span><span class="p">(</span><span class="n">feature</span><span class="p">[</span><span class="s1">&#39;properties&#39;</span><span class="p">][</span><span class="s1">&#39;GLOBE_Observations&#39;</span><span class="p">]),</span>
-        <span class="s1">&#39;fillOpacity&#39;</span><span class="p">:</span> <span class="mf">0.8</span><span class="p">,</span>
-        <span class="s1">&#39;color&#39;</span><span class="p">:</span> <span class="s1">&#39;grey&#39;</span><span class="p">,</span>
-        <span class="s1">&#39;weight&#39;</span><span class="p">:</span> <span class="mi">1</span>
+        <span class="s2">"fillColor"</span><span class="p">:</span> <span class="n">colors</span><span class="p">(</span><span class="n">feature</span><span class="p">[</span><span class="s1">'properties'</span><span class="p">][</span><span class="s1">'GLOBE_Observations'</span><span class="p">]),</span>
+        <span class="s1">'fillOpacity'</span><span class="p">:</span> <span class="mf">0.8</span><span class="p">,</span>
+        <span class="s1">'color'</span><span class="p">:</span> <span class="s1">'grey'</span><span class="p">,</span>
+        <span class="s1">'weight'</span><span class="p">:</span> <span class="mi">1</span>
     <span class="p">}</span>
 <span class="p">)</span><span class="o">.</span><span class="n">add_to</span><span class="p">(</span><span class="nb">map</span><span class="p">)</span>
 
@@ -725,7 +762,7 @@ document.write(`
 <p>Like the mosquito data, we’ll load in the GLOBE land cover data directly from the link.</p>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
-<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">land_cover</span> <span class="o">=</span> <span class="n">gpd</span><span class="o">.</span><span class="n">read_file</span><span class="p">(</span><span class="s1">&#39;https://github.com/geo-di-lab/emerge-lessons/raw/refs/heads/main/docs/data/globe_land_cover.zip&#39;</span><span class="p">)</span>
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">land_cover</span> <span class="o">=</span> <span class="n">gpd</span><span class="o">.</span><span class="n">read_file</span><span class="p">(</span><span class="s1">'https://github.com/geo-di-lab/emerge-lessons/raw/refs/heads/main/docs/data/globe_land_cover.zip'</span><span class="p">)</span>
 <span class="n">land_cover</span><span class="o">.</span><span class="n">head</span><span class="p">()</span>
 </pre></div>
 </div>
@@ -743,15 +780,15 @@ document.write(`
 <div class="cell docutils container">
 <div class="cell_input docutils container">
 <div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="c1"># Find the most common MUC for each country</span>
-<span class="n">muc</span> <span class="o">=</span> <span class="n">land_cover</span><span class="o">.</span><span class="n">groupby</span><span class="p">(</span><span class="s1">&#39;CountryCode&#39;</span><span class="p">)[</span><span class="s1">&#39;MucDescription&#39;</span><span class="p">]</span> \
-    <span class="o">.</span><span class="n">apply</span><span class="p">(</span><span class="k">lambda</span> <span class="n">x</span><span class="p">:</span> <span class="n">x</span><span class="o">.</span><span class="n">value_counts</span><span class="p">()</span><span class="o">.</span><span class="n">idxmax</span><span class="p">()</span> <span class="k">if</span> <span class="ow">not</span> <span class="n">x</span><span class="o">.</span><span class="n">value_counts</span><span class="p">()</span><span class="o">.</span><span class="n">empty</span> <span class="k">else</span> <span class="kc">None</span><span class="p">)</span><span class="o">.</span><span class="n">reset_index</span><span class="p">(</span><span class="n">name</span><span class="o">=</span><span class="s1">&#39;MucDescription&#39;</span><span class="p">)</span>
+<span class="n">muc</span> <span class="o">=</span> <span class="n">land_cover</span><span class="o">.</span><span class="n">groupby</span><span class="p">(</span><span class="s1">'CountryCode'</span><span class="p">)[</span><span class="s1">'MucDescription'</span><span class="p">]</span> \
+    <span class="o">.</span><span class="n">apply</span><span class="p">(</span><span class="k">lambda</span> <span class="n">x</span><span class="p">:</span> <span class="n">x</span><span class="o">.</span><span class="n">value_counts</span><span class="p">()</span><span class="o">.</span><span class="n">idxmax</span><span class="p">()</span> <span class="k">if</span> <span class="ow">not</span> <span class="n">x</span><span class="o">.</span><span class="n">value_counts</span><span class="p">()</span><span class="o">.</span><span class="n">empty</span> <span class="k">else</span> <span class="kc">None</span><span class="p">)</span><span class="o">.</span><span class="n">reset_index</span><span class="p">(</span><span class="n">name</span><span class="o">=</span><span class="s1">'MucDescription'</span><span class="p">)</span>
 
 <span class="c1"># Add a column for the number of GLOBE observations with the MUC code</span>
-<span class="n">muc</span><span class="p">[</span><span class="s1">&#39;Count&#39;</span><span class="p">]</span> <span class="o">=</span> <span class="n">land_cover</span><span class="o">.</span><span class="n">groupby</span><span class="p">(</span><span class="s1">&#39;CountryCode&#39;</span><span class="p">)[</span><span class="s1">&#39;MucDescription&#39;</span><span class="p">]</span> \
+<span class="n">muc</span><span class="p">[</span><span class="s1">'Count'</span><span class="p">]</span> <span class="o">=</span> <span class="n">land_cover</span><span class="o">.</span><span class="n">groupby</span><span class="p">(</span><span class="s1">'CountryCode'</span><span class="p">)[</span><span class="s1">'MucDescription'</span><span class="p">]</span> \
     <span class="o">.</span><span class="n">apply</span><span class="p">(</span><span class="k">lambda</span> <span class="n">x</span><span class="p">:</span> <span class="n">x</span><span class="o">.</span><span class="n">value_counts</span><span class="p">()</span><span class="o">.</span><span class="n">max</span><span class="p">())</span><span class="o">.</span><span class="n">values</span>
 
 <span class="c1"># Add a column for the total number of GLOBE observations</span>
-<span class="n">muc</span><span class="p">[</span><span class="s1">&#39;GLOBE_Observations&#39;</span><span class="p">]</span> <span class="o">=</span> <span class="n">land_cover</span><span class="o">.</span><span class="n">groupby</span><span class="p">(</span><span class="s1">&#39;CountryCode&#39;</span><span class="p">)</span><span class="o">.</span><span class="n">size</span><span class="p">()</span><span class="o">.</span><span class="n">values</span>
+<span class="n">muc</span><span class="p">[</span><span class="s1">'GLOBE_Observations'</span><span class="p">]</span> <span class="o">=</span> <span class="n">land_cover</span><span class="o">.</span><span class="n">groupby</span><span class="p">(</span><span class="s1">'CountryCode'</span><span class="p">)</span><span class="o">.</span><span class="n">size</span><span class="p">()</span><span class="o">.</span><span class="n">values</span>
 
 <span class="n">muc</span>
 </pre></div>
@@ -761,14 +798,14 @@ document.write(`
 <div class="cell docutils container">
 <div class="cell_input docutils container">
 <div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="c1"># Add this data to the country boundaries</span>
-<span class="n">muc</span> <span class="o">=</span> <span class="n">countries</span><span class="o">.</span><span class="n">merge</span><span class="p">(</span><span class="n">muc</span><span class="p">,</span> <span class="n">left_on</span><span class="o">=</span><span class="s1">&#39;iso3&#39;</span><span class="p">,</span> <span class="n">right_on</span><span class="o">=</span><span class="s1">&#39;CountryCode&#39;</span><span class="p">,</span> <span class="n">how</span><span class="o">=</span><span class="s1">&#39;left&#39;</span><span class="p">)</span>
+<span class="n">muc</span> <span class="o">=</span> <span class="n">countries</span><span class="o">.</span><span class="n">merge</span><span class="p">(</span><span class="n">muc</span><span class="p">,</span> <span class="n">left_on</span><span class="o">=</span><span class="s1">'iso3'</span><span class="p">,</span> <span class="n">right_on</span><span class="o">=</span><span class="s1">'CountryCode'</span><span class="p">,</span> <span class="n">how</span><span class="o">=</span><span class="s1">'left'</span><span class="p">)</span>
 
 <span class="c1"># Create general categories</span>
-<span class="n">muc_list</span> <span class="o">=</span> <span class="p">[</span><span class="s1">&#39;Barren&#39;</span><span class="p">,</span> <span class="s1">&#39;Closed Forest&#39;</span><span class="p">,</span> <span class="s1">&#39;Cultivated&#39;</span><span class="p">,</span> <span class="s1">&#39;Herbaceous&#39;</span><span class="p">,</span> <span class="s1">&#39;Open Water&#39;</span><span class="p">,</span> <span class="s1">&#39;Trees&#39;</span><span class="p">,</span> <span class="s1">&#39;Urban&#39;</span><span class="p">,</span> <span class="s1">&#39;Wetlands&#39;</span><span class="p">,</span> <span class="s1">&#39;Woodland&#39;</span><span class="p">]</span>
+<span class="n">muc_list</span> <span class="o">=</span> <span class="p">[</span><span class="s1">'Barren'</span><span class="p">,</span> <span class="s1">'Closed Forest'</span><span class="p">,</span> <span class="s1">'Cultivated'</span><span class="p">,</span> <span class="s1">'Herbaceous'</span><span class="p">,</span> <span class="s1">'Open Water'</span><span class="p">,</span> <span class="s1">'Trees'</span><span class="p">,</span> <span class="s1">'Urban'</span><span class="p">,</span> <span class="s1">'Wetlands'</span><span class="p">,</span> <span class="s1">'Woodland'</span><span class="p">]</span>
 
 <span class="c1"># Simplify some names into the categories listed above</span>
 <span class="k">for</span> <span class="n">muc_code</span> <span class="ow">in</span> <span class="n">muc_list</span><span class="p">:</span>
-    <span class="n">muc</span><span class="o">.</span><span class="n">loc</span><span class="p">[</span><span class="n">muc</span><span class="p">[</span><span class="s1">&#39;MucDescription&#39;</span><span class="p">]</span><span class="o">.</span><span class="n">str</span><span class="o">.</span><span class="n">contains</span><span class="p">(</span><span class="n">muc_code</span><span class="p">,</span> <span class="n">na</span><span class="o">=</span><span class="kc">False</span><span class="p">),</span> <span class="s1">&#39;MucDescriptionShort&#39;</span><span class="p">]</span> <span class="o">=</span> <span class="n">muc_code</span>
+    <span class="n">muc</span><span class="o">.</span><span class="n">loc</span><span class="p">[</span><span class="n">muc</span><span class="p">[</span><span class="s1">'MucDescription'</span><span class="p">]</span><span class="o">.</span><span class="n">str</span><span class="o">.</span><span class="n">contains</span><span class="p">(</span><span class="n">muc_code</span><span class="p">,</span> <span class="n">na</span><span class="o">=</span><span class="kc">False</span><span class="p">),</span> <span class="s1">'MucDescriptionShort'</span><span class="p">]</span> <span class="o">=</span> <span class="n">muc_code</span>
 </pre></div>
 </div>
 </div>
@@ -778,11 +815,11 @@ document.write(`
 <div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">fig</span><span class="p">,</span> <span class="n">ax</span> <span class="o">=</span> <span class="n">plt</span><span class="o">.</span><span class="n">subplots</span><span class="p">(</span><span class="n">figsize</span> <span class="o">=</span> <span class="p">(</span><span class="mi">11</span><span class="p">,</span> <span class="mi">5</span><span class="p">))</span>
 
 <span class="c1"># Create a map of the most common MUC codes by country</span>
-<span class="n">muc</span><span class="o">.</span><span class="n">plot</span><span class="p">(</span><span class="n">column</span> <span class="o">=</span> <span class="s1">&#39;MucDescriptionShort&#39;</span><span class="p">,</span> <span class="n">cmap</span> <span class="o">=</span> <span class="s1">&#39;viridis&#39;</span><span class="p">,</span>
+<span class="n">muc</span><span class="o">.</span><span class="n">plot</span><span class="p">(</span><span class="n">column</span> <span class="o">=</span> <span class="s1">'MucDescriptionShort'</span><span class="p">,</span> <span class="n">cmap</span> <span class="o">=</span> <span class="s1">'viridis'</span><span class="p">,</span>
                      <span class="n">legend</span> <span class="o">=</span> <span class="kc">True</span><span class="p">,</span> <span class="n">ax</span> <span class="o">=</span> <span class="n">ax</span><span class="p">,</span>
-                     <span class="n">missing_kwds</span> <span class="o">=</span> <span class="p">{</span><span class="s1">&#39;color&#39;</span><span class="p">:</span> <span class="s1">&#39;lightgrey&#39;</span><span class="p">,</span> <span class="s1">&#39;label&#39;</span><span class="p">:</span> <span class="s1">&#39;No Data&#39;</span><span class="p">},</span>
-                     <span class="n">legend_kwds</span><span class="o">=</span><span class="p">{</span><span class="s1">&#39;loc&#39;</span><span class="p">:</span> <span class="s1">&#39;lower left&#39;</span><span class="p">,</span> <span class="s1">&#39;frameon&#39;</span><span class="p">:</span> <span class="kc">False</span><span class="p">})</span>
-<span class="n">plt</span><span class="o">.</span><span class="n">title</span><span class="p">(</span><span class="s1">&#39;GLOBE Land Cover: Most Common MUC Codes&#39;</span><span class="p">)</span>
+                     <span class="n">missing_kwds</span> <span class="o">=</span> <span class="p">{</span><span class="s1">'color'</span><span class="p">:</span> <span class="s1">'lightgrey'</span><span class="p">,</span> <span class="s1">'label'</span><span class="p">:</span> <span class="s1">'No Data'</span><span class="p">},</span>
+                     <span class="n">legend_kwds</span><span class="o">=</span><span class="p">{</span><span class="s1">'loc'</span><span class="p">:</span> <span class="s1">'lower left'</span><span class="p">,</span> <span class="s1">'frameon'</span><span class="p">:</span> <span class="kc">False</span><span class="p">})</span>
+<span class="n">plt</span><span class="o">.</span><span class="n">title</span><span class="p">(</span><span class="s1">'GLOBE Land Cover: Most Common MUC Codes'</span><span class="p">)</span>
 <span class="n">plt</span><span class="o">.</span><span class="n">show</span><span class="p">()</span>
 </pre></div>
 </div>
@@ -791,7 +828,7 @@ document.write(`
 <p>Notice the gray areas. There were no GLOBE observations recorded for these countries, so we’ll remove these from the dataset to make it easier to visualize the data.</p>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
-<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">muc</span> <span class="o">=</span> <span class="n">muc</span><span class="o">.</span><span class="n">dropna</span><span class="p">(</span><span class="n">subset</span><span class="o">=</span><span class="p">[</span><span class="s1">&#39;GLOBE_Observations&#39;</span><span class="p">])</span>
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">muc</span> <span class="o">=</span> <span class="n">muc</span><span class="o">.</span><span class="n">dropna</span><span class="p">(</span><span class="n">subset</span><span class="o">=</span><span class="p">[</span><span class="s1">'GLOBE_Observations'</span><span class="p">])</span>
 </pre></div>
 </div>
 </div>
@@ -800,15 +837,15 @@ document.write(`
 <div class="cell docutils container">
 <div class="cell_input docutils container">
 <div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="c1"># Get the first observation where all photos were submitted</span>
-<span class="n">entry</span> <span class="o">=</span> <span class="n">land_cover</span><span class="o">.</span><span class="n">dropna</span><span class="p">(</span><span class="n">subset</span><span class="o">=</span><span class="p">[</span><span class="s1">&#39;DownwardPhotoUrl&#39;</span><span class="p">,</span> <span class="s1">&#39;EastPhotoUrl&#39;</span><span class="p">,</span> <span class="s1">&#39;NorthPhotoUrl&#39;</span><span class="p">,</span> <span class="s1">&#39;SouthPhotoUrl&#39;</span><span class="p">,</span> <span class="s1">&#39;WestPhotoUrl&#39;</span><span class="p">,</span> <span class="s1">&#39;UpwardPhotoUrl&#39;</span><span class="p">,</span>
-                            <span class="s1">&#39;Feature1PhotoUrl&#39;</span><span class="p">,</span> <span class="s1">&#39;Feature2PhotoUrl&#39;</span><span class="p">,</span> <span class="s1">&#39;Feature3PhotoUrl&#39;</span><span class="p">,</span> <span class="s1">&#39;Feature4PhotoUrl&#39;</span><span class="p">])</span><span class="o">.</span><span class="n">head</span><span class="p">(</span><span class="mi">1</span><span class="p">)</span>
+<span class="n">entry</span> <span class="o">=</span> <span class="n">land_cover</span><span class="o">.</span><span class="n">dropna</span><span class="p">(</span><span class="n">subset</span><span class="o">=</span><span class="p">[</span><span class="s1">'DownwardPhotoUrl'</span><span class="p">,</span> <span class="s1">'EastPhotoUrl'</span><span class="p">,</span> <span class="s1">'NorthPhotoUrl'</span><span class="p">,</span> <span class="s1">'SouthPhotoUrl'</span><span class="p">,</span> <span class="s1">'WestPhotoUrl'</span><span class="p">,</span> <span class="s1">'UpwardPhotoUrl'</span><span class="p">,</span>
+                            <span class="s1">'Feature1PhotoUrl'</span><span class="p">,</span> <span class="s1">'Feature2PhotoUrl'</span><span class="p">,</span> <span class="s1">'Feature3PhotoUrl'</span><span class="p">,</span> <span class="s1">'Feature4PhotoUrl'</span><span class="p">])</span><span class="o">.</span><span class="n">head</span><span class="p">(</span><span class="mi">1</span><span class="p">)</span>
 
 <span class="n">url_list</span> <span class="o">=</span> <span class="p">[]</span>
 <span class="n">col_list</span> <span class="o">=</span> <span class="p">[]</span>
 
 <span class="k">for</span> <span class="n">col</span> <span class="ow">in</span> <span class="n">entry</span><span class="o">.</span><span class="n">columns</span><span class="p">:</span>
-  <span class="k">if</span> <span class="s1">&#39;Url&#39;</span> <span class="ow">in</span> <span class="n">col</span><span class="p">:</span>
-    <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s1">&#39;</span><span class="si">{</span><span class="n">col</span><span class="si">}</span><span class="s1">: </span><span class="si">{</span><span class="n">entry</span><span class="p">[</span><span class="n">col</span><span class="p">]</span><span class="o">.</span><span class="n">values</span><span class="p">[</span><span class="mi">0</span><span class="p">]</span><span class="si">}</span><span class="s1">&#39;</span><span class="p">)</span>
+  <span class="k">if</span> <span class="s1">'Url'</span> <span class="ow">in</span> <span class="n">col</span><span class="p">:</span>
+    <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s1">'</span><span class="si">{</span><span class="n">col</span><span class="si">}</span><span class="s1">: </span><span class="si">{</span><span class="n">entry</span><span class="p">[</span><span class="n">col</span><span class="p">]</span><span class="o">.</span><span class="n">values</span><span class="p">[</span><span class="mi">0</span><span class="p">]</span><span class="si">}</span><span class="s1">'</span><span class="p">)</span>
     <span class="n">url_list</span><span class="o">.</span><span class="n">append</span><span class="p">(</span><span class="n">entry</span><span class="p">[</span><span class="n">col</span><span class="p">]</span><span class="o">.</span><span class="n">values</span><span class="p">[</span><span class="mi">0</span><span class="p">])</span>
     <span class="n">col_list</span><span class="o">.</span><span class="n">append</span><span class="p">(</span><span class="n">col</span><span class="p">)</span>
 
@@ -830,7 +867,7 @@ document.write(`
     <span class="n">plt</span><span class="o">.</span><span class="n">subplot</span><span class="p">(</span><span class="mi">2</span><span class="p">,</span> <span class="mi">5</span><span class="p">,</span> <span class="n">i</span> <span class="o">+</span> <span class="mi">1</span><span class="p">)</span>
     <span class="n">plt</span><span class="o">.</span><span class="n">imshow</span><span class="p">(</span><span class="n">img</span><span class="p">)</span>
     <span class="n">plt</span><span class="o">.</span><span class="n">title</span><span class="p">(</span><span class="n">title</span><span class="p">)</span>
-    <span class="n">plt</span><span class="o">.</span><span class="n">axis</span><span class="p">(</span><span class="s1">&#39;off&#39;</span><span class="p">)</span>
+    <span class="n">plt</span><span class="o">.</span><span class="n">axis</span><span class="p">(</span><span class="s1">'off'</span><span class="p">)</span>
 
 <span class="n">plt</span><span class="o">.</span><span class="n">tight_layout</span><span class="p">()</span>
 <span class="n">plt</span><span class="o">.</span><span class="n">show</span><span class="p">()</span>
@@ -849,22 +886,22 @@ document.write(`
 </ul>
 <p>In summary, each country’s color on the map will be based on <code class="docutils literal notranslate"><span class="pre">GLOBE_Observations</span></code> and the pop-up should include the country name, number of GLOBE observations, and the most common MUC.</p>
 <p>Feel free to reference the code for making an interactive map of the mosquito observations (which we’ve pasted below). If you get stuck, click <code class="docutils literal notranslate"><span class="pre">Open</span> <span class="pre">for</span> <span class="pre">Answer</span></code> to see one way to create this map!</p>
-<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="nb">map</span> <span class="o">=</span> <span class="n">folium</span><span class="o">.</span><span class="n">Map</span><span class="p">(</span><span class="n">location</span><span class="o">=</span><span class="p">[</span><span class="mi">0</span><span class="p">,</span> <span class="mi">0</span><span class="p">],</span> <span class="n">zoom_start</span><span class="o">=</span><span class="mi">3</span><span class="p">,</span> <span class="n">tiles</span><span class="o">=</span><span class="s2">&quot;CartoDB positron&quot;</span><span class="p">)</span>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="nb">map</span> <span class="o">=</span> <span class="n">folium</span><span class="o">.</span><span class="n">Map</span><span class="p">(</span><span class="n">location</span><span class="o">=</span><span class="p">[</span><span class="mi">0</span><span class="p">,</span> <span class="mi">0</span><span class="p">],</span> <span class="n">zoom_start</span><span class="o">=</span><span class="mi">3</span><span class="p">,</span> <span class="n">tiles</span><span class="o">=</span><span class="s2">"OpenStreetMap"</span><span class="p">)</span>
 
 <span class="c1"># Create interactive map of GLOBE observations by country</span>
 <span class="n">folium</span><span class="o">.</span><span class="n">GeoJson</span><span class="p">(</span>
     <span class="n">geo_data</span> <span class="o">=</span> <span class="n">mosquito_obs</span><span class="o">.</span><span class="n">to_json</span><span class="p">(),</span>
     <span class="n">data</span> <span class="o">=</span> <span class="n">mosquito_obs</span><span class="p">,</span>
-    <span class="n">key_on</span> <span class="o">=</span> <span class="s2">&quot;feature.properties.name&quot;</span><span class="p">,</span>
+    <span class="n">key_on</span> <span class="o">=</span> <span class="s2">"feature.properties.name"</span><span class="p">,</span>
     <span class="n">tooltip</span> <span class="o">=</span> <span class="n">folium</span><span class="o">.</span><span class="n">features</span><span class="o">.</span><span class="n">GeoJsonTooltip</span><span class="p">(</span>
-        <span class="n">fields</span> <span class="o">=</span> <span class="p">[</span><span class="s1">&#39;name&#39;</span><span class="p">,</span> <span class="s1">&#39;GLOBE_Observations&#39;</span><span class="p">],</span>
-        <span class="n">aliases</span> <span class="o">=</span> <span class="p">[</span><span class="s1">&#39;Country:&#39;</span><span class="p">,</span> <span class="s1">&#39;Observations:&#39;</span><span class="p">]</span>
+        <span class="n">fields</span> <span class="o">=</span> <span class="p">[</span><span class="s1">'name'</span><span class="p">,</span> <span class="s1">'GLOBE_Observations'</span><span class="p">],</span>
+        <span class="n">aliases</span> <span class="o">=</span> <span class="p">[</span><span class="s1">'Country:'</span><span class="p">,</span> <span class="s1">'Observations:'</span><span class="p">]</span>
     <span class="p">),</span>
     <span class="n">style_function</span> <span class="o">=</span> <span class="k">lambda</span> <span class="n">feature</span><span class="p">:</span> <span class="p">{</span>
-        <span class="s2">&quot;fillColor&quot;</span><span class="p">:</span> <span class="n">colors</span><span class="p">(</span><span class="n">feature</span><span class="p">[</span><span class="s1">&#39;properties&#39;</span><span class="p">][</span><span class="s1">&#39;GLOBE_Observations&#39;</span><span class="p">]),</span>
-        <span class="s1">&#39;fillOpacity&#39;</span><span class="p">:</span> <span class="mf">0.8</span><span class="p">,</span>
-        <span class="s1">&#39;color&#39;</span><span class="p">:</span> <span class="s1">&#39;grey&#39;</span><span class="p">,</span>
-        <span class="s1">&#39;weight&#39;</span><span class="p">:</span> <span class="mi">1</span>
+        <span class="s2">"fillColor"</span><span class="p">:</span> <span class="n">colors</span><span class="p">(</span><span class="n">feature</span><span class="p">[</span><span class="s1">'properties'</span><span class="p">][</span><span class="s1">'GLOBE_Observations'</span><span class="p">]),</span>
+        <span class="s1">'fillOpacity'</span><span class="p">:</span> <span class="mf">0.8</span><span class="p">,</span>
+        <span class="s1">'color'</span><span class="p">:</span> <span class="s1">'grey'</span><span class="p">,</span>
+        <span class="s1">'weight'</span><span class="p">:</span> <span class="mi">1</span>
     <span class="p">}</span>
 <span class="p">)</span><span class="o">.</span><span class="n">add_to</span><span class="p">(</span><span class="nb">map</span><span class="p">)</span>
 
@@ -873,23 +910,23 @@ document.write(`
 </div>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
-<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="nb">map</span> <span class="o">=</span> <span class="n">folium</span><span class="o">.</span><span class="n">Map</span><span class="p">(</span><span class="n">location</span><span class="o">=</span><span class="p">[</span><span class="mi">0</span><span class="p">,</span> <span class="mi">0</span><span class="p">],</span> <span class="n">zoom_start</span><span class="o">=</span><span class="mi">3</span><span class="p">,</span> <span class="n">tiles</span><span class="o">=</span><span class="s2">&quot;CartoDB positron&quot;</span><span class="p">)</span>
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="nb">map</span> <span class="o">=</span> <span class="n">folium</span><span class="o">.</span><span class="n">Map</span><span class="p">(</span><span class="n">location</span><span class="o">=</span><span class="p">[</span><span class="mi">0</span><span class="p">,</span> <span class="mi">0</span><span class="p">],</span> <span class="n">zoom_start</span><span class="o">=</span><span class="mi">3</span><span class="p">,</span> <span class="n">tiles</span><span class="o">=</span><span class="s2">"OpenStreetMap"</span><span class="p">)</span>
 
 <span class="c1"># Replace ? with your code below</span>
 <span class="n">folium</span><span class="o">.</span><span class="n">GeoJson</span><span class="p">(</span>
     <span class="n">geo_data</span> <span class="o">=</span> <span class="err">?</span><span class="p">,</span>
     <span class="n">data</span> <span class="o">=</span> <span class="err">?</span><span class="p">,</span>
-    <span class="n">key_on</span> <span class="o">=</span> <span class="s2">&quot;feature.properties.name&quot;</span><span class="p">,</span>
+    <span class="n">key_on</span> <span class="o">=</span> <span class="s2">"feature.properties.name"</span><span class="p">,</span>
     <span class="n">tooltip</span> <span class="o">=</span> <span class="n">folium</span><span class="o">.</span><span class="n">features</span><span class="o">.</span><span class="n">GeoJsonTooltip</span><span class="p">(</span>
         <span class="n">fields</span> <span class="o">=</span> <span class="err">?</span><span class="p">,</span>
         <span class="n">aliases</span> <span class="o">=</span> <span class="o">?</span>
     <span class="p">),</span>
 <span class="c1"># Replace ? with your code above</span>
     <span class="n">style_function</span> <span class="o">=</span> <span class="k">lambda</span> <span class="n">feature</span><span class="p">:</span> <span class="p">{</span>
-        <span class="s2">&quot;fillColor&quot;</span><span class="p">:</span> <span class="n">colors</span><span class="p">(</span><span class="n">feature</span><span class="p">[</span><span class="s1">&#39;properties&#39;</span><span class="p">][</span><span class="s1">&#39;GLOBE_Observations&#39;</span><span class="p">]),</span>
-        <span class="s1">&#39;fillOpacity&#39;</span><span class="p">:</span> <span class="mf">0.8</span><span class="p">,</span>
-        <span class="s1">&#39;color&#39;</span><span class="p">:</span> <span class="s1">&#39;grey&#39;</span><span class="p">,</span>
-        <span class="s1">&#39;weight&#39;</span><span class="p">:</span> <span class="mi">1</span>
+        <span class="s2">"fillColor"</span><span class="p">:</span> <span class="n">colors</span><span class="p">(</span><span class="n">feature</span><span class="p">[</span><span class="s1">'properties'</span><span class="p">][</span><span class="s1">'GLOBE_Observations'</span><span class="p">]),</span>
+        <span class="s1">'fillOpacity'</span><span class="p">:</span> <span class="mf">0.8</span><span class="p">,</span>
+        <span class="s1">'color'</span><span class="p">:</span> <span class="s1">'grey'</span><span class="p">,</span>
+        <span class="s1">'weight'</span><span class="p">:</span> <span class="mi">1</span>
     <span class="p">}</span>
 <span class="p">)</span><span class="o">.</span><span class="n">add_to</span><span class="p">(</span><span class="nb">map</span><span class="p">)</span>
 
@@ -903,23 +940,23 @@ document.write(`
 <h3>Answer Below<a class="headerlink" href="#answer-below" title="Link to this heading">#</a></h3>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
-<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="nb">map</span> <span class="o">=</span> <span class="n">folium</span><span class="o">.</span><span class="n">Map</span><span class="p">(</span><span class="n">location</span><span class="o">=</span><span class="p">[</span><span class="mi">0</span><span class="p">,</span> <span class="mi">0</span><span class="p">],</span> <span class="n">zoom_start</span><span class="o">=</span><span class="mi">3</span><span class="p">,</span> <span class="n">tiles</span><span class="o">=</span><span class="s2">&quot;CartoDB positron&quot;</span><span class="p">)</span>
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="nb">map</span> <span class="o">=</span> <span class="n">folium</span><span class="o">.</span><span class="n">Map</span><span class="p">(</span><span class="n">location</span><span class="o">=</span><span class="p">[</span><span class="mi">0</span><span class="p">,</span> <span class="mi">0</span><span class="p">],</span> <span class="n">zoom_start</span><span class="o">=</span><span class="mi">3</span><span class="p">,</span> <span class="n">tiles</span><span class="o">=</span><span class="s2">"OpenStreetMap"</span><span class="p">)</span>
 
 <span class="c1"># Replace ? with your code below</span>
 <span class="n">folium</span><span class="o">.</span><span class="n">GeoJson</span><span class="p">(</span>
     <span class="n">geo_data</span> <span class="o">=</span> <span class="n">muc</span><span class="o">.</span><span class="n">to_json</span><span class="p">(),</span>
     <span class="n">data</span> <span class="o">=</span> <span class="n">muc</span><span class="p">,</span>
-    <span class="n">key_on</span> <span class="o">=</span> <span class="s2">&quot;feature.properties.name&quot;</span><span class="p">,</span>
+    <span class="n">key_on</span> <span class="o">=</span> <span class="s2">"feature.properties.name"</span><span class="p">,</span>
     <span class="n">tooltip</span> <span class="o">=</span> <span class="n">folium</span><span class="o">.</span><span class="n">features</span><span class="o">.</span><span class="n">GeoJsonTooltip</span><span class="p">(</span>
-        <span class="n">fields</span> <span class="o">=</span> <span class="p">[</span><span class="s1">&#39;name&#39;</span><span class="p">,</span> <span class="s1">&#39;GLOBE_Observations&#39;</span><span class="p">,</span> <span class="s1">&#39;MucDescriptionShort&#39;</span><span class="p">],</span>
-        <span class="n">aliases</span> <span class="o">=</span> <span class="p">[</span><span class="s1">&#39;Country:&#39;</span><span class="p">,</span> <span class="s1">&#39;Observations:&#39;</span><span class="p">,</span> <span class="s1">&#39;Most common MUC:&#39;</span><span class="p">]</span>
+        <span class="n">fields</span> <span class="o">=</span> <span class="p">[</span><span class="s1">'name'</span><span class="p">,</span> <span class="s1">'GLOBE_Observations'</span><span class="p">,</span> <span class="s1">'MucDescriptionShort'</span><span class="p">],</span>
+        <span class="n">aliases</span> <span class="o">=</span> <span class="p">[</span><span class="s1">'Country:'</span><span class="p">,</span> <span class="s1">'Observations:'</span><span class="p">,</span> <span class="s1">'Most common MUC:'</span><span class="p">]</span>
     <span class="p">),</span>
 <span class="c1"># Replace ? with your code above</span>
     <span class="n">style_function</span> <span class="o">=</span> <span class="k">lambda</span> <span class="n">feature</span><span class="p">:</span> <span class="p">{</span>
-        <span class="s2">&quot;fillColor&quot;</span><span class="p">:</span> <span class="n">colors</span><span class="p">(</span><span class="n">feature</span><span class="p">[</span><span class="s1">&#39;properties&#39;</span><span class="p">][</span><span class="s1">&#39;GLOBE_Observations&#39;</span><span class="p">]),</span>
-        <span class="s1">&#39;fillOpacity&#39;</span><span class="p">:</span> <span class="mf">0.8</span><span class="p">,</span>
-        <span class="s1">&#39;color&#39;</span><span class="p">:</span> <span class="s1">&#39;grey&#39;</span><span class="p">,</span>
-        <span class="s1">&#39;weight&#39;</span><span class="p">:</span> <span class="mi">1</span>
+        <span class="s2">"fillColor"</span><span class="p">:</span> <span class="n">colors</span><span class="p">(</span><span class="n">feature</span><span class="p">[</span><span class="s1">'properties'</span><span class="p">][</span><span class="s1">'GLOBE_Observations'</span><span class="p">]),</span>
+        <span class="s1">'fillOpacity'</span><span class="p">:</span> <span class="mf">0.8</span><span class="p">,</span>
+        <span class="s1">'color'</span><span class="p">:</span> <span class="s1">'grey'</span><span class="p">,</span>
+        <span class="s1">'weight'</span><span class="p">:</span> <span class="mi">1</span>
     <span class="p">}</span>
 <span class="p">)</span><span class="o">.</span><span class="n">add_to</span><span class="p">(</span><span class="nb">map</span><span class="p">)</span>
 
@@ -936,10 +973,10 @@ document.write(`
 <p>The boundary files from the <a class="reference external" href="https://www.census.gov/geographies/mapping-files/time-series/geo/cartographic-boundary.html">U.S. Census</a>. We will use the same mosquito data as the first part of this code notebook (which comes from GLOBE Observer accessed through <a class="reference external" href="https://www.globe.gov/globe-data/globe-api">the API</a> from <a class="reference external" href="https://geo-di-lab.github.io/emerge-lessons/docs/ch1/lesson6.html">chapter 1 of our digital textbook</a>).</p>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
-<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">state_name</span> <span class="o">=</span> <span class="s2">&quot;Your State Name&quot;</span>
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">state_name</span> <span class="o">=</span> <span class="s2">"Your State Name"</span>
 
 <span class="c1"># For example,</span>
-<span class="c1"># state_name = &quot;Florida&quot;</span>
+<span class="c1"># state_name = "Florida"</span>
 </pre></div>
 </div>
 </div>
@@ -947,13 +984,13 @@ document.write(`
 <div class="cell docutils container">
 <div class="cell_input docutils container">
 <div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="c1"># Load county boundaries</span>
-<span class="n">counties</span> <span class="o">=</span> <span class="n">gpd</span><span class="o">.</span><span class="n">read_file</span><span class="p">(</span><span class="s1">&#39;https://github.com/geo-di-lab/emerge-lessons/raw/refs/heads/main/docs/data/us_counties.zip&#39;</span><span class="p">)</span><span class="o">.</span><span class="n">to_crs</span><span class="p">(</span><span class="s1">&#39;EPSG:4326&#39;</span><span class="p">)</span>
+<span class="n">counties</span> <span class="o">=</span> <span class="n">gpd</span><span class="o">.</span><span class="n">read_file</span><span class="p">(</span><span class="s1">'https://github.com/geo-di-lab/emerge-lessons/raw/refs/heads/main/docs/data/us_counties.zip'</span><span class="p">)</span><span class="o">.</span><span class="n">to_crs</span><span class="p">(</span><span class="s1">'EPSG:4326'</span><span class="p">)</span>
 
 <span class="c1"># Filter to all counties in state</span>
-<span class="n">state_counties</span> <span class="o">=</span> <span class="n">counties</span><span class="o">.</span><span class="n">loc</span><span class="p">[</span><span class="n">counties</span><span class="p">[</span><span class="s1">&#39;STATE_NAME&#39;</span><span class="p">]</span> <span class="o">==</span> <span class="n">state_name</span><span class="p">]</span>
+<span class="n">state_counties</span> <span class="o">=</span> <span class="n">counties</span><span class="o">.</span><span class="n">loc</span><span class="p">[</span><span class="n">counties</span><span class="p">[</span><span class="s1">'STATE_NAME'</span><span class="p">]</span> <span class="o">==</span> <span class="n">state_name</span><span class="p">]</span>
 
 <span class="c1"># Get state boundary by combining the counties together</span>
-<span class="n">state</span> <span class="o">=</span> <span class="n">state_counties</span><span class="p">[[</span><span class="s1">&#39;geometry&#39;</span><span class="p">]]</span><span class="o">.</span><span class="n">dissolve</span><span class="p">()</span>
+<span class="n">state</span> <span class="o">=</span> <span class="n">state_counties</span><span class="p">[[</span><span class="s1">'geometry'</span><span class="p">]]</span><span class="o">.</span><span class="n">dissolve</span><span class="p">()</span>
 
 <span class="n">state</span><span class="o">.</span><span class="n">plot</span><span class="p">()</span>
 </pre></div>
@@ -963,35 +1000,35 @@ document.write(`
 <div class="cell docutils container">
 <div class="cell_input docutils container">
 <div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="c1"># Create empty map zoomed to the state</span>
-<span class="nb">map</span> <span class="o">=</span> <span class="n">folium</span><span class="o">.</span><span class="n">Map</span><span class="p">(</span><span class="n">tiles</span><span class="o">=</span><span class="s2">&quot;Cartodb dark_matter&quot;</span><span class="p">)</span>
+<span class="nb">map</span> <span class="o">=</span> <span class="n">folium</span><span class="o">.</span><span class="n">Map</span><span class="p">(</span><span class="n">tiles</span><span class="o">=</span><span class="s2">"OpenStreetMap"</span><span class="p">)</span>
 
 <span class="c1"># Get all GLOBE mosquito data within the state</span>
-<span class="n">mosquito_state</span> <span class="o">=</span> <span class="n">gpd</span><span class="o">.</span><span class="n">sjoin</span><span class="p">(</span><span class="n">mosquito</span><span class="p">,</span> <span class="n">state</span><span class="p">,</span> <span class="n">how</span><span class="o">=</span><span class="s2">&quot;inner&quot;</span><span class="p">,</span> <span class="n">predicate</span><span class="o">=</span><span class="s1">&#39;intersects&#39;</span><span class="p">)</span> \
-          <span class="o">.</span><span class="n">drop</span><span class="p">(</span><span class="n">columns</span><span class="o">=</span><span class="p">[</span><span class="s1">&#39;index_right&#39;</span><span class="p">])</span> \
+<span class="n">mosquito_state</span> <span class="o">=</span> <span class="n">gpd</span><span class="o">.</span><span class="n">sjoin</span><span class="p">(</span><span class="n">mosquito</span><span class="p">,</span> <span class="n">state</span><span class="p">,</span> <span class="n">how</span><span class="o">=</span><span class="s2">"inner"</span><span class="p">,</span> <span class="n">predicate</span><span class="o">=</span><span class="s1">'intersects'</span><span class="p">)</span> \
+          <span class="o">.</span><span class="n">drop</span><span class="p">(</span><span class="n">columns</span><span class="o">=</span><span class="p">[</span><span class="s1">'index_right'</span><span class="p">])</span> \
           <span class="o">.</span><span class="n">reset_index</span><span class="p">(</span><span class="n">drop</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
 
 <span class="c1"># Add county boundaries to the map</span>
 <span class="n">folium</span><span class="o">.</span><span class="n">GeoJson</span><span class="p">(</span>
     <span class="n">state_counties</span><span class="o">.</span><span class="n">to_json</span><span class="p">(),</span>
-    <span class="n">name</span><span class="o">=</span><span class="s1">&#39;County Boundaries&#39;</span><span class="p">,</span>
-    <span class="n">tooltip</span><span class="o">=</span><span class="n">folium</span><span class="o">.</span><span class="n">features</span><span class="o">.</span><span class="n">GeoJsonTooltip</span><span class="p">(</span><span class="n">fields</span><span class="o">=</span><span class="p">[</span><span class="s1">&#39;NAMELSAD&#39;</span><span class="p">],</span> <span class="n">aliases</span><span class="o">=</span><span class="p">[</span><span class="s1">&#39;County:&#39;</span><span class="p">]),</span>
+    <span class="n">name</span><span class="o">=</span><span class="s1">'County Boundaries'</span><span class="p">,</span>
+    <span class="n">tooltip</span><span class="o">=</span><span class="n">folium</span><span class="o">.</span><span class="n">features</span><span class="o">.</span><span class="n">GeoJsonTooltip</span><span class="p">(</span><span class="n">fields</span><span class="o">=</span><span class="p">[</span><span class="s1">'NAMELSAD'</span><span class="p">],</span> <span class="n">aliases</span><span class="o">=</span><span class="p">[</span><span class="s1">'County:'</span><span class="p">]),</span>
     <span class="n">style_function</span><span class="o">=</span><span class="k">lambda</span> <span class="n">feature</span><span class="p">:</span> <span class="p">{</span>
-        <span class="s1">&#39;fillColor&#39;</span><span class="p">:</span> <span class="s1">&#39;transparent&#39;</span><span class="p">,</span>
-        <span class="s1">&#39;color&#39;</span><span class="p">:</span> <span class="s1">&#39;grey&#39;</span><span class="p">,</span>
-        <span class="s1">&#39;weight&#39;</span><span class="p">:</span> <span class="mi">1</span>
+        <span class="s1">'fillColor'</span><span class="p">:</span> <span class="s1">'transparent'</span><span class="p">,</span>
+        <span class="s1">'color'</span><span class="p">:</span> <span class="s1">'grey'</span><span class="p">,</span>
+        <span class="s1">'weight'</span><span class="p">:</span> <span class="mi">1</span>
     <span class="p">}</span>
 <span class="p">)</span><span class="o">.</span><span class="n">add_to</span><span class="p">(</span><span class="nb">map</span><span class="p">)</span>
 
 <span class="c1"># Add each point as a green circle on the map</span>
 <span class="k">for</span> <span class="n">idx</span><span class="p">,</span> <span class="n">row</span> <span class="ow">in</span> <span class="n">mosquito_state</span><span class="o">.</span><span class="n">iterrows</span><span class="p">():</span>
-    <span class="n">popup_content</span> <span class="o">=</span> <span class="sa">f</span><span class="s2">&quot;&lt;b&gt;Date:&lt;/b&gt; </span><span class="si">{</span><span class="n">row</span><span class="p">[</span><span class="s1">&#39;MeasuredDate&#39;</span><span class="p">]</span><span class="si">}</span><span class="s2">&lt;br&gt;&lt;b&gt;Water Source:&lt;/b&gt; </span><span class="si">{</span><span class="n">row</span><span class="p">[</span><span class="s1">&#39;WaterSourceType&#39;</span><span class="p">]</span><span class="si">}</span><span class="s2">&lt;br&gt;&lt;b&gt;Longitude:&lt;/b&gt; </span><span class="si">{</span><span class="n">row</span><span class="p">[</span><span class="s1">&#39;MeasurementLongitude&#39;</span><span class="p">]</span><span class="si">}</span><span class="s2">&lt;br&gt;&lt;b&gt;Latitude:&lt;/b&gt; </span><span class="si">{</span><span class="n">row</span><span class="p">[</span><span class="s1">&#39;MeasurementLatitude&#39;</span><span class="p">]</span><span class="si">}</span><span class="s2">&quot;</span>
+    <span class="n">popup_content</span> <span class="o">=</span> <span class="sa">f</span><span class="s2">"&lt;b&gt;Date:&lt;/b&gt; </span><span class="si">{</span><span class="n">row</span><span class="p">[</span><span class="s1">'MeasuredDate'</span><span class="p">]</span><span class="si">}</span><span class="s2">&lt;br&gt;&lt;b&gt;Water Source:&lt;/b&gt; </span><span class="si">{</span><span class="n">row</span><span class="p">[</span><span class="s1">'WaterSourceType'</span><span class="p">]</span><span class="si">}</span><span class="s2">&lt;br&gt;&lt;b&gt;Longitude:&lt;/b&gt; </span><span class="si">{</span><span class="n">row</span><span class="p">[</span><span class="s1">'MeasurementLongitude'</span><span class="p">]</span><span class="si">}</span><span class="s2">&lt;br&gt;&lt;b&gt;Latitude:&lt;/b&gt; </span><span class="si">{</span><span class="n">row</span><span class="p">[</span><span class="s1">'MeasurementLatitude'</span><span class="p">]</span><span class="si">}</span><span class="s2">"</span>
     <span class="n">folium</span><span class="o">.</span><span class="n">CircleMarker</span><span class="p">(</span>
         <span class="n">location</span><span class="o">=</span><span class="p">[</span><span class="n">row</span><span class="o">.</span><span class="n">geometry</span><span class="o">.</span><span class="n">y</span><span class="p">,</span> <span class="n">row</span><span class="o">.</span><span class="n">geometry</span><span class="o">.</span><span class="n">x</span><span class="p">],</span>
         <span class="n">popup</span><span class="o">=</span><span class="n">folium</span><span class="o">.</span><span class="n">Popup</span><span class="p">(</span><span class="n">popup_content</span><span class="p">,</span> <span class="n">max_width</span><span class="o">=</span><span class="mi">300</span><span class="p">),</span>
         <span class="n">radius</span><span class="o">=</span><span class="mi">6</span><span class="p">,</span>
-        <span class="n">color</span><span class="o">=</span><span class="s1">&#39;black&#39;</span><span class="p">,</span>
+        <span class="n">color</span><span class="o">=</span><span class="s1">'black'</span><span class="p">,</span>
         <span class="n">weight</span><span class="o">=</span><span class="mi">1</span><span class="p">,</span>
-        <span class="n">fillColor</span><span class="o">=</span><span class="s1">&#39;lightgreen&#39;</span><span class="p">,</span>
+        <span class="n">fillColor</span><span class="o">=</span><span class="s1">'lightgreen'</span><span class="p">,</span>
         <span class="n">fillOpacity</span><span class="o">=</span><span class="mf">0.5</span>
     <span class="p">)</span><span class="o">.</span><span class="n">add_to</span><span class="p">(</span><span class="nb">map</span><span class="p">)</span>
 
@@ -1012,12 +1049,12 @@ document.write(`
 <p>See if there are any points in your county! If not, find a nearby county that has points. Enter the name of your chosen county below:</p>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
-<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">county_name</span> <span class="o">=</span> <span class="s2">&quot;Your County Name&quot;</span>
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">county_name</span> <span class="o">=</span> <span class="s2">"Your County Name"</span>
 
-<span class="c1"># Make sure it ends in the word &quot;County&quot;</span>
+<span class="c1"># Make sure it ends in the word "County"</span>
 
 <span class="c1"># For example,</span>
-<span class="c1"># county_name = &quot;Broward County&quot;</span>
+<span class="c1"># county_name = "Broward County"</span>
 </pre></div>
 </div>
 </div>
@@ -1028,23 +1065,23 @@ document.write(`
 <p>Get the specific outline of your county:</p>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
-<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">county</span> <span class="o">=</span> <span class="n">state_counties</span><span class="o">.</span><span class="n">loc</span><span class="p">[</span><span class="n">counties</span><span class="p">[</span><span class="s1">&#39;NAMELSAD&#39;</span><span class="p">]</span> <span class="o">==</span> <span class="n">county_name</span><span class="p">]</span>
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">county</span> <span class="o">=</span> <span class="n">state_counties</span><span class="o">.</span><span class="n">loc</span><span class="p">[</span><span class="n">counties</span><span class="p">[</span><span class="s1">'NAMELSAD'</span><span class="p">]</span> <span class="o">==</span> <span class="n">county_name</span><span class="p">]</span>
 <span class="n">county</span><span class="o">.</span><span class="n">plot</span><span class="p">()</span>
 </pre></div>
 </div>
 </div>
 </div>
-<p>Now, we use those boundaries to filter for all GLOBE points within your county, from 2018 to 2024.</p>
+<p>Now, we use those boundaries to filter for all GLOBE points within your county, from 2017 to 2026.</p>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
-<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">data_county</span> <span class="o">=</span> <span class="n">mosquito</span><span class="o">.</span><span class="n">sjoin</span><span class="p">(</span><span class="n">county</span><span class="p">,</span> <span class="n">how</span><span class="o">=</span><span class="s2">&quot;inner&quot;</span><span class="p">,</span> <span class="n">predicate</span><span class="o">=</span><span class="s2">&quot;within&quot;</span><span class="p">)</span>
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">data_county</span> <span class="o">=</span> <span class="n">mosquito</span><span class="o">.</span><span class="n">sjoin</span><span class="p">(</span><span class="n">county</span><span class="p">,</span> <span class="n">how</span><span class="o">=</span><span class="s2">"inner"</span><span class="p">,</span> <span class="n">predicate</span><span class="o">=</span><span class="s2">"within"</span><span class="p">)</span>
 
 <span class="n">num_total</span> <span class="o">=</span> <span class="nb">len</span><span class="p">(</span><span class="n">data_county</span><span class="p">)</span>
 
-<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">&quot;There were </span><span class="si">{</span><span class="n">num_total</span><span class="si">}</span><span class="s2"> GLOBE points recorded within </span><span class="si">{</span><span class="n">county_name</span><span class="si">}</span><span class="s2"> from 2018-2024 by community scientists.&quot;</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"There were </span><span class="si">{</span><span class="n">num_total</span><span class="si">}</span><span class="s2"> GLOBE points recorded within </span><span class="si">{</span><span class="n">county_name</span><span class="si">}</span><span class="s2"> from 2017 to 2026 by community scientists."</span><span class="p">)</span>
 
-<span class="n">num_eliminated</span> <span class="o">=</span> <span class="nb">len</span><span class="p">(</span><span class="n">data_county</span><span class="p">[</span><span class="n">data_county</span><span class="p">[</span><span class="s1">&#39;BreedingGroundEliminated&#39;</span><span class="p">]</span> <span class="o">==</span> <span class="s1">&#39;true&#39;</span><span class="p">])</span>
-<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">&quot;Of those points, </span><span class="si">{</span><span class="n">num_eliminated</span><span class="si">}</span><span class="s2"> (</span><span class="si">{</span><span class="nb">round</span><span class="p">(</span><span class="n">num_eliminated</span><span class="w"> </span><span class="o">*</span><span class="w"> </span><span class="mi">100</span><span class="w"> </span><span class="o">/</span><span class="w"> </span><span class="n">num_total</span><span class="p">)</span><span class="si">}</span><span class="s2">%) were successfully mitigated by the community scientists, which reduces the risk for mosquitoes inhabiting that location in the future.&quot;</span><span class="p">)</span>
+<span class="n">num_eliminated</span> <span class="o">=</span> <span class="nb">len</span><span class="p">(</span><span class="n">data_county</span><span class="p">[</span><span class="n">data_county</span><span class="p">[</span><span class="s1">'BreedingGroundEliminated'</span><span class="p">]</span> <span class="o">==</span> <span class="s1">'true'</span><span class="p">])</span>
+<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"Of those points, </span><span class="si">{</span><span class="n">num_eliminated</span><span class="si">}</span><span class="s2"> (</span><span class="si">{</span><span class="nb">round</span><span class="p">(</span><span class="n">num_eliminated</span><span class="w"> </span><span class="o">*</span><span class="w"> </span><span class="mi">100</span><span class="w"> </span><span class="o">/</span><span class="w"> </span><span class="n">num_total</span><span class="p">)</span><span class="si">}</span><span class="s2">%) were successfully mitigated by the community scientists, which reduces the risk for mosquitoes inhabiting that location in the future."</span><span class="p">)</span>
 </pre></div>
 </div>
 </div>
@@ -1061,13 +1098,13 @@ document.write(`
 <div class="cell docutils container">
 <div class="cell_input docutils container">
 <div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="c1"># Add a new column for year</span>
-<span class="n">data_county</span><span class="p">[</span><span class="s1">&#39;MeasuredYear&#39;</span><span class="p">]</span> <span class="o">=</span> <span class="n">data_county</span><span class="p">[</span><span class="s1">&#39;MeasuredAt&#39;</span><span class="p">]</span><span class="o">.</span><span class="n">dt</span><span class="o">.</span><span class="n">year</span>
+<span class="n">data_county</span><span class="p">[</span><span class="s1">'MeasuredYear'</span><span class="p">]</span> <span class="o">=</span> <span class="n">data_county</span><span class="p">[</span><span class="s1">'MeasuredAt'</span><span class="p">]</span><span class="o">.</span><span class="n">dt</span><span class="o">.</span><span class="n">year</span>
 
 <span class="c1"># Make histogram of mosquito sightings each year</span>
-<span class="n">years</span> <span class="o">=</span> <span class="n">data_county</span><span class="p">[[</span><span class="s1">&#39;SiteId&#39;</span><span class="p">,</span> <span class="s1">&#39;MeasuredYear&#39;</span><span class="p">]]</span><span class="o">.</span><span class="n">groupby</span><span class="p">(</span><span class="s1">&#39;MeasuredYear&#39;</span><span class="p">,</span> <span class="n">as_index</span><span class="o">=</span><span class="kc">False</span><span class="p">)</span><span class="o">.</span><span class="n">count</span><span class="p">()</span>
-<span class="n">plt</span><span class="o">.</span><span class="n">bar</span><span class="p">(</span><span class="n">years</span><span class="p">[</span><span class="s1">&#39;MeasuredYear&#39;</span><span class="p">],</span> <span class="n">years</span><span class="p">[</span><span class="s1">&#39;SiteId&#39;</span><span class="p">])</span>
-<span class="n">plt</span><span class="o">.</span><span class="n">title</span><span class="p">(</span><span class="s2">&quot;Mosquito Sightings by Year&quot;</span><span class="p">,</span> <span class="n">loc</span> <span class="o">=</span> <span class="s1">&#39;left&#39;</span><span class="p">)</span>
-<span class="n">plt</span><span class="o">.</span><span class="n">title</span><span class="p">(</span><span class="n">county_name</span><span class="p">,</span> <span class="n">loc</span> <span class="o">=</span> <span class="s1">&#39;right&#39;</span><span class="p">)</span>
+<span class="n">years</span> <span class="o">=</span> <span class="n">data_county</span><span class="p">[[</span><span class="s1">'SiteId'</span><span class="p">,</span> <span class="s1">'MeasuredYear'</span><span class="p">]]</span><span class="o">.</span><span class="n">groupby</span><span class="p">(</span><span class="s1">'MeasuredYear'</span><span class="p">,</span> <span class="n">as_index</span><span class="o">=</span><span class="kc">False</span><span class="p">)</span><span class="o">.</span><span class="n">count</span><span class="p">()</span>
+<span class="n">plt</span><span class="o">.</span><span class="n">bar</span><span class="p">(</span><span class="n">years</span><span class="p">[</span><span class="s1">'MeasuredYear'</span><span class="p">],</span> <span class="n">years</span><span class="p">[</span><span class="s1">'SiteId'</span><span class="p">])</span>
+<span class="n">plt</span><span class="o">.</span><span class="n">title</span><span class="p">(</span><span class="s2">"Mosquito Sightings by Year"</span><span class="p">,</span> <span class="n">loc</span> <span class="o">=</span> <span class="s1">'left'</span><span class="p">)</span>
+<span class="n">plt</span><span class="o">.</span><span class="n">title</span><span class="p">(</span><span class="n">county_name</span><span class="p">,</span> <span class="n">loc</span> <span class="o">=</span> <span class="s1">'right'</span><span class="p">)</span>
 <span class="n">plt</span><span class="o">.</span><span class="n">show</span><span class="p">()</span>
 </pre></div>
 </div>
@@ -1077,15 +1114,15 @@ document.write(`
 <div class="cell docutils container">
 <div class="cell_input docutils container">
 <div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="c1"># Get counts of each water source (general)</span>
-<span class="n">types</span> <span class="o">=</span> <span class="n">data_county</span><span class="p">[[</span><span class="s1">&#39;SiteId&#39;</span><span class="p">,</span> <span class="s1">&#39;WaterSourceType&#39;</span><span class="p">]]</span><span class="o">.</span><span class="n">groupby</span><span class="p">(</span><span class="s1">&#39;WaterSourceType&#39;</span><span class="p">,</span> <span class="n">as_index</span><span class="o">=</span><span class="kc">False</span><span class="p">)</span><span class="o">.</span><span class="n">count</span><span class="p">()</span>
+<span class="n">types</span> <span class="o">=</span> <span class="n">data_county</span><span class="p">[[</span><span class="s1">'SiteId'</span><span class="p">,</span> <span class="s1">'WaterSourceType'</span><span class="p">]]</span><span class="o">.</span><span class="n">groupby</span><span class="p">(</span><span class="s1">'WaterSourceType'</span><span class="p">,</span> <span class="n">as_index</span><span class="o">=</span><span class="kc">False</span><span class="p">)</span><span class="o">.</span><span class="n">count</span><span class="p">()</span>
 
 <span class="c1"># Create pie chart</span>
 <span class="n">plt</span><span class="o">.</span><span class="n">figure</span><span class="p">(</span><span class="n">figsize</span><span class="o">=</span><span class="p">(</span><span class="mi">5</span><span class="p">,</span> <span class="mi">5</span><span class="p">))</span>
-<span class="n">patches</span><span class="p">,</span> <span class="n">texts</span> <span class="o">=</span> <span class="n">plt</span><span class="o">.</span><span class="n">pie</span><span class="p">(</span><span class="n">x</span> <span class="o">=</span> <span class="n">types</span><span class="p">[</span><span class="s1">&#39;SiteId&#39;</span><span class="p">],</span>
-                         <span class="n">colors</span> <span class="o">=</span> <span class="n">sns</span><span class="o">.</span><span class="n">color_palette</span><span class="p">(</span><span class="s1">&#39;Set2&#39;</span><span class="p">))</span>
-<span class="n">plt</span><span class="o">.</span><span class="n">title</span><span class="p">(</span><span class="sa">f</span><span class="s2">&quot;GLOBE Mosquito Sightings in </span><span class="si">{</span><span class="n">county_name</span><span class="si">}</span><span class="s2">: Water Source Types (General)&quot;</span><span class="p">)</span>
-<span class="n">plt</span><span class="o">.</span><span class="n">legend</span><span class="p">(</span><span class="n">patches</span><span class="p">,</span> <span class="n">types</span><span class="p">[</span><span class="s1">&#39;WaterSourceType&#39;</span><span class="p">],</span>
-           <span class="n">loc</span> <span class="o">=</span> <span class="s1">&#39;center left&#39;</span><span class="p">,</span> <span class="n">bbox_to_anchor</span><span class="o">=</span><span class="p">(</span><span class="mi">1</span><span class="p">,</span> <span class="mf">0.5</span><span class="p">),</span> <span class="n">frameon</span><span class="o">=</span><span class="kc">False</span><span class="p">)</span>
+<span class="n">patches</span><span class="p">,</span> <span class="n">texts</span> <span class="o">=</span> <span class="n">plt</span><span class="o">.</span><span class="n">pie</span><span class="p">(</span><span class="n">x</span> <span class="o">=</span> <span class="n">types</span><span class="p">[</span><span class="s1">'SiteId'</span><span class="p">],</span>
+                         <span class="n">colors</span> <span class="o">=</span> <span class="n">sns</span><span class="o">.</span><span class="n">color_palette</span><span class="p">(</span><span class="s1">'Set2'</span><span class="p">))</span>
+<span class="n">plt</span><span class="o">.</span><span class="n">title</span><span class="p">(</span><span class="sa">f</span><span class="s2">"GLOBE Mosquito Sightings in </span><span class="si">{</span><span class="n">county_name</span><span class="si">}</span><span class="s2">: Water Source Types (General)"</span><span class="p">)</span>
+<span class="n">plt</span><span class="o">.</span><span class="n">legend</span><span class="p">(</span><span class="n">patches</span><span class="p">,</span> <span class="n">types</span><span class="p">[</span><span class="s1">'WaterSourceType'</span><span class="p">],</span>
+           <span class="n">loc</span> <span class="o">=</span> <span class="s1">'center left'</span><span class="p">,</span> <span class="n">bbox_to_anchor</span><span class="o">=</span><span class="p">(</span><span class="mi">1</span><span class="p">,</span> <span class="mf">0.5</span><span class="p">),</span> <span class="n">frameon</span><span class="o">=</span><span class="kc">False</span><span class="p">)</span>
 <span class="n">plt</span><span class="o">.</span><span class="n">show</span><span class="p">()</span>
 </pre></div>
 </div>
@@ -1094,15 +1131,15 @@ document.write(`
 <div class="cell docutils container">
 <div class="cell_input docutils container">
 <div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="c1"># Get counts of each water source (specific)</span>
-<span class="n">types</span> <span class="o">=</span> <span class="n">data_county</span><span class="p">[[</span><span class="s1">&#39;SiteId&#39;</span><span class="p">,</span> <span class="s1">&#39;WaterSource&#39;</span><span class="p">]]</span><span class="o">.</span><span class="n">groupby</span><span class="p">(</span><span class="s1">&#39;WaterSource&#39;</span><span class="p">,</span> <span class="n">as_index</span><span class="o">=</span><span class="kc">False</span><span class="p">)</span><span class="o">.</span><span class="n">count</span><span class="p">()</span>
+<span class="n">types</span> <span class="o">=</span> <span class="n">data_county</span><span class="p">[[</span><span class="s1">'SiteId'</span><span class="p">,</span> <span class="s1">'WaterSource'</span><span class="p">]]</span><span class="o">.</span><span class="n">groupby</span><span class="p">(</span><span class="s1">'WaterSource'</span><span class="p">,</span> <span class="n">as_index</span><span class="o">=</span><span class="kc">False</span><span class="p">)</span><span class="o">.</span><span class="n">count</span><span class="p">()</span>
 
 <span class="c1"># Create pie chart</span>
 <span class="n">plt</span><span class="o">.</span><span class="n">figure</span><span class="p">(</span><span class="n">figsize</span><span class="o">=</span><span class="p">(</span><span class="mi">5</span><span class="p">,</span> <span class="mi">5</span><span class="p">))</span>
-<span class="n">patches</span><span class="p">,</span> <span class="n">texts</span> <span class="o">=</span> <span class="n">plt</span><span class="o">.</span><span class="n">pie</span><span class="p">(</span><span class="n">x</span> <span class="o">=</span> <span class="n">types</span><span class="p">[</span><span class="s1">&#39;SiteId&#39;</span><span class="p">],</span>
-                         <span class="n">colors</span> <span class="o">=</span> <span class="n">sns</span><span class="o">.</span><span class="n">color_palette</span><span class="p">(</span><span class="s1">&#39;Set2&#39;</span><span class="p">))</span>
-<span class="n">plt</span><span class="o">.</span><span class="n">title</span><span class="p">(</span><span class="sa">f</span><span class="s2">&quot;GLOBE Mosquito Sightings in </span><span class="si">{</span><span class="n">county_name</span><span class="si">}</span><span class="s2">: Water Source Types (Specific)&quot;</span><span class="p">)</span>
-<span class="n">plt</span><span class="o">.</span><span class="n">legend</span><span class="p">(</span><span class="n">patches</span><span class="p">,</span> <span class="n">types</span><span class="p">[</span><span class="s1">&#39;WaterSource&#39;</span><span class="p">],</span>
-           <span class="n">loc</span> <span class="o">=</span> <span class="s1">&#39;center left&#39;</span><span class="p">,</span> <span class="n">bbox_to_anchor</span><span class="o">=</span><span class="p">(</span><span class="mi">1</span><span class="p">,</span> <span class="mf">0.5</span><span class="p">),</span> <span class="n">frameon</span><span class="o">=</span><span class="kc">False</span><span class="p">)</span>
+<span class="n">patches</span><span class="p">,</span> <span class="n">texts</span> <span class="o">=</span> <span class="n">plt</span><span class="o">.</span><span class="n">pie</span><span class="p">(</span><span class="n">x</span> <span class="o">=</span> <span class="n">types</span><span class="p">[</span><span class="s1">'SiteId'</span><span class="p">],</span>
+                         <span class="n">colors</span> <span class="o">=</span> <span class="n">sns</span><span class="o">.</span><span class="n">color_palette</span><span class="p">(</span><span class="s1">'Set2'</span><span class="p">))</span>
+<span class="n">plt</span><span class="o">.</span><span class="n">title</span><span class="p">(</span><span class="sa">f</span><span class="s2">"GLOBE Mosquito Sightings in </span><span class="si">{</span><span class="n">county_name</span><span class="si">}</span><span class="s2">: Water Source Types (Specific)"</span><span class="p">)</span>
+<span class="n">plt</span><span class="o">.</span><span class="n">legend</span><span class="p">(</span><span class="n">patches</span><span class="p">,</span> <span class="n">types</span><span class="p">[</span><span class="s1">'WaterSource'</span><span class="p">],</span>
+           <span class="n">loc</span> <span class="o">=</span> <span class="s1">'center left'</span><span class="p">,</span> <span class="n">bbox_to_anchor</span><span class="o">=</span><span class="p">(</span><span class="mi">1</span><span class="p">,</span> <span class="mf">0.5</span><span class="p">),</span> <span class="n">frameon</span><span class="o">=</span><span class="kc">False</span><span class="p">)</span>
 <span class="n">plt</span><span class="o">.</span><span class="n">show</span><span class="p">()</span>
 </pre></div>
 </div>
@@ -1148,15 +1185,17 @@ document.write(`
             
             
               
-                <div class="bd-sidebar-secondary bd-toc"><div class="sidebar-secondary-items sidebar-secondary__inner">
+                <dialog id="pst-secondary-sidebar-modal"></dialog>
+                <div id="pst-secondary-sidebar" class="bd-sidebar-secondary bd-toc"><div class="sidebar-secondary-items sidebar-secondary__inner">
 
 
-  <div class="sidebar-secondary-item">
-  <div class="page-toc tocsection onthispage">
+  <div class="sidebar-secondary-item"><div
+    id="pst-page-navigation-heading-2"
+    class="page-toc tocsection onthispage">
     <i class="fa-solid fa-list"></i> Contents
   </div>
-  <nav class="bd-toc-nav page-toc">
-    <ul class="visible nav section-nav flex-column">
+  <nav id="pst-page-toc-nav" class="page-toc" aria-labelledby="pst-page-navigation-heading-2">
+    <ul class="pst-show_toc_level nav section-nav flex-column">
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#introduction-to-the-tools">Introduction to the Tools</a></li>
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#mosquitoes-around-the-globe">Mosquitoes Around the GLOBE</a></li>
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#land-cover-around-the-globe">Land Cover Around the GLOBE</a><ul class="nav section-nav flex-column">
@@ -1214,8 +1253,8 @@ By GeoDI Lab
   </div>
   
   <!-- Scripts loaded after <body> so the DOM is not blocked -->
-  <script src="../../_static/scripts/bootstrap.js?digest=dfe6caa3a7d634c4db9b"></script>
-<script src="../../_static/scripts/pydata-sphinx-theme.js?digest=dfe6caa3a7d634c4db9b"></script>
+  <script defer src="../../_static/scripts/bootstrap.js?digest=55c26ed414f5f8a31ebb"></script>
+<script defer src="../../_static/scripts/pydata-sphinx-theme.js?digest=55c26ed414f5f8a31ebb"></script>
 
   <footer class="bd-footer">
   </footer>

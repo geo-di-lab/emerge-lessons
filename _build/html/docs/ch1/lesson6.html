@@ -16,48 +16,52 @@
     document.documentElement.dataset.mode = localStorage.getItem("mode") || "";
     document.documentElement.dataset.theme = localStorage.getItem("theme") || "";
   </script>
+  <!--
+    this give us a css class that will be invisible only if js is disabled
+  -->
+  <noscript>
+    <style>
+      .pst-js-only { display: none !important; }
+
+    </style>
+  </noscript>
   
   <!-- Loaded before other Sphinx assets -->
-  <link href="../../_static/styles/theme.css?digest=dfe6caa3a7d634c4db9b" rel="stylesheet" />
-<link href="../../_static/styles/bootstrap.css?digest=dfe6caa3a7d634c4db9b" rel="stylesheet" />
-<link href="../../_static/styles/pydata-sphinx-theme.css?digest=dfe6caa3a7d634c4db9b" rel="stylesheet" />
-
-  
-  <link href="../../_static/vendor/fontawesome/6.5.2/css/all.min.css?digest=dfe6caa3a7d634c4db9b" rel="stylesheet" />
-  <link rel="preload" as="font" type="font/woff2" crossorigin href="../../_static/vendor/fontawesome/6.5.2/webfonts/fa-solid-900.woff2" />
-<link rel="preload" as="font" type="font/woff2" crossorigin href="../../_static/vendor/fontawesome/6.5.2/webfonts/fa-brands-400.woff2" />
-<link rel="preload" as="font" type="font/woff2" crossorigin href="../../_static/vendor/fontawesome/6.5.2/webfonts/fa-regular-400.woff2" />
+  <link href="../../_static/styles/theme.css?digest=55c26ed414f5f8a31ebb" rel="stylesheet" />
+<link href="../../_static/styles/pydata-sphinx-theme.css?digest=55c26ed414f5f8a31ebb" rel="stylesheet" />
 
     <link rel="stylesheet" type="text/css" href="../../_static/pygments.css?v=03e43079" />
-    <link rel="stylesheet" type="text/css" href="../../_static/styles/sphinx-book-theme.css?v=eba8b062" />
-    <link rel="stylesheet" type="text/css" href="../../_static/togglebutton.css?v=13237357" />
+    <link rel="stylesheet" type="text/css" href="../../_static/styles/sphinx-book-theme.css?v=3c74b3bc" />
+    <link rel="stylesheet" type="text/css" href="../../_static/togglebutton.css?v=9c3e77be" />
     <link rel="stylesheet" type="text/css" href="../../_static/copybutton.css?v=76b2166b" />
-    <link rel="stylesheet" type="text/css" href="../../_static/mystnb.4510f1fc1dee50b3e5859aac5469c37c29e427902b24a333a5f9fcb2f0b3ac41.css" />
+    <link rel="stylesheet" type="text/css" href="../../_static/mystnb.11b39860a7a0cbfd473a3ad8a317855267ff0bd372690045ca344a6b62be495e.css" />
     <link rel="stylesheet" type="text/css" href="../../_static/sphinx-thebe.css?v=4fa983c6" />
-    <link rel="stylesheet" type="text/css" href="../../_static/sphinx-design.min.css?v=95c83b7e" />
+    <link rel="stylesheet" type="text/css" href="../../_static/sphinx-design.min.css?v=6a604523" />
   
+  <!-- So that users can add custom icons -->
+  <script defer src="../../_static/scripts/fontawesome.js?digest=55c26ed414f5f8a31ebb"></script>
   <!-- Pre-loaded scripts that we'll load fully later -->
-  <link rel="preload" as="script" href="../../_static/scripts/bootstrap.js?digest=dfe6caa3a7d634c4db9b" />
-<link rel="preload" as="script" href="../../_static/scripts/pydata-sphinx-theme.js?digest=dfe6caa3a7d634c4db9b" />
-  <script src="../../_static/vendor/fontawesome/6.5.2/js/all.min.js?digest=dfe6caa3a7d634c4db9b"></script>
+  <link rel="preload" as="script" href="../../_static/scripts/bootstrap.js?digest=55c26ed414f5f8a31ebb" />
+<link rel="preload" as="script" href="../../_static/scripts/pydata-sphinx-theme.js?digest=55c26ed414f5f8a31ebb" />
 
     <script src="../../_static/documentation_options.js?v=9eb32ce0"></script>
     <script src="../../_static/doctools.js?v=9a2dae69"></script>
     <script src="../../_static/sphinx_highlight.js?v=dc90522c"></script>
     <script src="../../_static/clipboard.min.js?v=a7894cd8"></script>
     <script src="../../_static/copybutton.js?v=f281be69"></script>
-    <script src="../../_static/scripts/sphinx-book-theme.js?v=887ef09a"></script>
+    <script src="../../_static/scripts/sphinx-book-theme.js?v=fab101a9"></script>
     <script>let toggleHintShow = 'Click to show';</script>
     <script>let toggleHintHide = 'Click to hide';</script>
     <script>let toggleOpenOnPrint = 'true';</script>
-    <script src="../../_static/togglebutton.js?v=4a39c7ea"></script>
+    <script src="../../_static/togglebutton.js?v=b8b12719"></script>
     <script>var togglebuttonSelector = '.toggle, .admonition.dropdown';</script>
-    <script src="../../_static/design-tabs.js?v=f930bc37"></script>
+    <script data-sd-tabs-storage-prefix="sphinx-design-tab-id-" src="../../_static/design-tabs.js?v=fcb327ea"></script>
     <script>const THEBE_JS_URL = "https://unpkg.com/thebe@0.8.2/lib/index.js"; const thebe_selector = ".thebe,.cell"; const thebe_selector_input = "pre"; const thebe_selector_output = ".output, .cell_output"</script>
     <script async="async" src="../../_static/sphinx-thebe.js?v=c100c467"></script>
     <script>var togglebuttonSelector = '.toggle, .admonition.dropdown';</script>
     <script>const THEBE_JS_URL = "https://unpkg.com/thebe@0.8.2/lib/index.js"; const thebe_selector = ".thebe,.cell"; const thebe_selector_input = "pre"; const thebe_selector_output = ".output, .cell_output"</script>
     <script>DOCUMENTATION_OPTIONS.pagename = 'docs/ch1/lesson6';</script>
+    <script>DOCUMENTATION_OPTIONS.search_as_you_type = false;</script>
     <link rel="icon" href="../../_static/GeoDI_Logo.png"/>
     <link rel="index" title="Index" href="../../genindex.html" />
     <link rel="search" title="Search" href="../../search.html" />
@@ -65,34 +69,30 @@
     <link rel="prev" title="Intro to Google Earth Engine" href="lesson5b.html" />
   <meta name="viewport" content="width=device-width, initial-scale=1"/>
   <meta name="docsearch:language" content="en"/>
+  <meta name="docsearch:version" content="" />
+  
+    
+    <script src="../../_static/searchtools.js"></script>
+    <script src="../../_static/language_data.js"></script>
+    <script src="../../searchindex.js"></script>
+  
   </head>
-  
-  
-  <body data-bs-spy="scroll" data-bs-target=".bd-toc-nav" data-offset="180" data-bs-root-margin="0px 0px -60%" data-default-mode="">
-
+  <body data-default-mode="">
   
   
   <div id="pst-skip-link" class="skip-link d-print-none"><a href="#main-content">Skip to main content</a></div>
+
   
   <div id="pst-scroll-pixel-helper"></div>
   
   <button type="button" class="btn rounded-pill" id="pst-back-to-top">
     <i class="fa-solid fa-arrow-up"></i>Back to top</button>
-
   
-  <input type="checkbox"
-          class="sidebar-toggle"
-          id="pst-primary-sidebar-checkbox"/>
-  <label class="overlay overlay-primary" for="pst-primary-sidebar-checkbox"></label>
   
-  <input type="checkbox"
-          class="sidebar-toggle"
-          id="pst-secondary-sidebar-checkbox"/>
-  <label class="overlay overlay-secondary" for="pst-secondary-sidebar-checkbox"></label>
   
-  <div class="search-button__wrapper">
-    <div class="search-button__overlay"></div>
-    <div class="search-button__search-container">
+  
+  <dialog id="pst-search-dialog">
+    
 <form class="bd-search d-flex align-items-center"
       action="../../search.html"
       method="get">
@@ -100,7 +100,6 @@
   <input type="search"
          class="form-control"
          name="q"
-         id="search-input"
          placeholder="Search this book..."
          aria-label="Search this book..."
          autocomplete="off"
@@ -108,15 +107,59 @@
          autocapitalize="off"
          spellcheck="false"/>
   <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd>K</kbd></span>
-</form></div>
-  </div>
+</form>
+  </dialog>
 
   <div class="pst-async-banner-revealer d-none">
   <aside id="bd-header-version-warning" class="d-none d-print-none" aria-label="Version warning"></aside>
 </div>
 
   
-    <header class="bd-header navbar navbar-expand-lg bd-navbar d-print-none">
+    <header id="pst-header" class="bd-header navbar navbar-expand-lg bd-navbar d-print-none">
+<div class="bd-header__inner bd-page-width">
+  <button class="pst-navbar-icon sidebar-toggle primary-toggle" aria-label="Site navigation">
+    <span class="fa-solid fa-bars"></span>
+  </button>
+  
+  
+  <div class="col-lg-9 navbar-header-items">
+    
+    
+    <div class="navbar-header-items__end">
+      
+        <div class="navbar-item navbar-persistent--container">
+          
+
+<button class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">Search</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button>
+        </div>
+      
+      
+    </div>
+    
+  </div>
+  
+  
+    <div class="navbar-persistent--mobile">
+
+<button class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">Search</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button>
+    </div>
+  
+
+  
+    <button class="pst-navbar-icon sidebar-toggle secondary-toggle" aria-label="On this page">
+      <span class="fa-solid fa-outdent"></span>
+    </button>
+  
+</div>
+
     </header>
   
 
@@ -125,7 +168,8 @@
       
       
       
-      <div class="bd-sidebar-primary bd-sidebar">
+      <dialog id="pst-primary-sidebar-modal"></dialog>
+      <div id="pst-primary-sidebar" class="bd-sidebar-primary bd-sidebar">
         
 
   
@@ -155,21 +199,17 @@
     
     
     <img src="../../_static/EMERGE_Landsat.png" class="logo__image only-light" alt="EMERGE Lessons - Home"/>
-    <script>document.write(`<img src="../../_static/EMERGE_Landsat.png" class="logo__image only-dark" alt="EMERGE Lessons - Home"/>`);</script>
+    <img src="../../_static/EMERGE_Landsat.png" class="logo__image only-dark pst-js-only" alt="EMERGE Lessons - Home"/>
   
   
 </a></div>
         <div class="sidebar-primary-item">
 
- <script>
- document.write(`
-   <button class="btn search-button-field search-button__button" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
-    <i class="fa-solid fa-magnifying-glass"></i>
-    <span class="search-button__default-text">Search</span>
-    <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
-   </button>
- `);
- </script></div>
+<button class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">Search</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button></div>
         <div class="sidebar-primary-item"><nav class="bd-links bd-docs-nav" aria-label="Main">
     <div class="bd-toc-item navbar-nav active">
         
@@ -237,9 +277,14 @@
   
   
   <div class="sidebar-primary-items__end sidebar-primary__section">
+      <div class="sidebar-primary-item">
+<div id="ethical-ad-placement"
+      class="flat"
+      data-ea-publisher="readthedocs"
+      data-ea-type="readthedocs-sidebar"
+      data-ea-manual="true">
+</div></div>
   </div>
-  
-  <div id="rtd-footer-container"></div>
 
 
       </div>
@@ -400,7 +445,7 @@
 
 
 <button onclick="toggleFullScreen()"
-  class="btn btn-sm btn-fullscreen-button"
+  class="btn btn-sm btn-fullscreen-button pst-navbar-icon"
   title="Fullscreen mode"
   data-bs-placement="bottom" data-bs-toggle="tooltip"
 >
@@ -414,25 +459,17 @@
 
 
 
-<script>
-document.write(`
-  <button class="btn btn-sm nav-link pst-navbar-icon theme-switch-button" title="light/dark" aria-label="light/dark" data-bs-placement="bottom" data-bs-toggle="tooltip">
-    <i class="theme-switch fa-solid fa-sun fa-lg" data-mode="light"></i>
-    <i class="theme-switch fa-solid fa-moon fa-lg" data-mode="dark"></i>
-    <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg" data-mode="auto"></i>
-  </button>
-`);
-</script>
+<button class="btn btn-sm nav-link pst-navbar-icon theme-switch-button pst-js-only" aria-label="Color mode" data-bs-title="Color mode"  data-bs-placement="bottom" data-bs-toggle="tooltip">
+  <i class="theme-switch fa-solid fa-sun                fa-lg" data-mode="light" title="Light"></i>
+  <i class="theme-switch fa-solid fa-moon               fa-lg" data-mode="dark"  title="Dark"></i>
+  <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg" data-mode="auto"  title="System Settings"></i>
+</button>
 
 
-<script>
-document.write(`
-  <button class="btn btn-sm pst-navbar-icon search-button search-button__button" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+<button class="btn btn-sm pst-navbar-icon search-button search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
     <i class="fa-solid fa-magnifying-glass fa-lg"></i>
-  </button>
-`);
-</script>
-<button class="sidebar-toggle secondary-toggle btn btn-sm" title="Toggle secondary sidebar" data-bs-placement="bottom" data-bs-toggle="tooltip">
+</button>
+<button class="sidebar-toggle secondary-toggle btn btn-sm pst-navbar-icon" title="Toggle secondary sidebar" data-bs-placement="bottom" data-bs-toggle="tooltip">
     <span class="fa-solid fa-list"></span>
 </button>
 </div></div>
@@ -454,7 +491,7 @@ document.write(`
                 <h2> Contents </h2>
             </div>
             <nav aria-label="Page">
-                <ul class="visible nav section-nav flex-column">
+                <ul class="pst-show_toc_level nav section-nav flex-column">
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#mosquito-habitat-mapper">Mosquito Habitat Mapper</a><ul class="nav section-nav flex-column">
 <li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#explore-the-data">Explore the Data</a></li>
 </ul>
@@ -484,14 +521,14 @@ document.write(`
 <div class="cell docutils container">
 <div class="cell_input docutils container">
 <div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="kn">import</span><span class="w"> </span><span class="nn">pandas</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">pd</span>                           <span class="c1"># For working with data</span>
-<span class="n">pd</span><span class="o">.</span><span class="n">set_option</span><span class="p">(</span><span class="s2">&quot;display.max_columns&quot;</span><span class="p">,</span> <span class="kc">None</span><span class="p">)</span>    <span class="c1"># Lets us see all columns of the data instead of just a preview</span>
+<span class="n">pd</span><span class="o">.</span><span class="n">set_option</span><span class="p">(</span><span class="s2">"display.max_columns"</span><span class="p">,</span> <span class="kc">None</span><span class="p">)</span>    <span class="c1"># Lets us see all columns of the data instead of just a preview</span>
 <span class="kn">import</span><span class="w"> </span><span class="nn">geopandas</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">gpd</span>                       <span class="c1"># For working with spatial data</span>
 <span class="kn">import</span><span class="w"> </span><span class="nn">numpy</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">np</span>                            <span class="c1"># For working with numbers</span>
 <span class="kn">import</span><span class="w"> </span><span class="nn">matplotlib.pyplot</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">plt</span>               <span class="c1"># For making graphs</span>
 <span class="kn">from</span><span class="w"> </span><span class="nn">datetime</span><span class="w"> </span><span class="kn">import</span> <span class="n">date</span>                     <span class="c1"># For formatting dates</span>
 <span class="kn">from</span><span class="w"> </span><span class="nn">PIL</span><span class="w"> </span><span class="kn">import</span> <span class="n">Image</span>                         <span class="c1"># For getting and displaying images from links</span>
 <span class="kn">import</span><span class="w"> </span><span class="nn">requests</span>                               <span class="c1"># For getting information from links</span>
-<span class="kn">from</span><span class="w"> </span><span class="nn">io</span><span class="w"> </span><span class="kn">import</span> <span class="n">BytesIO</span>                        <span class="c1"># For working with types of input and output</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">io</span><span class="w"> </span><span class="kn">import</span> <span class="n">BytesIO</span>                        <span class="c1"># For opening downloaded images</span>
 </pre></div>
 </div>
 </div>
@@ -501,7 +538,7 @@ document.write(`
 <p>We’ll read a saved copy of the <a class="reference external" href="https://www.globe.gov/globe-data/globe-api">GLOBE</a> data, stored as a GeoParquet file so that it loads quickly and reliably.</p>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
-<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">url</span> <span class="o">=</span> <span class="s2">&quot;https://github.com/geo-di-lab/geoemerge/raw/refs/heads/main/data/mosquito_habitat_mapper_orig.parquet&quot;</span>
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">url</span> <span class="o">=</span> <span class="s2">"https://github.com/geo-di-lab/geoemerge/raw/refs/heads/main/data/mosquito_habitat_mapper_orig.parquet"</span>
 <span class="n">data</span> <span class="o">=</span> <span class="n">gpd</span><span class="o">.</span><span class="n">read_parquet</span><span class="p">(</span><span class="n">BytesIO</span><span class="p">(</span><span class="n">requests</span><span class="o">.</span><span class="n">get</span><span class="p">(</span><span class="n">url</span><span class="p">)</span><span class="o">.</span><span class="n">content</span><span class="p">))</span>
 </pre></div>
 </div>
@@ -523,7 +560,7 @@ document.write(`
 <li><p>Upload the file to this Google Colab page using the folder icon on the left.</p></li>
 <li><p>Replace the cell above with the name of your file, in quotes like below, and re-run that cell.</p></li>
 </ol>
-<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="n">data</span> <span class="o">=</span> <span class="n">gpd</span><span class="o">.</span><span class="n">read_file</span><span class="p">(</span><span class="s2">&quot;&quot;</span><span class="p">)</span>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="n">data</span> <span class="o">=</span> <span class="n">gpd</span><span class="o">.</span><span class="n">read_file</span><span class="p">(</span><span class="s2">""</span><span class="p">)</span>
 </pre></div>
 </div>
 <p>View the first 10 rows of the data, which are the most recently collected entries submitted to the GLOBE Observer App.</p>
@@ -677,7 +714,7 @@ document.write(`
       <td>GLOBE Observer App</td>
       <td>LarvaeVisibleNo</td>
       <td>null</td>
-      <td>NaN</td>
+      <td>None</td>
       <td>null</td>
       <td>0</td>
       <td>null</td>
@@ -753,7 +790,7 @@ document.write(`
       <td>GLOBE Observer App</td>
       <td>LarvaeVisibleNo</td>
       <td>null</td>
-      <td>NaN</td>
+      <td>None</td>
       <td>null</td>
       <td>0</td>
       <td>null</td>
@@ -867,7 +904,7 @@ document.write(`
       <td>GLOBE Observer App</td>
       <td>LarvaeVisibleYes</td>
       <td>null</td>
-      <td>NaN</td>
+      <td>None</td>
       <td>null</td>
       <td>15</td>
       <td>identify</td>
@@ -982,62 +1019,63 @@ document.write(`
 </div>
 </div>
 <div class="cell_output docutils container">
-<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>&lt;class &#39;geopandas.geodataframe.GeoDataFrame&#39;&gt;
+<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>&lt;class 'geopandas.geodataframe.GeoDataFrame'&gt;
 RangeIndex: 49464 entries, 0 to 49463
 Data columns (total 35 columns):
  #   Column                                         Non-Null Count  Dtype         
 ---  ------                                         --------------  -----         
- 0   countryCode                                    49378 non-null  str           
- 1   countryName                                    49378 non-null  str           
- 2   elevation                                      49464 non-null  str           
- 3   mosquitohabitatmapperAbdomenCloseupPhotoUrls   49464 non-null  str           
- 4   mosquitohabitatmapperBreedingGroundEliminated  49464 non-null  str           
- 5   mosquitohabitatmapperComments                  49464 non-null  str           
- 6   mosquitohabitatmapperDataSource                49464 non-null  str           
- 7   mosquitohabitatmapperExtraData                 49464 non-null  str           
- 8   mosquitohabitatmapperGenus                     49464 non-null  str           
- 9   mosquitohabitatmapperGlobeTeams                18279 non-null  str           
- 10  mosquitohabitatmapperLarvaFullBodyPhotoUrls    49464 non-null  str           
- 11  mosquitohabitatmapperLarvaeCount               49464 non-null  str           
- 12  mosquitohabitatmapperLastIdentifyStage         49464 non-null  str           
- 13  mosquitohabitatmapperLocationAccuracyM         29746 non-null  str           
- 14  mosquitohabitatmapperLocationMethod            29746 non-null  str           
+ 0   countryCode                                    49378 non-null  object        
+ 1   countryName                                    49378 non-null  object        
+ 2   elevation                                      49464 non-null  object        
+ 3   mosquitohabitatmapperAbdomenCloseupPhotoUrls   49464 non-null  object        
+ 4   mosquitohabitatmapperBreedingGroundEliminated  49464 non-null  object        
+ 5   mosquitohabitatmapperComments                  49464 non-null  object        
+ 6   mosquitohabitatmapperDataSource                49464 non-null  object        
+ 7   mosquitohabitatmapperExtraData                 49464 non-null  object        
+ 8   mosquitohabitatmapperGenus                     49464 non-null  object        
+ 9   mosquitohabitatmapperGlobeTeams                18279 non-null  object        
+ 10  mosquitohabitatmapperLarvaFullBodyPhotoUrls    49464 non-null  object        
+ 11  mosquitohabitatmapperLarvaeCount               49464 non-null  object        
+ 12  mosquitohabitatmapperLastIdentifyStage         49464 non-null  object        
+ 13  mosquitohabitatmapperLocationAccuracyM         29746 non-null  object        
+ 14  mosquitohabitatmapperLocationMethod            29746 non-null  object        
  15  mosquitohabitatmapperMeasuredAt                49464 non-null  datetime64[ms]
- 16  mosquitohabitatmapperMeasurementElevation      49447 non-null  str           
- 17  mosquitohabitatmapperMeasurementLatitude       49447 non-null  str           
- 18  mosquitohabitatmapperMeasurementLongitude      49447 non-null  str           
- 19  mosquitohabitatmapperMosquitoAdults            49464 non-null  str           
- 20  mosquitohabitatmapperMosquitoEggCount          49464 non-null  str           
- 21  mosquitohabitatmapperMosquitoEggs              49464 non-null  str           
- 22  mosquitohabitatmapperMosquitoHabitatMapperId   49464 non-null  str           
- 23  mosquitohabitatmapperMosquitoPupae             49464 non-null  str           
- 24  mosquitohabitatmapperSpecies                   49464 non-null  str           
- 25  mosquitohabitatmapperUserid                    49464 non-null  str           
- 26  mosquitohabitatmapperWaterSource               49464 non-null  str           
- 27  mosquitohabitatmapperWaterSourcePhotoUrls      49464 non-null  str           
- 28  mosquitohabitatmapperWaterSourceType           49464 non-null  str           
- 29  organizationId                                 49464 non-null  str           
- 30  organizationName                               49378 non-null  str           
- 31  protocol                                       49464 non-null  str           
- 32  siteId                                         49464 non-null  str           
- 33  siteName                                       49464 non-null  str           
+ 16  mosquitohabitatmapperMeasurementElevation      49447 non-null  object        
+ 17  mosquitohabitatmapperMeasurementLatitude       49447 non-null  object        
+ 18  mosquitohabitatmapperMeasurementLongitude      49447 non-null  object        
+ 19  mosquitohabitatmapperMosquitoAdults            49464 non-null  object        
+ 20  mosquitohabitatmapperMosquitoEggCount          49464 non-null  object        
+ 21  mosquitohabitatmapperMosquitoEggs              49464 non-null  object        
+ 22  mosquitohabitatmapperMosquitoHabitatMapperId   49464 non-null  object        
+ 23  mosquitohabitatmapperMosquitoPupae             49464 non-null  object        
+ 24  mosquitohabitatmapperSpecies                   49464 non-null  object        
+ 25  mosquitohabitatmapperUserid                    49464 non-null  object        
+ 26  mosquitohabitatmapperWaterSource               49464 non-null  object        
+ 27  mosquitohabitatmapperWaterSourcePhotoUrls      49464 non-null  object        
+ 28  mosquitohabitatmapperWaterSourceType           49464 non-null  object        
+ 29  organizationId                                 49464 non-null  object        
+ 30  organizationName                               49378 non-null  object        
+ 31  protocol                                       49464 non-null  object        
+ 32  siteId                                         49464 non-null  object        
+ 33  siteName                                       49464 non-null  object        
  34  geometry                                       49464 non-null  geometry      
-dtypes: datetime64[ms](1), geometry(1), str(33)
-memory usage: 30.5 MB
+dtypes: datetime64[ms](1), geometry(1), object(33)
+memory usage: 13.2+ MB
 </pre></div>
 </div>
 </div>
 </div>
 <p>We see information about each column, how many non-null rows there are (non-null means not missing), and the type (a dtype of “object” means it is text). We see that we also have a <code class="docutils literal notranslate"><span class="pre">datetime</span></code> column, which would be great for analyzing the data over time. The <code class="docutils literal notranslate"><span class="pre">geometry</span></code> column gives us information about where the citizen scientist collected the data about mosquitoes.</p>
 <p>However, there are some columns that are currently stored as an “object” when we want then to be stored as a “float” (decimal) or “int” (whole number). Also, for some rows, if the value is missing, there is the word “null,” which can be confused as an actual value. We’ll replace this with NAN, which Python reads as empty rather than an object.</p>
-<p>Note: The column ‘mosquitohabitatmapperLarvaeCount’ stores numbers in addition to ranges like 1-25. However, we need to simplify these ranges to a single number to make them easier to store in the dataset and more consistent. So, if there is a range, we will replace it with the lower value of the range.</p>
+<p>Note: The column ‘mosquitohabitatmapperLarvaeCount’ stores numbers in addition to ranges like 1-25. However, we need to simplify these ranges to a single number to make them easier to store in the dataset and more consistent. So, if there is a range, we will replace it with the center value of the range.</p>
+<p>Some counts are also impossible, like a negative number or 999999999 (likely typing errors). We will treat any count below 0 or above 1,000 as missing.</p>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
-<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="c1"># Let&#39;s remove the &quot;mosquitomapper&quot; in front of all the column names to make it easier to see the names</span>
-<span class="n">new_column_names</span> <span class="o">=</span> <span class="n">data</span><span class="o">.</span><span class="n">columns</span><span class="o">.</span><span class="n">str</span><span class="o">.</span><span class="n">replace</span><span class="p">(</span><span class="s2">&quot;mosquitohabitatmapper&quot;</span><span class="p">,</span> <span class="s2">&quot;&quot;</span><span class="p">)</span>
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="c1"># Let's remove the "mosquitohabitatmapper" in front of all the column names to make it easier to see the names</span>
+<span class="n">new_column_names</span> <span class="o">=</span> <span class="n">data</span><span class="o">.</span><span class="n">columns</span><span class="o">.</span><span class="n">str</span><span class="o">.</span><span class="n">replace</span><span class="p">(</span><span class="s2">"mosquitohabitatmapper"</span><span class="p">,</span> <span class="s2">""</span><span class="p">)</span>
 
 <span class="c1"># Make the first letter of each column name capitalized (for consistency) except for geometry</span>
-<span class="n">new_column_names</span> <span class="o">=</span> <span class="p">[</span><span class="n">name</span><span class="p">[</span><span class="mi">0</span><span class="p">]</span><span class="o">.</span><span class="n">upper</span><span class="p">()</span> <span class="o">+</span> <span class="n">name</span><span class="p">[</span><span class="mi">1</span><span class="p">:]</span> <span class="k">if</span> <span class="n">name</span> <span class="o">!=</span> <span class="s1">&#39;geometry&#39;</span> <span class="k">else</span> <span class="n">name</span> <span class="k">for</span> <span class="n">name</span> <span class="ow">in</span> <span class="n">new_column_names</span><span class="p">]</span>
+<span class="n">new_column_names</span> <span class="o">=</span> <span class="p">[</span><span class="n">name</span><span class="p">[</span><span class="mi">0</span><span class="p">]</span><span class="o">.</span><span class="n">upper</span><span class="p">()</span> <span class="o">+</span> <span class="n">name</span><span class="p">[</span><span class="mi">1</span><span class="p">:]</span> <span class="k">if</span> <span class="n">name</span> <span class="o">!=</span> <span class="s1">'geometry'</span> <span class="k">else</span> <span class="n">name</span> <span class="k">for</span> <span class="n">name</span> <span class="ow">in</span> <span class="n">new_column_names</span><span class="p">]</span>
 
 <span class="n">data</span><span class="o">.</span><span class="n">columns</span> <span class="o">=</span> <span class="n">new_column_names</span>
 <span class="n">data</span><span class="o">.</span><span class="n">info</span><span class="p">()</span>
@@ -1045,48 +1083,48 @@ memory usage: 30.5 MB
 </div>
 </div>
 <div class="cell_output docutils container">
-<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>&lt;class &#39;geopandas.geodataframe.GeoDataFrame&#39;&gt;
+<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>&lt;class 'geopandas.geodataframe.GeoDataFrame'&gt;
 RangeIndex: 49464 entries, 0 to 49463
 Data columns (total 35 columns):
  #   Column                    Non-Null Count  Dtype         
 ---  ------                    --------------  -----         
- 0   CountryCode               49378 non-null  str           
- 1   CountryName               49378 non-null  str           
- 2   Elevation                 49464 non-null  str           
- 3   AbdomenCloseupPhotoUrls   49464 non-null  str           
- 4   BreedingGroundEliminated  49464 non-null  str           
- 5   Comments                  49464 non-null  str           
- 6   DataSource                49464 non-null  str           
- 7   ExtraData                 49464 non-null  str           
- 8   Genus                     49464 non-null  str           
- 9   GlobeTeams                18279 non-null  str           
- 10  LarvaFullBodyPhotoUrls    49464 non-null  str           
- 11  LarvaeCount               49464 non-null  str           
- 12  LastIdentifyStage         49464 non-null  str           
- 13  LocationAccuracyM         29746 non-null  str           
- 14  LocationMethod            29746 non-null  str           
+ 0   CountryCode               49378 non-null  object        
+ 1   CountryName               49378 non-null  object        
+ 2   Elevation                 49464 non-null  object        
+ 3   AbdomenCloseupPhotoUrls   49464 non-null  object        
+ 4   BreedingGroundEliminated  49464 non-null  object        
+ 5   Comments                  49464 non-null  object        
+ 6   DataSource                49464 non-null  object        
+ 7   ExtraData                 49464 non-null  object        
+ 8   Genus                     49464 non-null  object        
+ 9   GlobeTeams                18279 non-null  object        
+ 10  LarvaFullBodyPhotoUrls    49464 non-null  object        
+ 11  LarvaeCount               49464 non-null  object        
+ 12  LastIdentifyStage         49464 non-null  object        
+ 13  LocationAccuracyM         29746 non-null  object        
+ 14  LocationMethod            29746 non-null  object        
  15  MeasuredAt                49464 non-null  datetime64[ms]
- 16  MeasurementElevation      49447 non-null  str           
- 17  MeasurementLatitude       49447 non-null  str           
- 18  MeasurementLongitude      49447 non-null  str           
- 19  MosquitoAdults            49464 non-null  str           
- 20  MosquitoEggCount          49464 non-null  str           
- 21  MosquitoEggs              49464 non-null  str           
- 22  MosquitoHabitatMapperId   49464 non-null  str           
- 23  MosquitoPupae             49464 non-null  str           
- 24  Species                   49464 non-null  str           
- 25  Userid                    49464 non-null  str           
- 26  WaterSource               49464 non-null  str           
- 27  WaterSourcePhotoUrls      49464 non-null  str           
- 28  WaterSourceType           49464 non-null  str           
- 29  OrganizationId            49464 non-null  str           
- 30  OrganizationName          49378 non-null  str           
- 31  Protocol                  49464 non-null  str           
- 32  SiteId                    49464 non-null  str           
- 33  SiteName                  49464 non-null  str           
+ 16  MeasurementElevation      49447 non-null  object        
+ 17  MeasurementLatitude       49447 non-null  object        
+ 18  MeasurementLongitude      49447 non-null  object        
+ 19  MosquitoAdults            49464 non-null  object        
+ 20  MosquitoEggCount          49464 non-null  object        
+ 21  MosquitoEggs              49464 non-null  object        
+ 22  MosquitoHabitatMapperId   49464 non-null  object        
+ 23  MosquitoPupae             49464 non-null  object        
+ 24  Species                   49464 non-null  object        
+ 25  Userid                    49464 non-null  object        
+ 26  WaterSource               49464 non-null  object        
+ 27  WaterSourcePhotoUrls      49464 non-null  object        
+ 28  WaterSourceType           49464 non-null  object        
+ 29  OrganizationId            49464 non-null  object        
+ 30  OrganizationName          49378 non-null  object        
+ 31  Protocol                  49464 non-null  object        
+ 32  SiteId                    49464 non-null  object        
+ 33  SiteName                  49464 non-null  object        
  34  geometry                  49464 non-null  geometry      
-dtypes: datetime64[ms](1), geometry(1), str(33)
-memory usage: 30.5 MB
+dtypes: datetime64[ms](1), geometry(1), object(33)
+memory usage: 13.2+ MB
 </pre></div>
 </div>
 </div>
@@ -1094,82 +1132,85 @@ memory usage: 30.5 MB
 <div class="cell docutils container">
 <div class="cell_input docutils container">
 <div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="c1"># Add new column for date, not including the time</span>
-<span class="n">data</span><span class="p">[</span><span class="s1">&#39;MeasuredDate&#39;</span><span class="p">]</span> <span class="o">=</span> <span class="n">data</span><span class="p">[</span><span class="s1">&#39;MeasuredAt&#39;</span><span class="p">]</span><span class="o">.</span><span class="n">dt</span><span class="o">.</span><span class="n">date</span>
+<span class="n">data</span><span class="p">[</span><span class="s1">'MeasuredDate'</span><span class="p">]</span> <span class="o">=</span> <span class="n">data</span><span class="p">[</span><span class="s1">'MeasuredAt'</span><span class="p">]</span><span class="o">.</span><span class="n">dt</span><span class="o">.</span><span class="n">date</span>
 </pre></div>
 </div>
 </div>
 </div>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
-<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="c1"># The LarvaeCount column has some grouped entries like &#39;1-25&#39; that we will replace with the center value</span>
-<span class="n">data</span><span class="p">[</span><span class="s1">&#39;LarvaeCountProcessed&#39;</span><span class="p">]</span> <span class="o">=</span> <span class="n">data</span><span class="p">[</span><span class="s1">&#39;LarvaeCount&#39;</span><span class="p">]</span><span class="o">.</span><span class="n">replace</span><span class="p">({</span>
-    <span class="s1">&#39;1-25&#39;</span><span class="p">:</span> <span class="mi">13</span><span class="p">,</span>
-    <span class="s1">&#39;26-50&#39;</span><span class="p">:</span> <span class="mi">38</span><span class="p">,</span>
-    <span class="s1">&#39;51-100&#39;</span><span class="p">:</span> <span class="mi">76</span><span class="p">,</span>
-    <span class="s1">&#39;more than 100&#39;</span><span class="p">:</span> <span class="mi">100</span><span class="p">,</span>
-    <span class="s1">&#39;null&#39;</span><span class="p">:</span> <span class="n">np</span><span class="o">.</span><span class="n">nan</span>
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="c1"># The LarvaeCount column has some grouped entries like '1-25' that we will replace with the center value</span>
+<span class="n">data</span><span class="p">[</span><span class="s1">'LarvaeCountProcessed'</span><span class="p">]</span> <span class="o">=</span> <span class="n">data</span><span class="p">[</span><span class="s1">'LarvaeCount'</span><span class="p">]</span><span class="o">.</span><span class="n">replace</span><span class="p">({</span>
+    <span class="s1">'1-25'</span><span class="p">:</span> <span class="mi">13</span><span class="p">,</span>
+    <span class="s1">'26-50'</span><span class="p">:</span> <span class="mi">38</span><span class="p">,</span>
+    <span class="s1">'51-100'</span><span class="p">:</span> <span class="mi">76</span><span class="p">,</span>
+    <span class="s1">'more than 100'</span><span class="p">:</span> <span class="mi">100</span><span class="p">,</span>
+    <span class="s1">'null'</span><span class="p">:</span> <span class="n">np</span><span class="o">.</span><span class="n">nan</span>
 <span class="p">})</span>
 
-<span class="c1"># If the LarvaeCount is very long (more than 10 characters), then it is likely an error, so we&#39;ll replace with NAN</span>
-<span class="n">data</span><span class="o">.</span><span class="n">loc</span><span class="p">[</span><span class="n">data</span><span class="p">[</span><span class="s1">&#39;LarvaeCountProcessed&#39;</span><span class="p">]</span><span class="o">.</span><span class="n">str</span><span class="o">.</span><span class="n">len</span><span class="p">()</span> <span class="o">&gt;</span> <span class="mi">10</span><span class="p">,</span> <span class="s1">&#39;LarvaeCountProcessed&#39;</span><span class="p">]</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">nan</span>
+<span class="c1"># If the LarvaeCount is very long (more than 10 characters), then it is likely an error, so we'll replace it with NaN (empty)</span>
+<span class="n">data</span><span class="o">.</span><span class="n">loc</span><span class="p">[</span><span class="n">data</span><span class="p">[</span><span class="s1">'LarvaeCountProcessed'</span><span class="p">]</span><span class="o">.</span><span class="n">str</span><span class="o">.</span><span class="n">len</span><span class="p">()</span> <span class="o">&gt;</span> <span class="mi">10</span><span class="p">,</span> <span class="s1">'LarvaeCountProcessed'</span><span class="p">]</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">nan</span>
 
-<span class="n">numeric_cols</span> <span class="o">=</span> <span class="p">[</span><span class="s1">&#39;LarvaeCountProcessed&#39;</span><span class="p">,</span> <span class="s1">&#39;MeasurementLatitude&#39;</span><span class="p">,</span> <span class="s1">&#39;MeasurementLongitude&#39;</span><span class="p">]</span>
+<span class="n">numeric_cols</span> <span class="o">=</span> <span class="p">[</span><span class="s1">'LarvaeCountProcessed'</span><span class="p">,</span> <span class="s1">'MeasurementLatitude'</span><span class="p">,</span> <span class="s1">'MeasurementLongitude'</span><span class="p">]</span>
 <span class="n">data</span><span class="p">[</span><span class="n">numeric_cols</span><span class="p">]</span> <span class="o">=</span> <span class="n">data</span><span class="p">[</span><span class="n">numeric_cols</span><span class="p">]</span><span class="o">.</span><span class="n">apply</span><span class="p">(</span><span class="n">pd</span><span class="o">.</span><span class="n">to_numeric</span><span class="p">)</span>
 
-<span class="c1"># Drop the MosquitoEggCount column because it is all null</span>
-<span class="n">data</span> <span class="o">=</span> <span class="n">data</span><span class="o">.</span><span class="n">drop</span><span class="p">(</span><span class="n">columns</span><span class="o">=</span><span class="p">[</span><span class="s1">&#39;MosquitoEggCount&#39;</span><span class="p">])</span>
+<span class="c1"># Counts below 0 or above 1,000 are likely typing errors, so we'll replace them with NaN (empty)</span>
+<span class="n">data</span><span class="o">.</span><span class="n">loc</span><span class="p">[</span><span class="o">~</span><span class="n">data</span><span class="p">[</span><span class="s1">'LarvaeCountProcessed'</span><span class="p">]</span><span class="o">.</span><span class="n">between</span><span class="p">(</span><span class="mi">0</span><span class="p">,</span> <span class="mi">1000</span><span class="p">),</span> <span class="s1">'LarvaeCountProcessed'</span><span class="p">]</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">nan</span>
 
-<span class="c1"># Replace the word &#39;null&#39; with NAN to ensure it is stored as an empty value instead of a word</span>
-<span class="n">data</span> <span class="o">=</span> <span class="n">data</span><span class="o">.</span><span class="n">replace</span><span class="p">(</span><span class="s1">&#39;null&#39;</span><span class="p">,</span> <span class="n">np</span><span class="o">.</span><span class="n">nan</span><span class="p">)</span>
+<span class="c1"># Drop the MosquitoEggCount column because it is all null</span>
+<span class="n">data</span> <span class="o">=</span> <span class="n">data</span><span class="o">.</span><span class="n">drop</span><span class="p">(</span><span class="n">columns</span><span class="o">=</span><span class="p">[</span><span class="s1">'MosquitoEggCount'</span><span class="p">])</span>
+
+<span class="c1"># Replace the word 'null' with NaN, so Python sees it as empty instead of as a word</span>
+<span class="n">data</span> <span class="o">=</span> <span class="n">data</span><span class="o">.</span><span class="n">replace</span><span class="p">(</span><span class="s1">'null'</span><span class="p">,</span> <span class="n">np</span><span class="o">.</span><span class="n">nan</span><span class="p">)</span>
 
 <span class="n">data</span><span class="o">.</span><span class="n">info</span><span class="p">()</span>
 </pre></div>
 </div>
 </div>
 <div class="cell_output docutils container">
-<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>&lt;class &#39;geopandas.geodataframe.GeoDataFrame&#39;&gt;
+<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>&lt;class 'geopandas.geodataframe.GeoDataFrame'&gt;
 RangeIndex: 49464 entries, 0 to 49463
 Data columns (total 36 columns):
  #   Column                    Non-Null Count  Dtype         
 ---  ------                    --------------  -----         
- 0   CountryCode               49378 non-null  str           
- 1   CountryName               49378 non-null  str           
- 2   Elevation                 49464 non-null  str           
- 3   AbdomenCloseupPhotoUrls   1005 non-null   str           
- 4   BreedingGroundEliminated  49403 non-null  str           
- 5   Comments                  4725 non-null   str           
- 6   DataSource                49464 non-null  str           
- 7   ExtraData                 17029 non-null  str           
- 8   Genus                     4837 non-null   str           
- 9   GlobeTeams                18279 non-null  str           
- 10  LarvaFullBodyPhotoUrls    9422 non-null   str           
- 11  LarvaeCount               29327 non-null  str           
- 12  LastIdentifyStage         32424 non-null  str           
- 13  LocationAccuracyM         18008 non-null  str           
- 14  LocationMethod            23007 non-null  str           
+ 0   CountryCode               49378 non-null  object        
+ 1   CountryName               49378 non-null  object        
+ 2   Elevation                 49464 non-null  object        
+ 3   AbdomenCloseupPhotoUrls   1005 non-null   object        
+ 4   BreedingGroundEliminated  49403 non-null  object        
+ 5   Comments                  4725 non-null   object        
+ 6   DataSource                49464 non-null  object        
+ 7   ExtraData                 17029 non-null  object        
+ 8   Genus                     4837 non-null   object        
+ 9   GlobeTeams                18279 non-null  object        
+ 10  LarvaFullBodyPhotoUrls    9422 non-null   object        
+ 11  LarvaeCount               29327 non-null  object        
+ 12  LastIdentifyStage         32424 non-null  object        
+ 13  LocationAccuracyM         18008 non-null  object        
+ 14  LocationMethod            23007 non-null  object        
  15  MeasuredAt                49464 non-null  datetime64[ms]
- 16  MeasurementElevation      49447 non-null  str           
+ 16  MeasurementElevation      49447 non-null  object        
  17  MeasurementLatitude       49447 non-null  float64       
  18  MeasurementLongitude      49447 non-null  float64       
- 19  MosquitoAdults            18559 non-null  str           
- 20  MosquitoEggs              18548 non-null  str           
- 21  MosquitoHabitatMapperId   49464 non-null  str           
- 22  MosquitoPupae             46678 non-null  str           
- 23  Species                   1372 non-null   str           
- 24  Userid                    49464 non-null  str           
- 25  WaterSource               49464 non-null  str           
- 26  WaterSourcePhotoUrls      38606 non-null  str           
- 27  WaterSourceType           49464 non-null  str           
- 28  OrganizationId            49378 non-null  str           
- 29  OrganizationName          49378 non-null  str           
- 30  Protocol                  49464 non-null  str           
- 31  SiteId                    49464 non-null  str           
- 32  SiteName                  49464 non-null  str           
+ 19  MosquitoAdults            18559 non-null  object        
+ 20  MosquitoEggs              18548 non-null  object        
+ 21  MosquitoHabitatMapperId   49464 non-null  object        
+ 22  MosquitoPupae             46678 non-null  object        
+ 23  Species                   1372 non-null   object        
+ 24  Userid                    49464 non-null  object        
+ 25  WaterSource               49464 non-null  object        
+ 26  WaterSourcePhotoUrls      38606 non-null  object        
+ 27  WaterSourceType           49464 non-null  object        
+ 28  OrganizationId            49378 non-null  object        
+ 29  OrganizationName          49378 non-null  object        
+ 30  Protocol                  49464 non-null  object        
+ 31  SiteId                    49464 non-null  object        
+ 32  SiteName                  49464 non-null  object        
  33  geometry                  49464 non-null  geometry      
  34  MeasuredDate              49464 non-null  object        
- 35  LarvaeCountProcessed      29324 non-null  float64       
-dtypes: datetime64[ms](1), float64(3), geometry(1), object(1), str(30)
-memory usage: 28.6+ MB
+ 35  LarvaeCountProcessed      29270 non-null  float64       
+dtypes: datetime64[ms](1), float64(3), geometry(1), object(31)
+memory usage: 13.6+ MB
 </pre></div>
 </div>
 </div>
@@ -1177,7 +1218,7 @@ memory usage: 28.6+ MB
 <p>The final data cleaning step we will perform for now is to remove points that have invalid coordinates. Sometimes, the latitude and longitude may be incorrectly reported, placing the point at the middle of the ocean. We want to remove any points that are not on land. To do that, let’s load a publicly-available file of country boundaries. The country boundaries (excluding Antarctica) were downloaded from <a class="reference external" href="https://hub.arcgis.com/datasets/esri::world-countries/explore">ArcGIS Data and Maps</a>.</p>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
-<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">countries</span> <span class="o">=</span> <span class="n">gpd</span><span class="o">.</span><span class="n">read_file</span><span class="p">(</span><span class="s1">&#39;https://github.com/geo-di-lab/emerge-lessons/raw/refs/heads/main/docs/data/world_countries.zip&#39;</span><span class="p">)[[</span><span class="s1">&#39;COUNTRY&#39;</span><span class="p">,</span> <span class="s1">&#39;geometry&#39;</span><span class="p">]]</span><span class="o">.</span><span class="n">to_crs</span><span class="p">(</span><span class="mi">4326</span><span class="p">)</span>
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">countries</span> <span class="o">=</span> <span class="n">gpd</span><span class="o">.</span><span class="n">read_file</span><span class="p">(</span><span class="s1">'https://github.com/geo-di-lab/emerge-lessons/raw/refs/heads/main/docs/data/world_countries.zip'</span><span class="p">)[[</span><span class="s1">'COUNTRY'</span><span class="p">,</span> <span class="s1">'geometry'</span><span class="p">]]</span><span class="o">.</span><span class="n">to_crs</span><span class="p">(</span><span class="mi">4326</span><span class="p">)</span>
 <span class="n">countries</span><span class="o">.</span><span class="n">plot</span><span class="p">()</span>
 </pre></div>
 </div>
@@ -1186,14 +1227,14 @@ memory usage: 28.6+ MB
 <div class="output text_plain highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>&lt;Axes: &gt;
 </pre></div>
 </div>
-<img alt="../../_images/b2784545b8b752eab0372a280a0f115261f08c3d309faf6cf6b01599a183325b.png" src="../../_images/b2784545b8b752eab0372a280a0f115261f08c3d309faf6cf6b01599a183325b.png" />
+<img alt="../../_images/ab76f7d064cacf8a50e317a68fce5061daf166c6b288612654390639b8dda787.png" src="../../_images/ab76f7d064cacf8a50e317a68fce5061daf166c6b288612654390639b8dda787.png" />
 </div>
 </div>
 <p>We will use a <a class="reference external" href="https://geopandas.org/en/stable/docs/reference/api/geopandas.sjoin.html">spatial join</a> (<code class="docutils literal notranslate"><span class="pre">sjoin</span></code>) to get all of the data that “intersects” the countries layer, meaning it is either within or on the boundary of a country.</p>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
-<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">data</span> <span class="o">=</span> <span class="n">gpd</span><span class="o">.</span><span class="n">sjoin</span><span class="p">(</span><span class="n">data</span><span class="p">,</span> <span class="n">countries</span><span class="p">,</span> <span class="n">how</span><span class="o">=</span><span class="s2">&quot;inner&quot;</span><span class="p">,</span> <span class="n">predicate</span><span class="o">=</span><span class="s1">&#39;intersects&#39;</span><span class="p">)</span> \
-          <span class="o">.</span><span class="n">drop</span><span class="p">(</span><span class="n">columns</span><span class="o">=</span><span class="p">[</span><span class="s1">&#39;index_right&#39;</span><span class="p">,</span> <span class="s1">&#39;COUNTRY&#39;</span><span class="p">])</span> \
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">data</span> <span class="o">=</span> <span class="n">gpd</span><span class="o">.</span><span class="n">sjoin</span><span class="p">(</span><span class="n">data</span><span class="p">,</span> <span class="n">countries</span><span class="p">,</span> <span class="n">how</span><span class="o">=</span><span class="s2">"inner"</span><span class="p">,</span> <span class="n">predicate</span><span class="o">=</span><span class="s1">'intersects'</span><span class="p">)</span> \
+          <span class="o">.</span><span class="n">drop</span><span class="p">(</span><span class="n">columns</span><span class="o">=</span><span class="p">[</span><span class="s1">'index_right'</span><span class="p">,</span> <span class="s1">'COUNTRY'</span><span class="p">])</span> \
           <span class="o">.</span><span class="n">reset_index</span><span class="p">(</span><span class="n">drop</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
 </pre></div>
 </div>
@@ -1352,7 +1393,7 @@ memory usage: 28.6+ MB
       <td>GLOBE Observer App</td>
       <td>LarvaeVisibleNo</td>
       <td>NaN</td>
-      <td>NaN</td>
+      <td>None</td>
       <td>NaN</td>
       <td>0</td>
       <td>NaN</td>
@@ -1430,7 +1471,7 @@ memory usage: 28.6+ MB
       <td>GLOBE Observer App</td>
       <td>LarvaeVisibleNo</td>
       <td>NaN</td>
-      <td>NaN</td>
+      <td>None</td>
       <td>NaN</td>
       <td>0</td>
       <td>NaN</td>
@@ -1508,12 +1549,12 @@ memory usage: 28.6+ MB
       <td>GLOBE Observer App</td>
       <td>NaN</td>
       <td>NaN</td>
+      <td>None</td>
       <td>NaN</td>
       <td>NaN</td>
       <td>NaN</td>
-      <td>NaN</td>
-      <td>NaN</td>
-      <td>NaN</td>
+      <td>None</td>
+      <td>None</td>
       <td>2017-05-29 19:08:00</td>
       <td>485.3</td>
       <td>34.124374</td>
@@ -1547,12 +1588,12 @@ memory usage: 28.6+ MB
       <td>GLOBE Observer App</td>
       <td>NaN</td>
       <td>NaN</td>
-      <td>NaN</td>
+      <td>None</td>
       <td>NaN</td>
       <td>0</td>
       <td>identify</td>
-      <td>NaN</td>
-      <td>NaN</td>
+      <td>None</td>
+      <td>None</td>
       <td>2017-05-29 19:12:00</td>
       <td>467.6</td>
       <td>34.123473</td>
@@ -1586,12 +1627,12 @@ memory usage: 28.6+ MB
       <td>GLOBE Observer App</td>
       <td>NaN</td>
       <td>NaN</td>
-      <td>NaN</td>
+      <td>None</td>
       <td>NaN</td>
       <td>0</td>
       <td>identify-siphon-pecten</td>
-      <td>NaN</td>
-      <td>NaN</td>
+      <td>None</td>
+      <td>None</td>
       <td>2017-05-29 19:10:00</td>
       <td>467.6</td>
       <td>34.123473</td>
@@ -1625,12 +1666,12 @@ memory usage: 28.6+ MB
       <td>GLOBE Observer App</td>
       <td>NaN</td>
       <td>NaN</td>
-      <td>NaN</td>
+      <td>None</td>
       <td>NaN</td>
       <td>0</td>
       <td>identify</td>
-      <td>NaN</td>
-      <td>NaN</td>
+      <td>None</td>
+      <td>None</td>
       <td>2017-05-29 20:30:00</td>
       <td>74.5</td>
       <td>38.857788</td>
@@ -1664,12 +1705,12 @@ memory usage: 28.6+ MB
       <td>GLOBE Observer App</td>
       <td>NaN</td>
       <td>Anopheles</td>
-      <td>NaN</td>
+      <td>None</td>
       <td>https://data.globe.gov/system/photos/2017/05/2...</td>
       <td>1-25</td>
       <td>identify-no-siphon</td>
-      <td>NaN</td>
-      <td>NaN</td>
+      <td>None</td>
+      <td>None</td>
       <td>2017-05-29 17:27:00</td>
       <td>572.9</td>
       <td>-23.174382</td>
@@ -1703,36 +1744,36 @@ memory usage: 28.6+ MB
 <p>Let’s make a simple graph showing the number of contributions submitted by citizen scientists over time!</p>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
-<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">data_by_day</span> <span class="o">=</span> <span class="n">data</span><span class="p">[[</span><span class="s1">&#39;SiteId&#39;</span><span class="p">,</span> <span class="s1">&#39;MeasuredDate&#39;</span><span class="p">]]</span><span class="o">.</span><span class="n">groupby</span><span class="p">([</span><span class="s1">&#39;MeasuredDate&#39;</span><span class="p">],</span> <span class="n">as_index</span><span class="o">=</span><span class="kc">False</span><span class="p">)</span><span class="o">.</span><span class="n">count</span><span class="p">()</span>
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">data_by_day</span> <span class="o">=</span> <span class="n">data</span><span class="p">[[</span><span class="s1">'SiteId'</span><span class="p">,</span> <span class="s1">'MeasuredDate'</span><span class="p">]]</span><span class="o">.</span><span class="n">groupby</span><span class="p">([</span><span class="s1">'MeasuredDate'</span><span class="p">],</span> <span class="n">as_index</span><span class="o">=</span><span class="kc">False</span><span class="p">)</span><span class="o">.</span><span class="n">count</span><span class="p">()</span>
 
 <span class="n">plt</span><span class="o">.</span><span class="n">figure</span><span class="p">(</span><span class="n">figsize</span><span class="o">=</span><span class="p">(</span><span class="mi">8</span><span class="p">,</span><span class="mi">4</span><span class="p">))</span>
-<span class="n">plt</span><span class="o">.</span><span class="n">plot</span><span class="p">(</span><span class="n">data_by_day</span><span class="p">[</span><span class="s1">&#39;MeasuredDate&#39;</span><span class="p">],</span> <span class="n">data_by_day</span><span class="p">[</span><span class="s1">&#39;SiteId&#39;</span><span class="p">])</span>
-<span class="n">plt</span><span class="o">.</span><span class="n">xlabel</span><span class="p">(</span><span class="s2">&quot;Date&quot;</span><span class="p">)</span>
-<span class="n">plt</span><span class="o">.</span><span class="n">ylabel</span><span class="p">(</span><span class="s2">&quot;Daily Contribution&quot;</span><span class="p">)</span>
-<span class="n">plt</span><span class="o">.</span><span class="n">title</span><span class="p">(</span><span class="s2">&quot;Daily Mosquito Habitat Mapper Contributions Over Time&quot;</span><span class="p">)</span>
+<span class="n">plt</span><span class="o">.</span><span class="n">plot</span><span class="p">(</span><span class="n">data_by_day</span><span class="p">[</span><span class="s1">'MeasuredDate'</span><span class="p">],</span> <span class="n">data_by_day</span><span class="p">[</span><span class="s1">'SiteId'</span><span class="p">])</span>
+<span class="n">plt</span><span class="o">.</span><span class="n">xlabel</span><span class="p">(</span><span class="s2">"Date"</span><span class="p">)</span>
+<span class="n">plt</span><span class="o">.</span><span class="n">ylabel</span><span class="p">(</span><span class="s2">"Daily Contribution"</span><span class="p">)</span>
+<span class="n">plt</span><span class="o">.</span><span class="n">title</span><span class="p">(</span><span class="s2">"Daily Mosquito Habitat Mapper Contributions Over Time"</span><span class="p">)</span>
 <span class="n">plt</span><span class="o">.</span><span class="n">show</span><span class="p">()</span>
 </pre></div>
 </div>
 </div>
 <div class="cell_output docutils container">
-<img alt="../../_images/e6f8e6386172adff4247e130b1971d208b9f22fa98641fbcbc48a54ac9b73ede.png" src="../../_images/e6f8e6386172adff4247e130b1971d208b9f22fa98641fbcbc48a54ac9b73ede.png" />
+<img alt="../../_images/c38cd5a7d3b3f62a0b7a778ec5900a391b222e5dfe237e6c57681c75de7d855f.png" src="../../_images/c38cd5a7d3b3f62a0b7a778ec5900a391b222e5dfe237e6c57681c75de7d855f.png" />
 </div>
 </div>
 <p>Let’s plot the number of contributions by country:</p>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
-<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">data_by_county</span> <span class="o">=</span> <span class="n">data</span><span class="p">[[</span><span class="s1">&#39;SiteId&#39;</span><span class="p">,</span> <span class="s1">&#39;CountryName&#39;</span><span class="p">]]</span><span class="o">.</span><span class="n">groupby</span><span class="p">([</span><span class="s1">&#39;CountryName&#39;</span><span class="p">],</span> <span class="n">as_index</span><span class="o">=</span><span class="kc">False</span><span class="p">)</span><span class="o">.</span><span class="n">count</span><span class="p">()</span><span class="o">.</span><span class="n">sort_values</span><span class="p">(</span><span class="n">by</span><span class="o">=</span><span class="s1">&#39;SiteId&#39;</span><span class="p">)</span><span class="o">.</span><span class="n">tail</span><span class="p">(</span><span class="mi">10</span><span class="p">)</span>
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">data_by_county</span> <span class="o">=</span> <span class="n">data</span><span class="p">[[</span><span class="s1">'SiteId'</span><span class="p">,</span> <span class="s1">'CountryName'</span><span class="p">]]</span><span class="o">.</span><span class="n">groupby</span><span class="p">([</span><span class="s1">'CountryName'</span><span class="p">],</span> <span class="n">as_index</span><span class="o">=</span><span class="kc">False</span><span class="p">)</span><span class="o">.</span><span class="n">count</span><span class="p">()</span><span class="o">.</span><span class="n">sort_values</span><span class="p">(</span><span class="n">by</span><span class="o">=</span><span class="s1">'SiteId'</span><span class="p">)</span><span class="o">.</span><span class="n">tail</span><span class="p">(</span><span class="mi">10</span><span class="p">)</span>
 
-<span class="n">plt</span><span class="o">.</span><span class="n">barh</span><span class="p">(</span><span class="n">data_by_county</span><span class="p">[</span><span class="s1">&#39;CountryName&#39;</span><span class="p">],</span> <span class="n">data_by_county</span><span class="p">[</span><span class="s1">&#39;SiteId&#39;</span><span class="p">])</span>
-<span class="n">plt</span><span class="o">.</span><span class="n">xlabel</span><span class="p">(</span><span class="s2">&quot;Total Contributions&quot;</span><span class="p">)</span>
-<span class="n">plt</span><span class="o">.</span><span class="n">ylabel</span><span class="p">(</span><span class="s2">&quot;Country&quot;</span><span class="p">)</span>
-<span class="n">plt</span><span class="o">.</span><span class="n">title</span><span class="p">(</span><span class="s2">&quot;Mosquito Mapper Contributions by Country&quot;</span><span class="p">)</span>
+<span class="n">plt</span><span class="o">.</span><span class="n">barh</span><span class="p">(</span><span class="n">data_by_county</span><span class="p">[</span><span class="s1">'CountryName'</span><span class="p">],</span> <span class="n">data_by_county</span><span class="p">[</span><span class="s1">'SiteId'</span><span class="p">])</span>
+<span class="n">plt</span><span class="o">.</span><span class="n">xlabel</span><span class="p">(</span><span class="s2">"Total Contributions"</span><span class="p">)</span>
+<span class="n">plt</span><span class="o">.</span><span class="n">ylabel</span><span class="p">(</span><span class="s2">"Country"</span><span class="p">)</span>
+<span class="n">plt</span><span class="o">.</span><span class="n">title</span><span class="p">(</span><span class="s2">"Mosquito Mapper Contributions by Country"</span><span class="p">)</span>
 <span class="n">plt</span><span class="o">.</span><span class="n">show</span><span class="p">()</span>
 </pre></div>
 </div>
 </div>
 <div class="cell_output docutils container">
-<img alt="../../_images/9805269869023ef57ce36974c80a826096e523cf84ddaf19d7140b6bc447211f.png" src="../../_images/9805269869023ef57ce36974c80a826096e523cf84ddaf19d7140b6bc447211f.png" />
+<img alt="../../_images/d52828b49521b220d7c2eb94b2f4a84a3ba12e215c6037aa266c414dc8a80918.png" src="../../_images/d52828b49521b220d7c2eb94b2f4a84a3ba12e215c6037aa266c414dc8a80918.png" />
 </div>
 </div>
 </section>
@@ -1742,7 +1783,7 @@ memory usage: 28.6+ MB
 <p>Now, we’ll review the Land Cover dataset. We’ll load it in the same way as the Mosquito dataset.</p>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
-<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">url</span> <span class="o">=</span> <span class="s2">&quot;https://github.com/geo-di-lab/geoemerge/raw/refs/heads/main/data/land_covers_orig.parquet&quot;</span>
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">url</span> <span class="o">=</span> <span class="s2">"https://github.com/geo-di-lab/geoemerge/raw/refs/heads/main/data/land_covers_orig.parquet"</span>
 <span class="n">data</span> <span class="o">=</span> <span class="n">gpd</span><span class="o">.</span><span class="n">read_parquet</span><span class="p">(</span><span class="n">BytesIO</span><span class="p">(</span><span class="n">requests</span><span class="o">.</span><span class="n">get</span><span class="p">(</span><span class="n">url</span><span class="p">)</span><span class="o">.</span><span class="n">content</span><span class="p">))</span>
 </pre></div>
 </div>
@@ -1763,7 +1804,7 @@ memory usage: 28.6+ MB
 <li><p>Upload the file to this Google Colab page using the folder icon on the left.</p></li>
 <li><p>Replace the cell above with the name of your file, in quotes like below, and re-run that cell.</p></li>
 </ol>
-<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="n">data</span> <span class="o">=</span> <span class="n">gpd</span><span class="o">.</span><span class="n">read_file</span><span class="p">(</span><span class="s2">&quot;&quot;</span><span class="p">)</span>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="n">data</span> <span class="o">=</span> <span class="n">gpd</span><span class="o">.</span><span class="n">read_file</span><span class="p">(</span><span class="s2">""</span><span class="p">)</span>
 </pre></div>
 </div>
 <p>View a list of the columns in the dataset:</p>
@@ -1774,87 +1815,87 @@ memory usage: 28.6+ MB
 </div>
 </div>
 <div class="cell_output docutils container">
-<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>&lt;class &#39;geopandas.geodataframe.GeoDataFrame&#39;&gt;
+<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>&lt;class 'geopandas.geodataframe.GeoDataFrame'&gt;
 RangeIndex: 67936 entries, 0 to 67935
 Data columns (total 63 columns):
  #   Column                          Non-Null Count  Dtype         
 ---  ------                          --------------  -----         
- 0   countryCode                     67901 non-null  str           
- 1   countryName                     67901 non-null  str           
- 2   elevation                       67936 non-null  str           
- 3   landcoversDataSource            67936 non-null  str           
- 4   landcoversDownwardCaption       67936 non-null  str           
- 5   landcoversDownwardExtraData     67936 non-null  str           
- 6   landcoversDownwardPhotoUrl      67936 non-null  str           
- 7   landcoversDryGround             67936 non-null  str           
- 8   landcoversEastCaption           67936 non-null  str           
- 9   landcoversEastClassifications   67936 non-null  str           
- 10  landcoversEastExtraData         67936 non-null  str           
- 11  landcoversEastPhotoUrl          67936 non-null  str           
- 12  landcoversFeature1Caption       67936 non-null  str           
- 13  landcoversFeature1ExtraData     67936 non-null  str           
- 14  landcoversFeature1PhotoUrl      67936 non-null  str           
- 15  landcoversFeature2Caption       67936 non-null  str           
- 16  landcoversFeature2ExtraData     67936 non-null  str           
- 17  landcoversFeature2PhotoUrl      67936 non-null  str           
- 18  landcoversFeature3Caption       67936 non-null  str           
- 19  landcoversFeature3ExtraData     67936 non-null  str           
- 20  landcoversFeature3PhotoUrl      67936 non-null  str           
- 21  landcoversFeature4Caption       67936 non-null  str           
- 22  landcoversFeature4ExtraData     67936 non-null  str           
- 23  landcoversFeature4PhotoUrl      67936 non-null  str           
- 24  landcoversFieldNotes            67936 non-null  str           
- 25  landcoversGlobeTeams            33819 non-null  str           
- 26  landcoversLandCoverId           67936 non-null  str           
- 27  landcoversLeavesOnTrees         67936 non-null  str           
- 28  landcoversLocationAccuracyM     67936 non-null  str           
- 29  landcoversLocationMethod        67936 non-null  str           
+ 0   countryCode                     67901 non-null  object        
+ 1   countryName                     67901 non-null  object        
+ 2   elevation                       67936 non-null  object        
+ 3   landcoversDataSource            67936 non-null  object        
+ 4   landcoversDownwardCaption       67936 non-null  object        
+ 5   landcoversDownwardExtraData     67936 non-null  object        
+ 6   landcoversDownwardPhotoUrl      67936 non-null  object        
+ 7   landcoversDryGround             67936 non-null  object        
+ 8   landcoversEastCaption           67936 non-null  object        
+ 9   landcoversEastClassifications   67936 non-null  object        
+ 10  landcoversEastExtraData         67936 non-null  object        
+ 11  landcoversEastPhotoUrl          67936 non-null  object        
+ 12  landcoversFeature1Caption       67936 non-null  object        
+ 13  landcoversFeature1ExtraData     67936 non-null  object        
+ 14  landcoversFeature1PhotoUrl      67936 non-null  object        
+ 15  landcoversFeature2Caption       67936 non-null  object        
+ 16  landcoversFeature2ExtraData     67936 non-null  object        
+ 17  landcoversFeature2PhotoUrl      67936 non-null  object        
+ 18  landcoversFeature3Caption       67936 non-null  object        
+ 19  landcoversFeature3ExtraData     67936 non-null  object        
+ 20  landcoversFeature3PhotoUrl      67936 non-null  object        
+ 21  landcoversFeature4Caption       67936 non-null  object        
+ 22  landcoversFeature4ExtraData     67936 non-null  object        
+ 23  landcoversFeature4PhotoUrl      67936 non-null  object        
+ 24  landcoversFieldNotes            67936 non-null  object        
+ 25  landcoversGlobeTeams            33819 non-null  object        
+ 26  landcoversLandCoverId           67936 non-null  object        
+ 27  landcoversLeavesOnTrees         67936 non-null  object        
+ 28  landcoversLocationAccuracyM     67936 non-null  object        
+ 29  landcoversLocationMethod        67936 non-null  object        
  30  landcoversMeasuredAt            67936 non-null  datetime64[ms]
- 31  landcoversMeasurementElevation  59623 non-null  str           
- 32  landcoversMeasurementLatitude   59623 non-null  str           
- 33  landcoversMeasurementLongitude  59623 non-null  str           
- 34  landcoversMucCode               67936 non-null  str           
- 35  landcoversMucDescription        67936 non-null  str           
- 36  landcoversMucDetails            67936 non-null  str           
- 37  landcoversMuddy                 67936 non-null  str           
- 38  landcoversNorthCaption          67936 non-null  str           
- 39  landcoversNorthClassifications  67936 non-null  str           
- 40  landcoversNorthExtraData        67936 non-null  str           
- 41  landcoversNorthPhotoUrl         67936 non-null  str           
- 42  landcoversRainingSnowing        67936 non-null  str           
- 43  landcoversSnowIce               67936 non-null  str           
- 44  landcoversSouthCaption          67936 non-null  str           
- 45  landcoversSouthClassifications  67936 non-null  str           
- 46  landcoversSouthExtraData        67936 non-null  str           
- 47  landcoversSouthPhotoUrl         67936 non-null  str           
- 48  landcoversStandingWater         67936 non-null  str           
- 49  landcoversUpwardCaption         67936 non-null  str           
- 50  landcoversUpwardExtraData       67936 non-null  str           
- 51  landcoversUpwardPhotoUrl        67936 non-null  str           
- 52  landcoversUserid                67936 non-null  str           
- 53  landcoversWestCaption           67936 non-null  str           
- 54  landcoversWestClassifications   67936 non-null  str           
- 55  landcoversWestExtraData         67936 non-null  str           
- 56  landcoversWestPhotoUrl          67936 non-null  str           
- 57  organizationId                  67936 non-null  str           
- 58  organizationName                67902 non-null  str           
- 59  protocol                        67936 non-null  str           
- 60  siteId                          67936 non-null  str           
- 61  siteName                        67936 non-null  str           
+ 31  landcoversMeasurementElevation  59623 non-null  object        
+ 32  landcoversMeasurementLatitude   59623 non-null  object        
+ 33  landcoversMeasurementLongitude  59623 non-null  object        
+ 34  landcoversMucCode               67936 non-null  object        
+ 35  landcoversMucDescription        67936 non-null  object        
+ 36  landcoversMucDetails            67936 non-null  object        
+ 37  landcoversMuddy                 67936 non-null  object        
+ 38  landcoversNorthCaption          67936 non-null  object        
+ 39  landcoversNorthClassifications  67936 non-null  object        
+ 40  landcoversNorthExtraData        67936 non-null  object        
+ 41  landcoversNorthPhotoUrl         67936 non-null  object        
+ 42  landcoversRainingSnowing        67936 non-null  object        
+ 43  landcoversSnowIce               67936 non-null  object        
+ 44  landcoversSouthCaption          67936 non-null  object        
+ 45  landcoversSouthClassifications  67936 non-null  object        
+ 46  landcoversSouthExtraData        67936 non-null  object        
+ 47  landcoversSouthPhotoUrl         67936 non-null  object        
+ 48  landcoversStandingWater         67936 non-null  object        
+ 49  landcoversUpwardCaption         67936 non-null  object        
+ 50  landcoversUpwardExtraData       67936 non-null  object        
+ 51  landcoversUpwardPhotoUrl        67936 non-null  object        
+ 52  landcoversUserid                67936 non-null  object        
+ 53  landcoversWestCaption           67936 non-null  object        
+ 54  landcoversWestClassifications   67936 non-null  object        
+ 55  landcoversWestExtraData         67936 non-null  object        
+ 56  landcoversWestPhotoUrl          67936 non-null  object        
+ 57  organizationId                  67936 non-null  object        
+ 58  organizationName                67902 non-null  object        
+ 59  protocol                        67936 non-null  object        
+ 60  siteId                          67936 non-null  object        
+ 61  siteName                        67936 non-null  object        
  62  geometry                        67936 non-null  geometry      
-dtypes: datetime64[ms](1), geometry(1), str(61)
-memory usage: 96.5 MB
+dtypes: datetime64[ms](1), geometry(1), object(61)
+memory usage: 32.7+ MB
 </pre></div>
 </div>
 </div>
 </div>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
-<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="c1"># Let&#39;s remove the &quot;landcovers&quot; in front of all the column names to make it easier to see the names</span>
-<span class="n">new_column_names</span> <span class="o">=</span> <span class="n">data</span><span class="o">.</span><span class="n">columns</span><span class="o">.</span><span class="n">str</span><span class="o">.</span><span class="n">replace</span><span class="p">(</span><span class="s2">&quot;landcovers&quot;</span><span class="p">,</span> <span class="s2">&quot;&quot;</span><span class="p">)</span>
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="c1"># Let's remove the "landcovers" in front of all the column names to make it easier to see the names</span>
+<span class="n">new_column_names</span> <span class="o">=</span> <span class="n">data</span><span class="o">.</span><span class="n">columns</span><span class="o">.</span><span class="n">str</span><span class="o">.</span><span class="n">replace</span><span class="p">(</span><span class="s2">"landcovers"</span><span class="p">,</span> <span class="s2">""</span><span class="p">)</span>
 
 <span class="c1"># Make the first letter of each column name capitalized (for consistency) except for geometry</span>
-<span class="n">new_column_names</span> <span class="o">=</span> <span class="p">[</span><span class="n">name</span><span class="p">[</span><span class="mi">0</span><span class="p">]</span><span class="o">.</span><span class="n">upper</span><span class="p">()</span> <span class="o">+</span> <span class="n">name</span><span class="p">[</span><span class="mi">1</span><span class="p">:]</span> <span class="k">if</span> <span class="n">name</span> <span class="o">!=</span> <span class="s1">&#39;geometry&#39;</span> <span class="k">else</span> <span class="n">name</span> <span class="k">for</span> <span class="n">name</span> <span class="ow">in</span> <span class="n">new_column_names</span><span class="p">]</span>
+<span class="n">new_column_names</span> <span class="o">=</span> <span class="p">[</span><span class="n">name</span><span class="p">[</span><span class="mi">0</span><span class="p">]</span><span class="o">.</span><span class="n">upper</span><span class="p">()</span> <span class="o">+</span> <span class="n">name</span><span class="p">[</span><span class="mi">1</span><span class="p">:]</span> <span class="k">if</span> <span class="n">name</span> <span class="o">!=</span> <span class="s1">'geometry'</span> <span class="k">else</span> <span class="n">name</span> <span class="k">for</span> <span class="n">name</span> <span class="ow">in</span> <span class="n">new_column_names</span><span class="p">]</span>
 
 <span class="n">data</span><span class="o">.</span><span class="n">columns</span> <span class="o">=</span> <span class="n">new_column_names</span>
 <span class="n">data</span><span class="o">.</span><span class="n">info</span><span class="p">()</span>
@@ -1862,76 +1903,76 @@ memory usage: 96.5 MB
 </div>
 </div>
 <div class="cell_output docutils container">
-<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>&lt;class &#39;geopandas.geodataframe.GeoDataFrame&#39;&gt;
+<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>&lt;class 'geopandas.geodataframe.GeoDataFrame'&gt;
 RangeIndex: 67936 entries, 0 to 67935
 Data columns (total 63 columns):
  #   Column                Non-Null Count  Dtype         
 ---  ------                --------------  -----         
- 0   CountryCode           67901 non-null  str           
- 1   CountryName           67901 non-null  str           
- 2   Elevation             67936 non-null  str           
- 3   DataSource            67936 non-null  str           
- 4   DownwardCaption       67936 non-null  str           
- 5   DownwardExtraData     67936 non-null  str           
- 6   DownwardPhotoUrl      67936 non-null  str           
- 7   DryGround             67936 non-null  str           
- 8   EastCaption           67936 non-null  str           
- 9   EastClassifications   67936 non-null  str           
- 10  EastExtraData         67936 non-null  str           
- 11  EastPhotoUrl          67936 non-null  str           
- 12  Feature1Caption       67936 non-null  str           
- 13  Feature1ExtraData     67936 non-null  str           
- 14  Feature1PhotoUrl      67936 non-null  str           
- 15  Feature2Caption       67936 non-null  str           
- 16  Feature2ExtraData     67936 non-null  str           
- 17  Feature2PhotoUrl      67936 non-null  str           
- 18  Feature3Caption       67936 non-null  str           
- 19  Feature3ExtraData     67936 non-null  str           
- 20  Feature3PhotoUrl      67936 non-null  str           
- 21  Feature4Caption       67936 non-null  str           
- 22  Feature4ExtraData     67936 non-null  str           
- 23  Feature4PhotoUrl      67936 non-null  str           
- 24  FieldNotes            67936 non-null  str           
- 25  GlobeTeams            33819 non-null  str           
- 26  LandCoverId           67936 non-null  str           
- 27  LeavesOnTrees         67936 non-null  str           
- 28  LocationAccuracyM     67936 non-null  str           
- 29  LocationMethod        67936 non-null  str           
+ 0   CountryCode           67901 non-null  object        
+ 1   CountryName           67901 non-null  object        
+ 2   Elevation             67936 non-null  object        
+ 3   DataSource            67936 non-null  object        
+ 4   DownwardCaption       67936 non-null  object        
+ 5   DownwardExtraData     67936 non-null  object        
+ 6   DownwardPhotoUrl      67936 non-null  object        
+ 7   DryGround             67936 non-null  object        
+ 8   EastCaption           67936 non-null  object        
+ 9   EastClassifications   67936 non-null  object        
+ 10  EastExtraData         67936 non-null  object        
+ 11  EastPhotoUrl          67936 non-null  object        
+ 12  Feature1Caption       67936 non-null  object        
+ 13  Feature1ExtraData     67936 non-null  object        
+ 14  Feature1PhotoUrl      67936 non-null  object        
+ 15  Feature2Caption       67936 non-null  object        
+ 16  Feature2ExtraData     67936 non-null  object        
+ 17  Feature2PhotoUrl      67936 non-null  object        
+ 18  Feature3Caption       67936 non-null  object        
+ 19  Feature3ExtraData     67936 non-null  object        
+ 20  Feature3PhotoUrl      67936 non-null  object        
+ 21  Feature4Caption       67936 non-null  object        
+ 22  Feature4ExtraData     67936 non-null  object        
+ 23  Feature4PhotoUrl      67936 non-null  object        
+ 24  FieldNotes            67936 non-null  object        
+ 25  GlobeTeams            33819 non-null  object        
+ 26  LandCoverId           67936 non-null  object        
+ 27  LeavesOnTrees         67936 non-null  object        
+ 28  LocationAccuracyM     67936 non-null  object        
+ 29  LocationMethod        67936 non-null  object        
  30  MeasuredAt            67936 non-null  datetime64[ms]
- 31  MeasurementElevation  59623 non-null  str           
- 32  MeasurementLatitude   59623 non-null  str           
- 33  MeasurementLongitude  59623 non-null  str           
- 34  MucCode               67936 non-null  str           
- 35  MucDescription        67936 non-null  str           
- 36  MucDetails            67936 non-null  str           
- 37  Muddy                 67936 non-null  str           
- 38  NorthCaption          67936 non-null  str           
- 39  NorthClassifications  67936 non-null  str           
- 40  NorthExtraData        67936 non-null  str           
- 41  NorthPhotoUrl         67936 non-null  str           
- 42  RainingSnowing        67936 non-null  str           
- 43  SnowIce               67936 non-null  str           
- 44  SouthCaption          67936 non-null  str           
- 45  SouthClassifications  67936 non-null  str           
- 46  SouthExtraData        67936 non-null  str           
- 47  SouthPhotoUrl         67936 non-null  str           
- 48  StandingWater         67936 non-null  str           
- 49  UpwardCaption         67936 non-null  str           
- 50  UpwardExtraData       67936 non-null  str           
- 51  UpwardPhotoUrl        67936 non-null  str           
- 52  Userid                67936 non-null  str           
- 53  WestCaption           67936 non-null  str           
- 54  WestClassifications   67936 non-null  str           
- 55  WestExtraData         67936 non-null  str           
- 56  WestPhotoUrl          67936 non-null  str           
- 57  OrganizationId        67936 non-null  str           
- 58  OrganizationName      67902 non-null  str           
- 59  Protocol              67936 non-null  str           
- 60  SiteId                67936 non-null  str           
- 61  SiteName              67936 non-null  str           
+ 31  MeasurementElevation  59623 non-null  object        
+ 32  MeasurementLatitude   59623 non-null  object        
+ 33  MeasurementLongitude  59623 non-null  object        
+ 34  MucCode               67936 non-null  object        
+ 35  MucDescription        67936 non-null  object        
+ 36  MucDetails            67936 non-null  object        
+ 37  Muddy                 67936 non-null  object        
+ 38  NorthCaption          67936 non-null  object        
+ 39  NorthClassifications  67936 non-null  object        
+ 40  NorthExtraData        67936 non-null  object        
+ 41  NorthPhotoUrl         67936 non-null  object        
+ 42  RainingSnowing        67936 non-null  object        
+ 43  SnowIce               67936 non-null  object        
+ 44  SouthCaption          67936 non-null  object        
+ 45  SouthClassifications  67936 non-null  object        
+ 46  SouthExtraData        67936 non-null  object        
+ 47  SouthPhotoUrl         67936 non-null  object        
+ 48  StandingWater         67936 non-null  object        
+ 49  UpwardCaption         67936 non-null  object        
+ 50  UpwardExtraData       67936 non-null  object        
+ 51  UpwardPhotoUrl        67936 non-null  object        
+ 52  Userid                67936 non-null  object        
+ 53  WestCaption           67936 non-null  object        
+ 54  WestClassifications   67936 non-null  object        
+ 55  WestExtraData         67936 non-null  object        
+ 56  WestPhotoUrl          67936 non-null  object        
+ 57  OrganizationId        67936 non-null  object        
+ 58  OrganizationName      67902 non-null  object        
+ 59  Protocol              67936 non-null  object        
+ 60  SiteId                67936 non-null  object        
+ 61  SiteName              67936 non-null  object        
  62  geometry              67936 non-null  geometry      
-dtypes: datetime64[ms](1), geometry(1), str(61)
-memory usage: 96.5 MB
+dtypes: datetime64[ms](1), geometry(1), object(61)
+memory usage: 32.7+ MB
 </pre></div>
 </div>
 </div>
@@ -1939,7 +1980,7 @@ memory usage: 96.5 MB
 <div class="cell docutils container">
 <div class="cell_input docutils container">
 <div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="c1"># Add new column for date</span>
-<span class="n">data</span><span class="p">[</span><span class="s1">&#39;MeasuredDate&#39;</span><span class="p">]</span> <span class="o">=</span> <span class="n">data</span><span class="p">[</span><span class="s1">&#39;MeasuredAt&#39;</span><span class="p">]</span><span class="o">.</span><span class="n">dt</span><span class="o">.</span><span class="n">date</span>
+<span class="n">data</span><span class="p">[</span><span class="s1">'MeasuredDate'</span><span class="p">]</span> <span class="o">=</span> <span class="n">data</span><span class="p">[</span><span class="s1">'MeasuredAt'</span><span class="p">]</span><span class="o">.</span><span class="n">dt</span><span class="o">.</span><span class="n">date</span>
 
 <span class="n">data</span><span class="o">.</span><span class="n">head</span><span class="p">(</span><span class="mi">10</span><span class="p">)</span>
 </pre></div>
@@ -2125,7 +2166,7 @@ memory usage: 96.5 MB
       <td>null</td>
       <td>null</td>
       <td>(none)</td>
-      <td>NaN</td>
+      <td>None</td>
       <td>94655</td>
       <td>true</td>
       <td>8</td>
@@ -2192,7 +2233,7 @@ memory usage: 96.5 MB
       <td>null</td>
       <td>null</td>
       <td>(none)</td>
-      <td>NaN</td>
+      <td>None</td>
       <td>94657</td>
       <td>true</td>
       <td>9</td>
@@ -2460,7 +2501,7 @@ memory usage: 96.5 MB
       <td>((compassData.heading: 289, compassData.horizo...</td>
       <td>https://data.globe.gov/system/photos/2026/08/3...</td>
       <td>(none)</td>
-      <td>NaN</td>
+      <td>None</td>
       <td>94654</td>
       <td>true</td>
       <td>10</td>
@@ -2708,8 +2749,8 @@ memory usage: 96.5 MB
 <p>Replace null values:</p>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
-<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">data</span><span class="p">[</span><span class="s1">&#39;FieldNotes&#39;</span><span class="p">]</span> <span class="o">=</span> <span class="n">data</span><span class="p">[</span><span class="s1">&#39;FieldNotes&#39;</span><span class="p">]</span><span class="o">.</span><span class="n">replace</span><span class="p">(</span><span class="s1">&#39;(none)&#39;</span><span class="p">,</span> <span class="n">np</span><span class="o">.</span><span class="n">nan</span><span class="p">)</span>
-<span class="n">data</span> <span class="o">=</span> <span class="n">data</span><span class="o">.</span><span class="n">replace</span><span class="p">(</span><span class="s1">&#39;null&#39;</span><span class="p">,</span> <span class="n">np</span><span class="o">.</span><span class="n">nan</span><span class="p">)</span>
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">data</span><span class="p">[</span><span class="s1">'FieldNotes'</span><span class="p">]</span> <span class="o">=</span> <span class="n">data</span><span class="p">[</span><span class="s1">'FieldNotes'</span><span class="p">]</span><span class="o">.</span><span class="n">replace</span><span class="p">(</span><span class="s1">'(none)'</span><span class="p">,</span> <span class="n">np</span><span class="o">.</span><span class="n">nan</span><span class="p">)</span>
+<span class="n">data</span> <span class="o">=</span> <span class="n">data</span><span class="o">.</span><span class="n">replace</span><span class="p">(</span><span class="s1">'null'</span><span class="p">,</span> <span class="n">np</span><span class="o">.</span><span class="n">nan</span><span class="p">)</span>
 </pre></div>
 </div>
 </div>
@@ -2721,77 +2762,77 @@ memory usage: 96.5 MB
 </div>
 </div>
 <div class="cell_output docutils container">
-<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>&lt;class &#39;geopandas.geodataframe.GeoDataFrame&#39;&gt;
+<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>&lt;class 'geopandas.geodataframe.GeoDataFrame'&gt;
 RangeIndex: 67936 entries, 0 to 67935
 Data columns (total 64 columns):
  #   Column                Non-Null Count  Dtype         
 ---  ------                --------------  -----         
- 0   CountryCode           67901 non-null  str           
- 1   CountryName           67901 non-null  str           
- 2   Elevation             67936 non-null  str           
- 3   DataSource            67936 non-null  str           
- 4   DownwardCaption       22678 non-null  str           
- 5   DownwardExtraData     22660 non-null  str           
- 6   DownwardPhotoUrl      54074 non-null  str           
- 7   DryGround             59680 non-null  str           
- 8   EastCaption           24139 non-null  str           
- 9   EastClassifications   18149 non-null  str           
- 10  EastExtraData         23904 non-null  str           
- 11  EastPhotoUrl          58002 non-null  str           
- 12  Feature1Caption       825 non-null    str           
- 13  Feature1ExtraData     3772 non-null   str           
- 14  Feature1PhotoUrl      3775 non-null   str           
- 15  Feature2Caption       334 non-null    str           
- 16  Feature2ExtraData     2286 non-null   str           
- 17  Feature2PhotoUrl      2286 non-null   str           
- 18  Feature3Caption       184 non-null    str           
- 19  Feature3ExtraData     1740 non-null   str           
- 20  Feature3PhotoUrl      1740 non-null   str           
- 21  Feature4Caption       143 non-null    str           
- 22  Feature4ExtraData     1510 non-null   str           
- 23  Feature4PhotoUrl      1510 non-null   str           
- 24  FieldNotes            23767 non-null  str           
- 25  GlobeTeams            33819 non-null  str           
- 26  LandCoverId           67936 non-null  str           
- 27  LeavesOnTrees         59680 non-null  str           
- 28  LocationAccuracyM     49496 non-null  str           
- 29  LocationMethod        59681 non-null  str           
+ 0   CountryCode           67901 non-null  object        
+ 1   CountryName           67901 non-null  object        
+ 2   Elevation             67936 non-null  object        
+ 3   DataSource            67936 non-null  object        
+ 4   DownwardCaption       22678 non-null  object        
+ 5   DownwardExtraData     22660 non-null  object        
+ 6   DownwardPhotoUrl      54074 non-null  object        
+ 7   DryGround             59680 non-null  object        
+ 8   EastCaption           24139 non-null  object        
+ 9   EastClassifications   18149 non-null  object        
+ 10  EastExtraData         23904 non-null  object        
+ 11  EastPhotoUrl          58002 non-null  object        
+ 12  Feature1Caption       825 non-null    object        
+ 13  Feature1ExtraData     3772 non-null   object        
+ 14  Feature1PhotoUrl      3775 non-null   object        
+ 15  Feature2Caption       334 non-null    object        
+ 16  Feature2ExtraData     2286 non-null   object        
+ 17  Feature2PhotoUrl      2286 non-null   object        
+ 18  Feature3Caption       184 non-null    object        
+ 19  Feature3ExtraData     1740 non-null   object        
+ 20  Feature3PhotoUrl      1740 non-null   object        
+ 21  Feature4Caption       143 non-null    object        
+ 22  Feature4ExtraData     1510 non-null   object        
+ 23  Feature4PhotoUrl      1510 non-null   object        
+ 24  FieldNotes            23767 non-null  object        
+ 25  GlobeTeams            33819 non-null  object        
+ 26  LandCoverId           67936 non-null  object        
+ 27  LeavesOnTrees         59680 non-null  object        
+ 28  LocationAccuracyM     49496 non-null  object        
+ 29  LocationMethod        59681 non-null  object        
  30  MeasuredAt            67936 non-null  datetime64[ms]
- 31  MeasurementElevation  59623 non-null  str           
- 32  MeasurementLatitude   59623 non-null  str           
- 33  MeasurementLongitude  59623 non-null  str           
- 34  MucCode               26651 non-null  str           
- 35  MucDescription        26648 non-null  str           
- 36  MucDetails            59681 non-null  str           
- 37  Muddy                 59680 non-null  str           
- 38  NorthCaption          24439 non-null  str           
- 39  NorthClassifications  18199 non-null  str           
- 40  NorthExtraData        24204 non-null  str           
- 41  NorthPhotoUrl         58308 non-null  str           
- 42  RainingSnowing        59680 non-null  str           
- 43  SnowIce               59680 non-null  str           
- 44  SouthCaption          23999 non-null  str           
- 45  SouthClassifications  18144 non-null  str           
- 46  SouthExtraData        23774 non-null  str           
- 47  SouthPhotoUrl         57712 non-null  str           
- 48  StandingWater         59680 non-null  str           
- 49  UpwardCaption         23185 non-null  str           
- 50  UpwardExtraData       23159 non-null  str           
- 51  UpwardPhotoUrl        54918 non-null  str           
- 52  Userid                59681 non-null  str           
- 53  WestCaption           23965 non-null  str           
- 54  WestClassifications   18118 non-null  str           
- 55  WestExtraData         23751 non-null  str           
- 56  WestPhotoUrl          57544 non-null  str           
- 57  OrganizationId        67903 non-null  str           
- 58  OrganizationName      67902 non-null  str           
- 59  Protocol              67936 non-null  str           
- 60  SiteId                67936 non-null  str           
- 61  SiteName              67936 non-null  str           
+ 31  MeasurementElevation  59623 non-null  object        
+ 32  MeasurementLatitude   59623 non-null  object        
+ 33  MeasurementLongitude  59623 non-null  object        
+ 34  MucCode               26651 non-null  object        
+ 35  MucDescription        26648 non-null  object        
+ 36  MucDetails            59681 non-null  object        
+ 37  Muddy                 59680 non-null  object        
+ 38  NorthCaption          24439 non-null  object        
+ 39  NorthClassifications  18199 non-null  object        
+ 40  NorthExtraData        24204 non-null  object        
+ 41  NorthPhotoUrl         58308 non-null  object        
+ 42  RainingSnowing        59680 non-null  object        
+ 43  SnowIce               59680 non-null  object        
+ 44  SouthCaption          23999 non-null  object        
+ 45  SouthClassifications  18144 non-null  object        
+ 46  SouthExtraData        23774 non-null  object        
+ 47  SouthPhotoUrl         57712 non-null  object        
+ 48  StandingWater         59680 non-null  object        
+ 49  UpwardCaption         23185 non-null  object        
+ 50  UpwardExtraData       23159 non-null  object        
+ 51  UpwardPhotoUrl        54918 non-null  object        
+ 52  Userid                59681 non-null  object        
+ 53  WestCaption           23965 non-null  object        
+ 54  WestClassifications   18118 non-null  object        
+ 55  WestExtraData         23751 non-null  object        
+ 56  WestPhotoUrl          57544 non-null  object        
+ 57  OrganizationId        67903 non-null  object        
+ 58  OrganizationName      67902 non-null  object        
+ 59  Protocol              67936 non-null  object        
+ 60  SiteId                67936 non-null  object        
+ 61  SiteName              67936 non-null  object        
  62  geometry              67936 non-null  geometry      
  63  MeasuredDate          67936 non-null  object        
-dtypes: datetime64[ms](1), geometry(1), object(1), str(61)
-memory usage: 90.4+ MB
+dtypes: datetime64[ms](1), geometry(1), object(62)
+memory usage: 33.2+ MB
 </pre></div>
 </div>
 </div>
@@ -2799,8 +2840,8 @@ memory usage: 90.4+ MB
 <p>Similar to the mosquito dataset, we will filter out any points that do not fall within country boundaries. If the point is over water, then we assume the coordinates were incorrectly reported and remove it from the final dataset.</p>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
-<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">data</span> <span class="o">=</span> <span class="n">gpd</span><span class="o">.</span><span class="n">sjoin</span><span class="p">(</span><span class="n">data</span><span class="p">,</span> <span class="n">countries</span><span class="p">,</span> <span class="n">how</span><span class="o">=</span><span class="s2">&quot;inner&quot;</span><span class="p">,</span> <span class="n">predicate</span><span class="o">=</span><span class="s1">&#39;intersects&#39;</span><span class="p">)</span> \
-          <span class="o">.</span><span class="n">drop</span><span class="p">(</span><span class="n">columns</span><span class="o">=</span><span class="p">[</span><span class="s1">&#39;index_right&#39;</span><span class="p">,</span> <span class="s1">&#39;COUNTRY&#39;</span><span class="p">])</span> \
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">data</span> <span class="o">=</span> <span class="n">gpd</span><span class="o">.</span><span class="n">sjoin</span><span class="p">(</span><span class="n">data</span><span class="p">,</span> <span class="n">countries</span><span class="p">,</span> <span class="n">how</span><span class="o">=</span><span class="s2">"inner"</span><span class="p">,</span> <span class="n">predicate</span><span class="o">=</span><span class="s1">'intersects'</span><span class="p">)</span> \
+          <span class="o">.</span><span class="n">drop</span><span class="p">(</span><span class="n">columns</span><span class="o">=</span><span class="p">[</span><span class="s1">'index_right'</span><span class="p">,</span> <span class="s1">'COUNTRY'</span><span class="p">])</span> \
           <span class="o">.</span><span class="n">reset_index</span><span class="p">(</span><span class="n">drop</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
 </pre></div>
 </div>
@@ -2992,7 +3033,7 @@ memory usage: 90.4+ MB
       <td>NaN</td>
       <td>NaN</td>
       <td>NaN</td>
-      <td>NaN</td>
+      <td>None</td>
       <td>94655</td>
       <td>true</td>
       <td>8</td>
@@ -3059,7 +3100,7 @@ memory usage: 90.4+ MB
       <td>NaN</td>
       <td>NaN</td>
       <td>NaN</td>
-      <td>NaN</td>
+      <td>None</td>
       <td>94657</td>
       <td>true</td>
       <td>9</td>
@@ -3327,15 +3368,15 @@ memory usage: 90.4+ MB
       <td>NaN</td>
       <td>NaN</td>
       <td>NaN</td>
-      <td>NaN</td>
+      <td>None</td>
       <td>19188</td>
       <td>NaN</td>
       <td>NaN</td>
       <td>NaN</td>
       <td>2010-01-23 00:00:00</td>
-      <td>NaN</td>
-      <td>NaN</td>
-      <td>NaN</td>
+      <td>None</td>
+      <td>None</td>
+      <td>None</td>
       <td>M814</td>
       <td>Cultivated Land, Agriculture, Other Agriculture</td>
       <td>NaN</td>
@@ -3394,15 +3435,15 @@ memory usage: 90.4+ MB
       <td>NaN</td>
       <td>NaN</td>
       <td>NO</td>
-      <td>NaN</td>
+      <td>None</td>
       <td>19636</td>
       <td>NaN</td>
       <td>NaN</td>
       <td>NaN</td>
       <td>2010-01-23 00:00:00</td>
-      <td>NaN</td>
-      <td>NaN</td>
-      <td>NaN</td>
+      <td>None</td>
+      <td>None</td>
+      <td>None</td>
       <td>M814</td>
       <td>Cultivated Land, Agriculture, Other Agriculture</td>
       <td>NaN</td>
@@ -3461,15 +3502,15 @@ memory usage: 90.4+ MB
       <td>NaN</td>
       <td>NaN</td>
       <td>NaN</td>
-      <td>NaN</td>
+      <td>None</td>
       <td>19189</td>
       <td>NaN</td>
       <td>NaN</td>
       <td>NaN</td>
       <td>2010-01-23 00:00:00</td>
-      <td>NaN</td>
-      <td>NaN</td>
-      <td>NaN</td>
+      <td>None</td>
+      <td>None</td>
+      <td>None</td>
       <td>M814</td>
       <td>Cultivated Land, Agriculture, Other Agriculture</td>
       <td>NaN</td>
@@ -3528,15 +3569,15 @@ memory usage: 90.4+ MB
       <td>NaN</td>
       <td>NaN</td>
       <td>NaN</td>
-      <td>NaN</td>
+      <td>None</td>
       <td>19203</td>
       <td>NaN</td>
       <td>NaN</td>
       <td>NaN</td>
       <td>2010-01-23 00:00:00</td>
-      <td>NaN</td>
-      <td>NaN</td>
-      <td>NaN</td>
+      <td>None</td>
+      <td>None</td>
+      <td>None</td>
       <td>M814</td>
       <td>Cultivated Land, Agriculture, Other Agriculture</td>
       <td>NaN</td>
@@ -3595,15 +3636,15 @@ memory usage: 90.4+ MB
       <td>NaN</td>
       <td>NaN</td>
       <td>Closed Forest, Mainly Evergreen, Tropical and ...</td>
-      <td>NaN</td>
+      <td>None</td>
       <td>19079</td>
       <td>NaN</td>
       <td>NaN</td>
       <td>NaN</td>
       <td>2010-01-01 00:00:00</td>
-      <td>NaN</td>
-      <td>NaN</td>
-      <td>NaN</td>
+      <td>None</td>
+      <td>None</td>
+      <td>None</td>
       <td>M0131</td>
       <td>Closed Forest, Mainly Evergreen, Tropical and ...</td>
       <td>NaN</td>
@@ -3645,50 +3686,50 @@ memory usage: 90.4+ MB
 <h3>Explore the Data<a class="headerlink" href="#id1" title="Link to this heading">#</a></h3>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
-<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">data_by_day</span> <span class="o">=</span> <span class="n">data</span><span class="p">[[</span><span class="s1">&#39;SiteId&#39;</span><span class="p">,</span> <span class="s1">&#39;MeasuredDate&#39;</span><span class="p">]]</span><span class="o">.</span><span class="n">groupby</span><span class="p">([</span><span class="s1">&#39;MeasuredDate&#39;</span><span class="p">],</span> <span class="n">as_index</span><span class="o">=</span><span class="kc">False</span><span class="p">)</span><span class="o">.</span><span class="n">count</span><span class="p">()</span>
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">data_by_day</span> <span class="o">=</span> <span class="n">data</span><span class="p">[[</span><span class="s1">'SiteId'</span><span class="p">,</span> <span class="s1">'MeasuredDate'</span><span class="p">]]</span><span class="o">.</span><span class="n">groupby</span><span class="p">([</span><span class="s1">'MeasuredDate'</span><span class="p">],</span> <span class="n">as_index</span><span class="o">=</span><span class="kc">False</span><span class="p">)</span><span class="o">.</span><span class="n">count</span><span class="p">()</span>
 
 <span class="n">plt</span><span class="o">.</span><span class="n">figure</span><span class="p">(</span><span class="n">figsize</span><span class="o">=</span><span class="p">(</span><span class="mi">8</span><span class="p">,</span><span class="mi">4</span><span class="p">))</span>
-<span class="n">plt</span><span class="o">.</span><span class="n">plot</span><span class="p">(</span><span class="n">data_by_day</span><span class="p">[</span><span class="s1">&#39;MeasuredDate&#39;</span><span class="p">],</span> <span class="n">data_by_day</span><span class="p">[</span><span class="s1">&#39;SiteId&#39;</span><span class="p">])</span>
-<span class="n">plt</span><span class="o">.</span><span class="n">xlabel</span><span class="p">(</span><span class="s2">&quot;Date&quot;</span><span class="p">)</span>
-<span class="n">plt</span><span class="o">.</span><span class="n">ylabel</span><span class="p">(</span><span class="s2">&quot;Daily Contribution&quot;</span><span class="p">)</span>
-<span class="n">plt</span><span class="o">.</span><span class="n">title</span><span class="p">(</span><span class="s2">&quot;Daily Land Cover Contributions Over Time&quot;</span><span class="p">)</span>
+<span class="n">plt</span><span class="o">.</span><span class="n">plot</span><span class="p">(</span><span class="n">data_by_day</span><span class="p">[</span><span class="s1">'MeasuredDate'</span><span class="p">],</span> <span class="n">data_by_day</span><span class="p">[</span><span class="s1">'SiteId'</span><span class="p">])</span>
+<span class="n">plt</span><span class="o">.</span><span class="n">xlabel</span><span class="p">(</span><span class="s2">"Date"</span><span class="p">)</span>
+<span class="n">plt</span><span class="o">.</span><span class="n">ylabel</span><span class="p">(</span><span class="s2">"Daily Contribution"</span><span class="p">)</span>
+<span class="n">plt</span><span class="o">.</span><span class="n">title</span><span class="p">(</span><span class="s2">"Daily Land Cover Contributions Over Time"</span><span class="p">)</span>
 <span class="n">plt</span><span class="o">.</span><span class="n">show</span><span class="p">()</span>
 </pre></div>
 </div>
 </div>
 <div class="cell_output docutils container">
-<img alt="../../_images/15105ebbb67721f53976735de2db4d52ab831c765db4f431506bfbd0b578ac56.png" src="../../_images/15105ebbb67721f53976735de2db4d52ab831c765db4f431506bfbd0b578ac56.png" />
+<img alt="../../_images/dd04c0da04916dc049274b54e0b868509ed500445abefce010efe66c522080b2.png" src="../../_images/dd04c0da04916dc049274b54e0b868509ed500445abefce010efe66c522080b2.png" />
 </div>
 </div>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
-<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">data_by_county</span> <span class="o">=</span> <span class="n">data</span><span class="p">[[</span><span class="s1">&#39;SiteId&#39;</span><span class="p">,</span> <span class="s1">&#39;CountryName&#39;</span><span class="p">]]</span><span class="o">.</span><span class="n">groupby</span><span class="p">([</span><span class="s1">&#39;CountryName&#39;</span><span class="p">],</span> <span class="n">as_index</span><span class="o">=</span><span class="kc">False</span><span class="p">)</span><span class="o">.</span><span class="n">count</span><span class="p">()</span><span class="o">.</span><span class="n">sort_values</span><span class="p">(</span><span class="n">by</span><span class="o">=</span><span class="s1">&#39;SiteId&#39;</span><span class="p">)</span><span class="o">.</span><span class="n">tail</span><span class="p">(</span><span class="mi">10</span><span class="p">)</span>
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">data_by_county</span> <span class="o">=</span> <span class="n">data</span><span class="p">[[</span><span class="s1">'SiteId'</span><span class="p">,</span> <span class="s1">'CountryName'</span><span class="p">]]</span><span class="o">.</span><span class="n">groupby</span><span class="p">([</span><span class="s1">'CountryName'</span><span class="p">],</span> <span class="n">as_index</span><span class="o">=</span><span class="kc">False</span><span class="p">)</span><span class="o">.</span><span class="n">count</span><span class="p">()</span><span class="o">.</span><span class="n">sort_values</span><span class="p">(</span><span class="n">by</span><span class="o">=</span><span class="s1">'SiteId'</span><span class="p">)</span><span class="o">.</span><span class="n">tail</span><span class="p">(</span><span class="mi">10</span><span class="p">)</span>
 
-<span class="n">plt</span><span class="o">.</span><span class="n">barh</span><span class="p">(</span><span class="n">data_by_county</span><span class="p">[</span><span class="s1">&#39;CountryName&#39;</span><span class="p">],</span> <span class="n">data_by_county</span><span class="p">[</span><span class="s1">&#39;SiteId&#39;</span><span class="p">])</span>
-<span class="n">plt</span><span class="o">.</span><span class="n">xlabel</span><span class="p">(</span><span class="s2">&quot;Total Contributions&quot;</span><span class="p">)</span>
-<span class="n">plt</span><span class="o">.</span><span class="n">ylabel</span><span class="p">(</span><span class="s2">&quot;Country&quot;</span><span class="p">)</span>
-<span class="n">plt</span><span class="o">.</span><span class="n">title</span><span class="p">(</span><span class="s2">&quot;Mosquito Mapper Contributions by Country&quot;</span><span class="p">)</span>
+<span class="n">plt</span><span class="o">.</span><span class="n">barh</span><span class="p">(</span><span class="n">data_by_county</span><span class="p">[</span><span class="s1">'CountryName'</span><span class="p">],</span> <span class="n">data_by_county</span><span class="p">[</span><span class="s1">'SiteId'</span><span class="p">])</span>
+<span class="n">plt</span><span class="o">.</span><span class="n">xlabel</span><span class="p">(</span><span class="s2">"Total Contributions"</span><span class="p">)</span>
+<span class="n">plt</span><span class="o">.</span><span class="n">ylabel</span><span class="p">(</span><span class="s2">"Country"</span><span class="p">)</span>
+<span class="n">plt</span><span class="o">.</span><span class="n">title</span><span class="p">(</span><span class="s2">"Mosquito Mapper Contributions by Country"</span><span class="p">)</span>
 <span class="n">plt</span><span class="o">.</span><span class="n">show</span><span class="p">()</span>
 </pre></div>
 </div>
 </div>
 <div class="cell_output docutils container">
-<img alt="../../_images/64fc7d1a5a9e768fb10d6ff34630654cae6fa9c3b95053d23d0a9b637597070f.png" src="../../_images/64fc7d1a5a9e768fb10d6ff34630654cae6fa9c3b95053d23d0a9b637597070f.png" />
+<img alt="../../_images/1166617a343dd9c8b15b3a1b9ebf22951a5ae93931761008502f077cb1bc4810.png" src="../../_images/1166617a343dd9c8b15b3a1b9ebf22951a5ae93931761008502f077cb1bc4810.png" />
 </div>
 </div>
 <p>A powerful feature of the Land Cover dataset is that users submit pictures of the area. Let’s view some of these images.</p>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
 <div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="c1"># Get the first observation where all photos were submitted</span>
-<span class="n">entry</span> <span class="o">=</span> <span class="n">data</span><span class="o">.</span><span class="n">dropna</span><span class="p">(</span><span class="n">subset</span><span class="o">=</span><span class="p">[</span><span class="s1">&#39;DownwardPhotoUrl&#39;</span><span class="p">,</span> <span class="s1">&#39;EastPhotoUrl&#39;</span><span class="p">,</span> <span class="s1">&#39;NorthPhotoUrl&#39;</span><span class="p">,</span> <span class="s1">&#39;SouthPhotoUrl&#39;</span><span class="p">,</span> <span class="s1">&#39;WestPhotoUrl&#39;</span><span class="p">,</span> <span class="s1">&#39;UpwardPhotoUrl&#39;</span><span class="p">,</span>
-                            <span class="s1">&#39;Feature1PhotoUrl&#39;</span><span class="p">,</span> <span class="s1">&#39;Feature2PhotoUrl&#39;</span><span class="p">,</span> <span class="s1">&#39;Feature3PhotoUrl&#39;</span><span class="p">,</span> <span class="s1">&#39;Feature4PhotoUrl&#39;</span><span class="p">])</span><span class="o">.</span><span class="n">head</span><span class="p">(</span><span class="mi">1</span><span class="p">)</span>
+<span class="n">entry</span> <span class="o">=</span> <span class="n">data</span><span class="o">.</span><span class="n">dropna</span><span class="p">(</span><span class="n">subset</span><span class="o">=</span><span class="p">[</span><span class="s1">'DownwardPhotoUrl'</span><span class="p">,</span> <span class="s1">'EastPhotoUrl'</span><span class="p">,</span> <span class="s1">'NorthPhotoUrl'</span><span class="p">,</span> <span class="s1">'SouthPhotoUrl'</span><span class="p">,</span> <span class="s1">'WestPhotoUrl'</span><span class="p">,</span> <span class="s1">'UpwardPhotoUrl'</span><span class="p">,</span>
+                            <span class="s1">'Feature1PhotoUrl'</span><span class="p">,</span> <span class="s1">'Feature2PhotoUrl'</span><span class="p">,</span> <span class="s1">'Feature3PhotoUrl'</span><span class="p">,</span> <span class="s1">'Feature4PhotoUrl'</span><span class="p">])</span><span class="o">.</span><span class="n">head</span><span class="p">(</span><span class="mi">1</span><span class="p">)</span>
 
 <span class="n">url_list</span> <span class="o">=</span> <span class="p">[]</span>
 <span class="n">col_list</span> <span class="o">=</span> <span class="p">[]</span>
 
 <span class="k">for</span> <span class="n">col</span> <span class="ow">in</span> <span class="n">entry</span><span class="o">.</span><span class="n">columns</span><span class="p">:</span>
-  <span class="k">if</span> <span class="s1">&#39;Url&#39;</span> <span class="ow">in</span> <span class="n">col</span><span class="p">:</span>
-    <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s1">&#39;</span><span class="si">{</span><span class="n">col</span><span class="si">}</span><span class="s1">: </span><span class="si">{</span><span class="n">entry</span><span class="p">[</span><span class="n">col</span><span class="p">]</span><span class="o">.</span><span class="n">values</span><span class="p">[</span><span class="mi">0</span><span class="p">]</span><span class="si">}</span><span class="s1">&#39;</span><span class="p">)</span>
+  <span class="k">if</span> <span class="s1">'Url'</span> <span class="ow">in</span> <span class="n">col</span><span class="p">:</span>
+    <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s1">'</span><span class="si">{</span><span class="n">col</span><span class="si">}</span><span class="s1">: </span><span class="si">{</span><span class="n">entry</span><span class="p">[</span><span class="n">col</span><span class="p">]</span><span class="o">.</span><span class="n">values</span><span class="p">[</span><span class="mi">0</span><span class="p">]</span><span class="si">}</span><span class="s1">'</span><span class="p">)</span>
     <span class="n">url_list</span><span class="o">.</span><span class="n">append</span><span class="p">(</span><span class="n">entry</span><span class="p">[</span><span class="n">col</span><span class="p">]</span><span class="o">.</span><span class="n">values</span><span class="p">[</span><span class="mi">0</span><span class="p">])</span>
     <span class="n">col_list</span><span class="o">.</span><span class="n">append</span><span class="p">(</span><span class="n">col</span><span class="p">)</span>
 
@@ -3821,7 +3862,7 @@ WestPhotoUrl: https://data.globe.gov/system/photos/2026/08/31/5139501/original.j
       <td>((compassData.heading: 289, compassData.horizo...</td>
       <td>https://data.globe.gov/system/photos/2026/08/3...</td>
       <td>NaN</td>
-      <td>NaN</td>
+      <td>None</td>
       <td>94654</td>
       <td>true</td>
       <td>10</td>
@@ -3878,7 +3919,7 @@ WestPhotoUrl: https://data.globe.gov/system/photos/2026/08/31/5139501/original.j
     <span class="n">plt</span><span class="o">.</span><span class="n">subplot</span><span class="p">(</span><span class="mi">2</span><span class="p">,</span> <span class="mi">5</span><span class="p">,</span> <span class="n">i</span> <span class="o">+</span> <span class="mi">1</span><span class="p">)</span>
     <span class="n">plt</span><span class="o">.</span><span class="n">imshow</span><span class="p">(</span><span class="n">img</span><span class="p">)</span>
     <span class="n">plt</span><span class="o">.</span><span class="n">title</span><span class="p">(</span><span class="n">title</span><span class="p">)</span>
-    <span class="n">plt</span><span class="o">.</span><span class="n">axis</span><span class="p">(</span><span class="s1">&#39;off&#39;</span><span class="p">)</span>
+    <span class="n">plt</span><span class="o">.</span><span class="n">axis</span><span class="p">(</span><span class="s1">'off'</span><span class="p">)</span>
 
 <span class="n">plt</span><span class="o">.</span><span class="n">tight_layout</span><span class="p">()</span>
 <span class="n">plt</span><span class="o">.</span><span class="n">show</span><span class="p">()</span>
@@ -3886,7 +3927,7 @@ WestPhotoUrl: https://data.globe.gov/system/photos/2026/08/31/5139501/original.j
 </div>
 </div>
 <div class="cell_output docutils container">
-<img alt="../../_images/f8746724114cbe544798605a4e0e2b0cc234550bbe6f3c896a3d70f9c567dd26.png" src="../../_images/f8746724114cbe544798605a4e0e2b0cc234550bbe6f3c896a3d70f9c567dd26.png" />
+<img alt="../../_images/39d2cc5148799b6b0164906f9b71072dd4ca88dd7acfb248fbf4b858b4f13744.png" src="../../_images/39d2cc5148799b6b0164906f9b71072dd4ca88dd7acfb248fbf4b858b4f13744.png" />
 </div>
 </div>
 </section>
@@ -3948,15 +3989,17 @@ WestPhotoUrl: https://data.globe.gov/system/photos/2026/08/31/5139501/original.j
             
             
               
-                <div class="bd-sidebar-secondary bd-toc"><div class="sidebar-secondary-items sidebar-secondary__inner">
+                <dialog id="pst-secondary-sidebar-modal"></dialog>
+                <div id="pst-secondary-sidebar" class="bd-sidebar-secondary bd-toc"><div class="sidebar-secondary-items sidebar-secondary__inner">
 
 
-  <div class="sidebar-secondary-item">
-  <div class="page-toc tocsection onthispage">
+  <div class="sidebar-secondary-item"><div
+    id="pst-page-navigation-heading-2"
+    class="page-toc tocsection onthispage">
     <i class="fa-solid fa-list"></i> Contents
   </div>
-  <nav class="bd-toc-nav page-toc">
-    <ul class="visible nav section-nav flex-column">
+  <nav id="pst-page-toc-nav" class="page-toc" aria-labelledby="pst-page-navigation-heading-2">
+    <ul class="pst-show_toc_level nav section-nav flex-column">
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#mosquito-habitat-mapper">Mosquito Habitat Mapper</a><ul class="nav section-nav flex-column">
 <li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#explore-the-data">Explore the Data</a></li>
 </ul>
@@ -4013,8 +4056,8 @@ By GeoDI Lab
   </div>
   
   <!-- Scripts loaded after <body> so the DOM is not blocked -->
-  <script src="../../_static/scripts/bootstrap.js?digest=dfe6caa3a7d634c4db9b"></script>
-<script src="../../_static/scripts/pydata-sphinx-theme.js?digest=dfe6caa3a7d634c4db9b"></script>
+  <script defer src="../../_static/scripts/bootstrap.js?digest=55c26ed414f5f8a31ebb"></script>
+<script defer src="../../_static/scripts/pydata-sphinx-theme.js?digest=55c26ed414f5f8a31ebb"></script>
 
   <footer class="bd-footer">
   </footer>
